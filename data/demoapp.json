@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-10 19:04 น. (เวลาไทย)",
+ "generatedAt": "2026-12-11 19:50 น. (เวลาไทย)",
  "listUrl": "https://dohomegroup.sharepoint.com/sites/AC-Accounting/Lists/DemoApp",
- "rowCount": 1184,
+ "rowCount": 1185,
  "columns": [
   "@odata.etag",
   "Title",
@@ -122948,7 +122948,7 @@
    "distribution": null,
    "branch": "SNOO",
    "ts": "2026-12-02T07:37:48Z",
-   "status": "ผ่านการพิจารณาเบื้องต้น",
+   "status": "อนุมัติ-KYC",
    "typeRequest": "คำขอเปิดวงเงินลูกค้าใหม่",
    "limitNum": 500000.0,
    "limitOther": 0,
@@ -122962,7 +122962,7 @@
    "land": null,
    "contact": "นาย ไตรรัตน์ ตังวัฒนา",
    "_raw": {
-    "@odata.etag": "\"7e3387b9-fa1e-4009-a7e4-163d000f2d7b,44\"",
+    "@odata.etag": "\"7e3387b9-fa1e-4009-a7e4-163d000f2d7b,45\"",
     "Title": "ใบทะเบียนพาณิชย์",
     "LinkTitle": "ใบทะเบียนพาณิชย์",
     "Customer_id": "103509251",
@@ -122977,12 +122977,14 @@
     "field_7": "SNOO",
     "Request TimeStamp": "2026-12-02T07:37:48Z",
     "field_8": "2026-12-02T07:37:48Z",
-    "Status": "ผ่านการพิจารณาเบื้องต้น",
-    "field_9": "ผ่านการพิจารณาเบื้องต้น",
+    "Status": "อนุมัติ-KYC",
+    "field_9": "อนุมัติ-KYC",
     "Type_Request": "คำขอเปิดวงเงินลูกค้าใหม่",
     "field_11": "คำขอเปิดวงเงินลูกค้าใหม่",
     "limit": "500000",
     "field_12": "500000",
+    "CraditApprove": "200000",
+    "field_13": "200000",
     "Owner": "เปิ้ล ศักดิ์สรร D3 SN",
     "field_16": "เปิ้ล ศักดิ์สรร D3 SN",
     "Data": "11/23/2020 17:00:00",
@@ -123029,8 +123031,8 @@
     "field_89": "GM-SN@dohome.co.th",
     "phone_number4": "0987985800",
     "field_90": "0987985800",
-    "Credit Action Timestamp": "12/04/2026 06:44:00",
-    "field_95": "12/04/2026 06:44:00",
+    "Credit Action Timestamp": "12/11/2026 10:52:24",
+    "field_95": "12/11/2026 10:52:24",
     "สร้างเมื่อ": "2026-10-30T09:47:34Z",
     "field_98": "10/30/2026 09:47:34",
     "ปรับเปลี่ยนโดย": "เปิ้ล ศักดิ์สรร D3 SN",
@@ -123043,12 +123045,14 @@
     "field_106": "32150",
     "CreateDocument": "เปิ้ล ศักดิ์สรร D3 SN",
     "field_112": "เปิ้ล ศักดิ์สรร D3 SN",
-    "AppCredit": "ฝ้าย ณัฐญา CF HQ",
-    "field_115": "ฝ้าย ณัฐญา CF HQ",
-    "AppAssCredit": "Nattaya.Pho@dohome.co.th",
-    "field_117": "Nattaya.Pho@dohome.co.th",
+    "AppCredit": "ฟิล์ม ปิยธิดา CF HQ",
+    "field_115": "ฟิล์ม ปิยธิดา CF HQ",
+    "AppAssCredit": "Piyatida.Mali@dohome.co.th",
+    "field_117": "Piyatida.Mali@dohome.co.th",
     "NumberCreateDocument": "1041159",
     "field_118": "1041159",
+    "1credittime": "12/11/2026 10:52:24",
+    "field_137": "12/11/2026 10:52:24",
     "linkPicture": "https://dohomegroup.sharepoint.com/sites/AC-Accounting/Lists/DemoApp/Attachments/1475/01_เอกสารร้านแสงเจริญพานิช.pdf",
     "field_154": "https://dohomegroup.sharepoint.com/sites/AC-Accounting/Lists/DemoApp/Attachments/1475/01_เอกสารร้านแสงเจริญพานิช.pdf",
     "LinkPictureCustomer": "https://dohomegroup.sharepoint.com/sites/AC-Accounting/Lists/DemoApp/Attachments/1475/02_แผนที่และภาพเข้าพบลูกค้า.pdf",
@@ -123063,10 +123067,10 @@
     "field_165": "https://dohomegroup.sharepoint.com/sites/AC-Accounting/Lists/DemoApp/Attachments/1475/04_สเตจเม้น.pdf",
     "Approve Edit": "D3-SN@dohome.co.th",
     "field_166": "D3-SN@dohome.co.th",
-    "Approve History": "<div class=\"ExternalClassC7C0DF2A932B4F58954B26ADCCF30153\">ผ่านการพิจารณาเบื้องต้น · 2026-10-30T10&#58;09&#58;59.679Z · ฝ้าย ณัฐญา CF HQ (Nattaya.Pho@dohome.co.th)</div>\nสถานะ&#58; ขอเอกสารประกอบกิจการพิจารณา · ผู้บันทึก&#58; ฟิล์ม ปิยธิดา CF HQ (Piyatida.Mali@dohome.co.th) · เวลา&#58; 2026-11-24T09&#58;20&#58;15.198Z · ความคิดเห็น&#58; 1.ขอ STM ของเดือน ต.ค.-69 เต็มเดือน ของบัญชี SCB ออมทรัพย์ 899-252391-8\n2.ขอทราบความสัมพันธ์ของ คุณอดิศักดิ์\n3.ขอรูปเข้าพบลูกค้า ขอเป็นไฟล์ PDF\n4.ขอรูปสถานประกอบการ ขอเป็นไฟล์ PDF\n5.แก้ไขแผนที่ตั้งกิจการใหม่\nสถานะ&#58; ขอเอกสารประกอบกิจการพิจารณา · ผู้บันทึก&#58; ฝ้าย ณัฐญา CF HQ (Nattaya.Pho@dohome.co.th) · เวลา&#58; 2026-12-02T07&#58;52&#58;07.660Z · ความคิดเห็น&#58; 1.ขอ STM ของเดือน ต.ค.-69 เต็มเดือน ของบัญชี SCB ออมทรัพย์ 899-252391-8 (ครั้งที่3)\nสถานะ&#58; ผ่านการพิจารณาเบื้องต้น · ผู้บันทึก&#58; ฝ้าย ณัฐญา CF HQ (Nattaya.Pho@dohome.co.th) · เวลา&#58; 2026-12-04T06&#58;44&#58;00.507Z · ความคิดเห็น&#58; 1.ขอ STM ของเดือน ต.ค.-69 เต็มเดือน ของบัญชี SCB ออมทรัพย์ 899-252391-8 (ครั้งที่3)",
-    "field_167": "<div class=\"ExternalClassC7C0DF2A932B4F58954B26ADCCF30153\">ผ่านการพิจารณาเบื้องต้น · 2026-10-30T10&#58;09&#58;59.679Z · ฝ้าย ณัฐญา CF HQ (Nattaya.Pho@dohome.co.th)</div>\nสถานะ&#58; ขอเอกสารประกอบกิจการพิจารณา · ผู้บันทึก&#58; ฟิล์ม ปิยธิดา CF HQ (Piyatida.Mali@dohome.co.th) · เวลา&#58; 2026-11-24T09&#58;20&#58;15.198Z · ความคิดเห็น&#58; 1.ขอ STM ของเดือน ต.ค.-69 เต็มเดือน ของบัญชี SCB ออมทรัพย์ 899-252391-8\n2.ขอทราบความสัมพันธ์ของ คุณอดิศักดิ์\n3.ขอรูปเข้าพบลูกค้า ขอเป็นไฟล์ PDF\n4.ขอรูปสถานประกอบการ ขอเป็นไฟล์ PDF\n5.แก้ไขแผนที่ตั้งกิจการใหม่\nสถานะ&#58; ขอเอกสารประกอบกิจการพิจารณา · ผู้บันทึก&#58; ฝ้าย ณัฐญา CF HQ (Nattaya.Pho@dohome.co.th) · เวลา&#58; 2026-12-02T07&#58;52&#58;07.660Z · ความคิดเห็น&#58; 1.ขอ STM ของเดือน ต.ค.-69 เต็มเดือน ของบัญชี SCB ออมทรัพย์ 899-252391-8 (ครั้งที่3)\nสถานะ&#58; ผ่านการพิจารณาเบื้องต้น · ผู้บันทึก&#58; ฝ้าย ณัฐญา CF HQ (Nattaya.Pho@dohome.co.th) · เวลา&#58; 2026-12-04T06&#58;44&#58;00.507Z · ความคิดเห็น&#58; 1.ขอ STM ของเดือน ต.ค.-69 เต็มเดือน ของบัญชี SCB ออมทรัพย์ 899-252391-8 (ครั้งที่3)",
-    "Comment_Approve": "1.ขอ STM ของเดือน ต.ค.-69 เต็มเดือน ของบัญชี SCB ออมทรัพย์ 899-252391-8 (ครั้งที่3)",
-    "field_169": "1.ขอ STM ของเดือน ต.ค.-69 เต็มเดือน ของบัญชี SCB ออมทรัพย์ 899-252391-8 (ครั้งที่3)",
+    "Approve History": "<div class=\"ExternalClassC7C0DF2A932B4F58954B26ADCCF30153\">ผ่านการพิจารณาเบื้องต้น · 2026-10-30T10&#58;09&#58;59.679Z · ฝ้าย ณัฐญา CF HQ (Nattaya.Pho@dohome.co.th)</div>\nสถานะ&#58; ขอเอกสารประกอบกิจการพิจารณา · ผู้บันทึก&#58; ฟิล์ม ปิยธิดา CF HQ (Piyatida.Mali@dohome.co.th) · เวลา&#58; 2026-11-24T09&#58;20&#58;15.198Z · ความคิดเห็น&#58; 1.ขอ STM ของเดือน ต.ค.-69 เต็มเดือน ของบัญชี SCB ออมทรัพย์ 899-252391-8\n2.ขอทราบความสัมพันธ์ของ คุณอดิศักดิ์\n3.ขอรูปเข้าพบลูกค้า ขอเป็นไฟล์ PDF\n4.ขอรูปสถานประกอบการ ขอเป็นไฟล์ PDF\n5.แก้ไขแผนที่ตั้งกิจการใหม่\nสถานะ&#58; ขอเอกสารประกอบกิจการพิจารณา · ผู้บันทึก&#58; ฝ้าย ณัฐญา CF HQ (Nattaya.Pho@dohome.co.th) · เวลา&#58; 2026-12-02T07&#58;52&#58;07.660Z · ความคิดเห็น&#58; 1.ขอ STM ของเดือน ต.ค.-69 เต็มเดือน ของบัญชี SCB ออมทรัพย์ 899-252391-8 (ครั้งที่3)\nสถานะ&#58; ผ่านการพิจารณาเบื้องต้น · ผู้บันทึก&#58; ฝ้าย ณัฐญา CF HQ (Nattaya.Pho@dohome.co.th) · เวลา&#58; 2026-12-04T06&#58;44&#58;00.507Z · ความคิดเห็น&#58; 1.ขอ STM ของเดือน ต.ค.-69 เต็มเดือน ของบัญชี SCB ออมทรัพย์ 899-252391-8 (ครั้งที่3)\nสถานะ&#58; อนุมัติ-KYC · ผู้บันทึก&#58; ฟิล์ม ปิยธิดา CF HQ (Piyatida.Mali@dohome.co.th) · เวลา&#58; 2026-12-11T10&#58;52&#58;24.641Z · ความคิดเห็น&#58; วงเงินที่อนุมัติ&#58; 200,000 บาท",
+    "field_167": "<div class=\"ExternalClassC7C0DF2A932B4F58954B26ADCCF30153\">ผ่านการพิจารณาเบื้องต้น · 2026-10-30T10&#58;09&#58;59.679Z · ฝ้าย ณัฐญา CF HQ (Nattaya.Pho@dohome.co.th)</div>\nสถานะ&#58; ขอเอกสารประกอบกิจการพิจารณา · ผู้บันทึก&#58; ฟิล์ม ปิยธิดา CF HQ (Piyatida.Mali@dohome.co.th) · เวลา&#58; 2026-11-24T09&#58;20&#58;15.198Z · ความคิดเห็น&#58; 1.ขอ STM ของเดือน ต.ค.-69 เต็มเดือน ของบัญชี SCB ออมทรัพย์ 899-252391-8\n2.ขอทราบความสัมพันธ์ของ คุณอดิศักดิ์\n3.ขอรูปเข้าพบลูกค้า ขอเป็นไฟล์ PDF\n4.ขอรูปสถานประกอบการ ขอเป็นไฟล์ PDF\n5.แก้ไขแผนที่ตั้งกิจการใหม่\nสถานะ&#58; ขอเอกสารประกอบกิจการพิจารณา · ผู้บันทึก&#58; ฝ้าย ณัฐญา CF HQ (Nattaya.Pho@dohome.co.th) · เวลา&#58; 2026-12-02T07&#58;52&#58;07.660Z · ความคิดเห็น&#58; 1.ขอ STM ของเดือน ต.ค.-69 เต็มเดือน ของบัญชี SCB ออมทรัพย์ 899-252391-8 (ครั้งที่3)\nสถานะ&#58; ผ่านการพิจารณาเบื้องต้น · ผู้บันทึก&#58; ฝ้าย ณัฐญา CF HQ (Nattaya.Pho@dohome.co.th) · เวลา&#58; 2026-12-04T06&#58;44&#58;00.507Z · ความคิดเห็น&#58; 1.ขอ STM ของเดือน ต.ค.-69 เต็มเดือน ของบัญชี SCB ออมทรัพย์ 899-252391-8 (ครั้งที่3)\nสถานะ&#58; อนุมัติ-KYC · ผู้บันทึก&#58; ฟิล์ม ปิยธิดา CF HQ (Piyatida.Mali@dohome.co.th) · เวลา&#58; 2026-12-11T10&#58;52&#58;24.641Z · ความคิดเห็น&#58; วงเงินที่อนุมัติ&#58; 200,000 บาท",
+    "Comment_Approve": "วงเงินที่อนุมัติ: 200,000 บาท",
+    "field_169": "วงเงินที่อนุมัติ: 200,000 บาท",
     "Group": "ทีมขาย-D2-D3-สินเชื่อ",
     "field_170": "ทีมขาย-D2-D3-สินเชื่อ",
     "AdditionalNotes": "English name: sangcharoenpanich\nOperator: เปิ้ล ศักดิ์สรร D3 SN / D3-SN@dohome.co.th / employee 1041159\nApproval route: ทีมขาย-D2-D3-สินเชื่อ / Store Operation / SNOO",
@@ -123075,13 +123079,13 @@
     "id": "1475",
     "ชนิดเนื้อหา": "Item",
     "ContentType": "Item",
-    "ปรับเปลี่ยนเมื่อ": "2026-12-04T06:44:01Z",
-    "Modified": "2026-12-04T06:44:01Z",
+    "ปรับเปลี่ยนเมื่อ": "2026-12-11T10:52:26Z",
+    "Modified": "2026-12-11T10:52:26Z",
     "Created": "2026-10-30T09:47:34Z",
     "AuthorLookupId": "557",
-    "EditorLookupId": "2285",
-    "เวอร์ชัน": "44.0",
-    "_UIVersionString": "44.0",
+    "EditorLookupId": "2132",
+    "เวอร์ชัน": "45.0",
+    "_UIVersionString": "45.0",
     "สิ่งที่แนบมา": true,
     "Attachments": true,
     "ชื่อเรื่อง": "ใบทะเบียนพาณิชย์",
@@ -123094,7 +123098,7 @@
     "AppEditorLookupId": "40",
     "_ID": 1475
    },
-   "_search": "\"7e3387b9-fa1e-4009-a7e4-163d000f2d7b,44\" ใบทะเบียนพาณิชย์ ใบทะเบียนพาณิชย์ 103509251 103509251 existing existing store operation store operation แสงเจริญพานิช แสงเจริญพานิช snoo snoo 2026-12-02t07:37:48z 2026-12-02t07:37:48z ผ่านการพิจารณาเบื้องต้น ผ่านการพิจารณาเบื้องต้น คำขอเปิดวงเงินลูกค้าใหม่ คำขอเปิดวงเงินลูกค้าใหม่ 500000 500000 เปิ้ล ศักดิ์สรร d3 sn เปิ้ล ศักดิ์สรร d3 sn 11/23/2020 17:00:00 11/23/2020 17:00:00 1329900159361 1329900159361 สังขะ สังขะ สังขะ สังขะ สุรินทร์ สุรินทร์ kyc-001475 kyc-001475 0641426198 0641426198 แสงเจริญพานิช แสงเจริญพานิช ร้านค้าช่วง ร้านค้าช่วง นาย ไตรรัตน์ ตังวัฒนา นาย ไตรรัตน์ ตังวัฒนา เจ้าของร้าน เจ้าของร้าน 0641426198 0641426198 30 30 30 30 ใบทะเบียนพาณิชย์ ใบทะเบียนพาณิชย์ ประเภทธุรกิจ:ขายวัสดุก่อสร้าง\nลักษณะการซื้อ:จัดซื้อวัสดุก่อสร้างต่อเนื่องมาตลอด\nระยะเวลาดำเนินธุรกิจ:ประมาณ 6 ปี\nผู้บริหารหลัก:นาย ไตรรัตน์ ตังวัฒนา\nลักษณะธุรกิจ:ขายวัสดุก่อสร้าง\nมุมมองด้าน kyc (สำหรับ sales):บริษัทกำลังเติบโตและเป็นลูกค้าประจำซื้อกับดูโฮมเป็นเวลานานแล้ว\nลักษณะพฤติกรรมลูกค้า:การซื้อเป็นลักษณะซื้อสินค้ากลุ่มทุกกลุ่มเพื่อนำไปขายให้กับลูกค้ารับเหมา ลูกค้าบ้าน หน่วยงานราชการ วัด ประเภทธุรกิจ:ขายวัสดุก่อสร้าง\nลักษณะการซื้อ:จัดซื้อวัสดุก่อสร้างต่อเนื่องมาตลอด\nระยะเวลาดำเนินธุรกิจ:ประมาณ 6 ปี\nผู้บริหารหลัก:นาย ไตรรัตน์ ตังวัฒนา\nลักษณะธุรกิจ:ขายวัสดุก่อสร้าง\nมุมมองด้าน kyc (สำหรับ sales):บริษัทกำลังเติบโตและเป็นลูกค้าประจำซื้อกับดูโฮมเป็นเวลานานแล้ว\nลักษณะพฤติกรรมลูกค้า:การซื้อเป็นลักษณะซื้อสินค้ากลุ่มทุกกลุ่มเพื่อนำไปขายให้กับลูกค้ารับเหมา ลูกค้าบ้าน หน่วยงานราชการ วัด d3-sn@dohome.co.th d3-sn@dohome.co.th 0831667768 0831667768 0831667768 0831667768 0831667768 0831667768 gm-sn@dohome.co.th gm-sn@dohome.co.th 0987985800 0987985800 12/04/2026 06:44:00 12/04/2026 06:44:00 2026-10-30t09:47:34z 10/30/2026 09:47:34 เปิ้ล ศักดิ์สรร d3 sn เปิ้ล ศักดิ์สรร d3 sn เปิ้ล ศักดิ์สรร d3 sn เปิ้ล ศักดิ์สรร d3 sn 821,821/1  ม.1  821,821/1  ม.1  32150 32150 เปิ้ล ศักดิ์สรร d3 sn เปิ้ล ศักดิ์สรร d3 sn ฝ้าย ณัฐญา cf hq ฝ้าย ณัฐญา cf hq nattaya.pho@dohome.co.th nattaya.pho@dohome.co.th 1041159 1041159 https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1475/01_เอกสารร้านแสงเจริญพานิช.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1475/01_เอกสารร้านแสงเจริญพานิช.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1475/02_แผนที่และภาพเข้าพบลูกค้า.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1475/02_แผนที่และภาพเข้าพบลูกค้า.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1475/03_ภาพร้านและสต็อกสินค้า.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1475/03_ภาพร้านและสต็อกสินค้า.pdf d3-sn@dohome.co.th d3-sn@dohome.co.th english name: sangcharoenpanich\noperator: เปิ้ล ศักดิ์สรร d3 sn / d3-sn@dohome.co.th / employee 1041159\napproval route: ทีมขาย-d2-d3-สินเชื่อ / store operation / snoo english name: sangcharoenpanich\noperator: เปิ้ล ศักดิ์สรร d3 sn / d3-sn@dohome.co.th / employee 1041159\napproval route: ทีมขาย-d2-d3-สินเชื่อ / store operation / snoo https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1475/04_สเตจเม้น.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1475/04_สเตจเม้น.pdf d3-sn@dohome.co.th d3-sn@dohome.co.th <div class=\"externalclassc7c0df2a932b4f58954b26adccf30153\">ผ่านการพิจารณาเบื้องต้น · 2026-10-30t10&#58;09&#58;59.679z · ฝ้าย ณัฐญา cf hq (nattaya.pho@dohome.co.th)</div>\nสถานะ&#58; ขอเอกสารประกอบกิจการพิจารณา · ผู้บันทึก&#58; ฟิล์ม ปิยธิดา cf hq (piyatida.mali@dohome.co.th) · เวลา&#58; 2026-11-24t09&#58;20&#58;15.198z · ความคิดเห็น&#58; 1.ขอ stm ของเดือน ต.ค.-69 เต็มเดือน ของบัญชี scb ออมทรัพย์ 899-252391-8\n2.ขอทราบความสัมพันธ์ของ คุณอดิศักดิ์\n3.ขอรูปเข้าพบลูกค้า ขอเป็นไฟล์ pdf\n4.ขอรูปสถานประกอบการ ขอเป็นไฟล์ pdf\n5.แก้ไขแผนที่ตั้งกิจการใหม่\nสถานะ&#58; ขอเอกสารประกอบกิจการพิจารณา · ผู้บันทึก&#58; ฝ้าย ณัฐญา cf hq (nattaya.pho@dohome.co.th) · เวลา&#58; 2026-12-02t07&#58;52&#58;07.660z · ความคิดเห็น&#58; 1.ขอ stm ของเดือน ต.ค.-69 เต็มเดือน ของบัญชี scb ออมทรัพย์ 899-252391-8 (ครั้งที่3)\nสถานะ&#58; ผ่านการพิจารณาเบื้องต้น · ผู้บันทึก&#58; ฝ้าย ณัฐญา cf hq (nattaya.pho@dohome.co.th) · เวลา&#58; 2026-12-04t06&#58;44&#58;00.507z · ความคิดเห็น&#58; 1.ขอ stm ของเดือน ต.ค.-69 เต็มเดือน ของบัญชี scb ออมทรัพย์ 899-252391-8 (ครั้งที่3) <div class=\"externalclassc7c0df2a932b4f58954b26adccf30153\">ผ่านการพิจารณาเบื้องต้น · 2026-10-30t10&#58;09&#58;59.679z · ฝ้าย ณัฐญา cf hq (nattaya.pho@dohome.co.th)</div>\nสถานะ&#58; ขอเอกสารประกอบกิจการพิจารณา · ผู้บันทึก&#58; ฟิล์ม ปิยธิดา cf hq (piyatida.mali@dohome.co.th) · เวลา&#58; 2026-11-24t09&#58;20&#58;15.198z · ความคิดเห็น&#58; 1.ขอ stm ของเดือน ต.ค.-69 เต็มเดือน ของบัญชี scb ออมทรัพย์ 899-252391-8\n2.ขอทราบความสัมพันธ์ของ คุณอดิศักดิ์\n3.ขอรูปเข้าพบลูกค้า ขอเป็นไฟล์ pdf\n4.ขอรูปสถานประกอบการ ขอเป็นไฟล์ pdf\n5.แก้ไขแผนที่ตั้งกิจการใหม่\nสถานะ&#58; ขอเอกสารประกอบกิจการพิจารณา · ผู้บันทึก&#58; ฝ้าย ณัฐญา cf hq (nattaya.pho@dohome.co.th) · เวลา&#58; 2026-12-02t07&#58;52&#58;07.660z · ความคิดเห็น&#58; 1.ขอ stm ของเดือน ต.ค.-69 เต็มเดือน ของบัญชี scb ออมทรัพย์ 899-252391-8 (ครั้งที่3)\nสถานะ&#58; ผ่านการพิจารณาเบื้องต้น · ผู้บันทึก&#58; ฝ้าย ณัฐญา cf hq (nattaya.pho@dohome.co.th) · เวลา&#58; 2026-12-04t06&#58;44&#58;00.507z · ความคิดเห็น&#58; 1.ขอ stm ของเดือน ต.ค.-69 เต็มเดือน ของบัญชี scb ออมทรัพย์ 899-252391-8 (ครั้งที่3) 1.ขอ stm ของเดือน ต.ค.-69 เต็มเดือน ของบัญชี scb ออมทรัพย์ 899-252391-8 (ครั้งที่3) 1.ขอ stm ของเดือน ต.ค.-69 เต็มเดือน ของบัญชี scb ออมทรัพย์ 899-252391-8 (ครั้งที่3) ทีมขาย-d2-d3-สินเชื่อ ทีมขาย-d2-d3-สินเชื่อ english name: sangcharoenpanich\noperator: เปิ้ล ศักดิ์สรร d3 sn / d3-sn@dohome.co.th / employee 1041159\napproval route: ทีมขาย-d2-d3-สินเชื่อ / store operation / snoo english name: sangcharoenpanich\noperator: เปิ้ล ศักดิ์สรร d3 sn / d3-sn@dohome.co.th / employee 1041159\napproval route: ทีมขาย-d2-d3-สินเชื่อ / store operation / snoo sangcharoenpanich@gmail.com 1475 item item 2026-12-04t06:44:01z 2026-12-04t06:44:01z 2026-10-30t09:47:34z 557 2285 44.0 44.0 true true ใบทะเบียนพาณิชย์ ใบทะเบียนพาณิชย์ 0 0 0 0 40 40 1475"
+   "_search": "\"7e3387b9-fa1e-4009-a7e4-163d000f2d7b,45\" ใบทะเบียนพาณิชย์ ใบทะเบียนพาณิชย์ 103509251 103509251 existing existing store operation store operation แสงเจริญพานิช แสงเจริญพานิช snoo snoo 2026-12-02t07:37:48z 2026-12-02t07:37:48z อนุมัติ-kyc อนุมัติ-kyc คำขอเปิดวงเงินลูกค้าใหม่ คำขอเปิดวงเงินลูกค้าใหม่ 500000 500000 200000 200000 เปิ้ล ศักดิ์สรร d3 sn เปิ้ล ศักดิ์สรร d3 sn 11/23/2020 17:00:00 11/23/2020 17:00:00 1329900159361 1329900159361 สังขะ สังขะ สังขะ สังขะ สุรินทร์ สุรินทร์ kyc-001475 kyc-001475 0641426198 0641426198 แสงเจริญพานิช แสงเจริญพานิช ร้านค้าช่วง ร้านค้าช่วง นาย ไตรรัตน์ ตังวัฒนา นาย ไตรรัตน์ ตังวัฒนา เจ้าของร้าน เจ้าของร้าน 0641426198 0641426198 30 30 30 30 ใบทะเบียนพาณิชย์ ใบทะเบียนพาณิชย์ ประเภทธุรกิจ:ขายวัสดุก่อสร้าง\nลักษณะการซื้อ:จัดซื้อวัสดุก่อสร้างต่อเนื่องมาตลอด\nระยะเวลาดำเนินธุรกิจ:ประมาณ 6 ปี\nผู้บริหารหลัก:นาย ไตรรัตน์ ตังวัฒนา\nลักษณะธุรกิจ:ขายวัสดุก่อสร้าง\nมุมมองด้าน kyc (สำหรับ sales):บริษัทกำลังเติบโตและเป็นลูกค้าประจำซื้อกับดูโฮมเป็นเวลานานแล้ว\nลักษณะพฤติกรรมลูกค้า:การซื้อเป็นลักษณะซื้อสินค้ากลุ่มทุกกลุ่มเพื่อนำไปขายให้กับลูกค้ารับเหมา ลูกค้าบ้าน หน่วยงานราชการ วัด ประเภทธุรกิจ:ขายวัสดุก่อสร้าง\nลักษณะการซื้อ:จัดซื้อวัสดุก่อสร้างต่อเนื่องมาตลอด\nระยะเวลาดำเนินธุรกิจ:ประมาณ 6 ปี\nผู้บริหารหลัก:นาย ไตรรัตน์ ตังวัฒนา\nลักษณะธุรกิจ:ขายวัสดุก่อสร้าง\nมุมมองด้าน kyc (สำหรับ sales):บริษัทกำลังเติบโตและเป็นลูกค้าประจำซื้อกับดูโฮมเป็นเวลานานแล้ว\nลักษณะพฤติกรรมลูกค้า:การซื้อเป็นลักษณะซื้อสินค้ากลุ่มทุกกลุ่มเพื่อนำไปขายให้กับลูกค้ารับเหมา ลูกค้าบ้าน หน่วยงานราชการ วัด d3-sn@dohome.co.th d3-sn@dohome.co.th 0831667768 0831667768 0831667768 0831667768 0831667768 0831667768 gm-sn@dohome.co.th gm-sn@dohome.co.th 0987985800 0987985800 12/11/2026 10:52:24 12/11/2026 10:52:24 2026-10-30t09:47:34z 10/30/2026 09:47:34 เปิ้ล ศักดิ์สรร d3 sn เปิ้ล ศักดิ์สรร d3 sn เปิ้ล ศักดิ์สรร d3 sn เปิ้ล ศักดิ์สรร d3 sn 821,821/1  ม.1  821,821/1  ม.1  32150 32150 เปิ้ล ศักดิ์สรร d3 sn เปิ้ล ศักดิ์สรร d3 sn ฟิล์ม ปิยธิดา cf hq ฟิล์ม ปิยธิดา cf hq piyatida.mali@dohome.co.th piyatida.mali@dohome.co.th 1041159 1041159 12/11/2026 10:52:24 12/11/2026 10:52:24 https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1475/01_เอกสารร้านแสงเจริญพานิช.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1475/01_เอกสารร้านแสงเจริญพานิช.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1475/02_แผนที่และภาพเข้าพบลูกค้า.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1475/02_แผนที่และภาพเข้าพบลูกค้า.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1475/03_ภาพร้านและสต็อกสินค้า.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1475/03_ภาพร้านและสต็อกสินค้า.pdf d3-sn@dohome.co.th d3-sn@dohome.co.th english name: sangcharoenpanich\noperator: เปิ้ล ศักดิ์สรร d3 sn / d3-sn@dohome.co.th / employee 1041159\napproval route: ทีมขาย-d2-d3-สินเชื่อ / store operation / snoo english name: sangcharoenpanich\noperator: เปิ้ล ศักดิ์สรร d3 sn / d3-sn@dohome.co.th / employee 1041159\napproval route: ทีมขาย-d2-d3-สินเชื่อ / store operation / snoo https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1475/04_สเตจเม้น.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1475/04_สเตจเม้น.pdf d3-sn@dohome.co.th d3-sn@dohome.co.th <div class=\"externalclassc7c0df2a932b4f58954b26adccf30153\">ผ่านการพิจารณาเบื้องต้น · 2026-10-30t10&#58;09&#58;59.679z · ฝ้าย ณัฐญา cf hq (nattaya.pho@dohome.co.th)</div>\nสถานะ&#58; ขอเอกสารประกอบกิจการพิจารณา · ผู้บันทึก&#58; ฟิล์ม ปิยธิดา cf hq (piyatida.mali@dohome.co.th) · เวลา&#58; 2026-11-24t09&#58;20&#58;15.198z · ความคิดเห็น&#58; 1.ขอ stm ของเดือน ต.ค.-69 เต็มเดือน ของบัญชี scb ออมทรัพย์ 899-252391-8\n2.ขอทราบความสัมพันธ์ของ คุณอดิศักดิ์\n3.ขอรูปเข้าพบลูกค้า ขอเป็นไฟล์ pdf\n4.ขอรูปสถานประกอบการ ขอเป็นไฟล์ pdf\n5.แก้ไขแผนที่ตั้งกิจการใหม่\nสถานะ&#58; ขอเอกสารประกอบกิจการพิจารณา · ผู้บันทึก&#58; ฝ้าย ณัฐญา cf hq (nattaya.pho@dohome.co.th) · เวลา&#58; 2026-12-02t07&#58;52&#58;07.660z · ความคิดเห็น&#58; 1.ขอ stm ของเดือน ต.ค.-69 เต็มเดือน ของบัญชี scb ออมทรัพย์ 899-252391-8 (ครั้งที่3)\nสถานะ&#58; ผ่านการพิจารณาเบื้องต้น · ผู้บันทึก&#58; ฝ้าย ณัฐญา cf hq (nattaya.pho@dohome.co.th) · เวลา&#58; 2026-12-04t06&#58;44&#58;00.507z · ความคิดเห็น&#58; 1.ขอ stm ของเดือน ต.ค.-69 เต็มเดือน ของบัญชี scb ออมทรัพย์ 899-252391-8 (ครั้งที่3)\nสถานะ&#58; อนุมัติ-kyc · ผู้บันทึก&#58; ฟิล์ม ปิยธิดา cf hq (piyatida.mali@dohome.co.th) · เวลา&#58; 2026-12-11t10&#58;52&#58;24.641z · ความคิดเห็น&#58; วงเงินที่อนุมัติ&#58; 200,000 บาท <div class=\"externalclassc7c0df2a932b4f58954b26adccf30153\">ผ่านการพิจารณาเบื้องต้น · 2026-10-30t10&#58;09&#58;59.679z · ฝ้าย ณัฐญา cf hq (nattaya.pho@dohome.co.th)</div>\nสถานะ&#58; ขอเอกสารประกอบกิจการพิจารณา · ผู้บันทึก&#58; ฟิล์ม ปิยธิดา cf hq (piyatida.mali@dohome.co.th) · เวลา&#58; 2026-11-24t09&#58;20&#58;15.198z · ความคิดเห็น&#58; 1.ขอ stm ของเดือน ต.ค.-69 เต็มเดือน ของบัญชี scb ออมทรัพย์ 899-252391-8\n2.ขอทราบความสัมพันธ์ของ คุณอดิศักดิ์\n3.ขอรูปเข้าพบลูกค้า ขอเป็นไฟล์ pdf\n4.ขอรูปสถานประกอบการ ขอเป็นไฟล์ pdf\n5.แก้ไขแผนที่ตั้งกิจการใหม่\nสถานะ&#58; ขอเอกสารประกอบกิจการพิจารณา · ผู้บันทึก&#58; ฝ้าย ณัฐญา cf hq (nattaya.pho@dohome.co.th) · เวลา&#58; 2026-12-02t07&#58;52&#58;07.660z · ความคิดเห็น&#58; 1.ขอ stm ของเดือน ต.ค.-69 เต็มเดือน ของบัญชี scb ออมทรัพย์ 899-252391-8 (ครั้งที่3)\nสถานะ&#58; ผ่านการพิจารณาเบื้องต้น · ผู้บันทึก&#58; ฝ้าย ณัฐญา cf hq (nattaya.pho@dohome.co.th) · เวลา&#58; 2026-12-04t06&#58;44&#58;00.507z · ความคิดเห็น&#58; 1.ขอ stm ของเดือน ต.ค.-69 เต็มเดือน ของบัญชี scb ออมทรัพย์ 899-252391-8 (ครั้งที่3)\nสถานะ&#58; อนุมัติ-kyc · ผู้บันทึก&#58; ฟิล์ม ปิยธิดา cf hq (piyatida.mali@dohome.co.th) · เวลา&#58; 2026-12-11t10&#58;52&#58;24.641z · ความคิดเห็น&#58; วงเงินที่อนุมัติ&#58; 200,000 บาท วงเงินที่อนุมัติ: 200,000 บาท วงเงินที่อนุมัติ: 200,000 บาท ทีมขาย-d2-d3-สินเชื่อ ทีมขาย-d2-d3-สินเชื่อ english name: sangcharoenpanich\noperator: เปิ้ล ศักดิ์สรร d3 sn / d3-sn@dohome.co.th / employee 1041159\napproval route: ทีมขาย-d2-d3-สินเชื่อ / store operation / snoo english name: sangcharoenpanich\noperator: เปิ้ล ศักดิ์สรร d3 sn / d3-sn@dohome.co.th / employee 1041159\napproval route: ทีมขาย-d2-d3-สินเชื่อ / store operation / snoo sangcharoenpanich@gmail.com 1475 item item 2026-12-11t10:52:26z 2026-12-11t10:52:26z 2026-10-30t09:47:34z 557 2132 45.0 45.0 true true ใบทะเบียนพาณิชย์ ใบทะเบียนพาณิชย์ 0 0 0 0 40 40 1475"
   },
   {
    "id": 1476,
@@ -136083,7 +136087,7 @@
    "distribution": null,
    "branch": "PTOO",
    "ts": "2026-11-13T03:57:59Z",
-   "status": "ผ่านการพิจารณาเบื้องต้น",
+   "status": "อนุมัติ-KYC",
    "typeRequest": "คำขอเปิดวงเงินลูกค้าใหม่",
    "limitNum": 5000000.0,
    "limitOther": 0,
@@ -136097,7 +136101,7 @@
    "land": null,
    "contact": "นางสาวนิภาพรรณ แซ่เตียว",
    "_raw": {
-    "@odata.etag": "\"f2361d29-67a6-4137-b670-b4989618d9e0,43\"",
+    "@odata.etag": "\"f2361d29-67a6-4137-b670-b4989618d9e0,44\"",
     "Title": "บริษัท จํากัด",
     "LinkTitle": "บริษัท จํากัด",
     "Customer_id": "104644442",
@@ -136112,12 +136116,14 @@
     "field_7": "PTOO",
     "Request TimeStamp": "2026-11-13T03:57:59Z",
     "field_8": "2026-11-13T03:57:59Z",
-    "Status": "ผ่านการพิจารณาเบื้องต้น",
-    "field_9": "ผ่านการพิจารณาเบื้องต้น",
+    "Status": "อนุมัติ-KYC",
+    "field_9": "อนุมัติ-KYC",
     "Type_Request": "คำขอเปิดวงเงินลูกค้าใหม่",
     "field_11": "คำขอเปิดวงเงินลูกค้าใหม่",
     "limit": "5000000",
     "field_12": "5000000",
+    "CraditApprove": "5000000",
+    "field_13": "5000000",
     "Owner": "น๊อต ศักดิ์พิพัฒน์ SG PT",
     "field_16": "น๊อต ศักดิ์พิพัฒน์ SG PT",
     "Data": "09/14/2003 17:00:00",
@@ -136160,8 +136166,8 @@
     "field_84": "0954204473",
     "branch_manager": "GM-PT@dohome.co.th",
     "field_89": "GM-PT@dohome.co.th",
-    "Credit Action Timestamp": "11/16/2026 10:23:14",
-    "field_95": "11/16/2026 10:23:14",
+    "Credit Action Timestamp": "12/11/2026 10:53:18",
+    "field_95": "12/11/2026 10:53:18",
     "สร้างเมื่อ": "2026-11-11T00:01:04Z",
     "field_98": "11/11/2026 00:01:03",
     "ปรับเปลี่ยนโดย": "น๊อต ศักดิ์พิพัฒน์ SG PT",
@@ -136174,12 +136180,14 @@
     "field_106": "82140",
     "CreateDocument": "น๊อต ศักดิ์พิพัฒน์ SG PT",
     "field_112": "น๊อต ศักดิ์พิพัฒน์ SG PT",
-    "AppCredit": "ฝ้าย ณัฐญา CF HQ",
-    "field_115": "ฝ้าย ณัฐญา CF HQ",
-    "AppAssCredit": "Nattaya.Pho@dohome.co.th",
-    "field_117": "Nattaya.Pho@dohome.co.th",
+    "AppCredit": "ฟิล์ม ปิยธิดา CF HQ",
+    "field_115": "ฟิล์ม ปิยธิดา CF HQ",
+    "AppAssCredit": "Piyatida.Mali@dohome.co.th",
+    "field_117": "Piyatida.Mali@dohome.co.th",
     "NumberCreateDocument": "1065056",
     "field_118": "1065056",
+    "1credittime": "12/11/2026 10:53:18",
+    "field_137": "12/11/2026 10:53:18",
     "linkPicture": "https://dohomegroup.sharepoint.com/sites/AC-Accounting/Lists/DemoApp/Attachments/1569/01_ภาพถ่ายกิจการ-ภาพกิจการ.pdf",
     "field_154": "https://dohomegroup.sharepoint.com/sites/AC-Accounting/Lists/DemoApp/Attachments/1569/01_ภาพถ่ายกิจการ-ภาพกิจการ.pdf",
     "LinkPictureCustomer": "https://dohomegroup.sharepoint.com/sites/AC-Accounting/Lists/DemoApp/Attachments/1569/02_แผนที่ตั้งภาพเข้าพบลูกค้า-โลเคชั่นที่ตั้ง.pdf",
@@ -136194,8 +136202,10 @@
     "field_165": "https://dohomegroup.sharepoint.com/sites/AC-Accounting/Lists/DemoApp/Attachments/1569/03_ผลตรวจคดี-ตรวจคดีบริษัท เพชรถลางกร๊ป จำกัด.pdf",
     "Approve Edit": "Sakphipat.Tho@dohome.co.th",
     "field_166": "Sakphipat.Tho@dohome.co.th",
-    "Approve History": "<div class=\"ExternalClass9E2DD44216AB47298538F9F170C05DD9\">ไม่ผ่านการพิจารณาเบื้องต้น · 2026-11-11T06&#58;25&#58;48.257Z · ฝ้าย ณัฐญา CF HQ (Nattaya.Pho@dohome.co.th) · เหตุผล&#58; 1.ขอใบเสร็จภพ.30\n2.ขอแผนที่ตั้งใหม่</div>\nไม่ผ่านการพิจารณาเบื้องต้น · เหตุผล&#58; 1.ขาดภพ.30+ใบเสร็จ เดือนมค.69-กย.69\nผ่านการพิจารณาเบื้องต้น",
-    "field_167": "<div class=\"ExternalClass9E2DD44216AB47298538F9F170C05DD9\">ไม่ผ่านการพิจารณาเบื้องต้น · 2026-11-11T06&#58;25&#58;48.257Z · ฝ้าย ณัฐญา CF HQ (Nattaya.Pho@dohome.co.th) · เหตุผล&#58; 1.ขอใบเสร็จภพ.30\n2.ขอแผนที่ตั้งใหม่</div>\nไม่ผ่านการพิจารณาเบื้องต้น · เหตุผล&#58; 1.ขาดภพ.30+ใบเสร็จ เดือนมค.69-กย.69\nผ่านการพิจารณาเบื้องต้น",
+    "Approve History": "<div class=\"ExternalClass9E2DD44216AB47298538F9F170C05DD9\">ไม่ผ่านการพิจารณาเบื้องต้น · 2026-11-11T06&#58;25&#58;48.257Z · ฝ้าย ณัฐญา CF HQ (Nattaya.Pho@dohome.co.th) · เหตุผล&#58; 1.ขอใบเสร็จภพ.30\n2.ขอแผนที่ตั้งใหม่</div>\nไม่ผ่านการพิจารณาเบื้องต้น · เหตุผล&#58; 1.ขาดภพ.30+ใบเสร็จ เดือนมค.69-กย.69\nผ่านการพิจารณาเบื้องต้น\nสถานะ&#58; อนุมัติ-KYC · ผู้บันทึก&#58; ฟิล์ม ปิยธิดา CF HQ (Piyatida.Mali@dohome.co.th) · เวลา&#58; 2026-12-11T10&#58;53&#58;18.033Z · ความคิดเห็น&#58; วงเงินที่อนุมัติ&#58; 5,000,000 บาท",
+    "field_167": "<div class=\"ExternalClass9E2DD44216AB47298538F9F170C05DD9\">ไม่ผ่านการพิจารณาเบื้องต้น · 2026-11-11T06&#58;25&#58;48.257Z · ฝ้าย ณัฐญา CF HQ (Nattaya.Pho@dohome.co.th) · เหตุผล&#58; 1.ขอใบเสร็จภพ.30\n2.ขอแผนที่ตั้งใหม่</div>\nไม่ผ่านการพิจารณาเบื้องต้น · เหตุผล&#58; 1.ขาดภพ.30+ใบเสร็จ เดือนมค.69-กย.69\nผ่านการพิจารณาเบื้องต้น\nสถานะ&#58; อนุมัติ-KYC · ผู้บันทึก&#58; ฟิล์ม ปิยธิดา CF HQ (Piyatida.Mali@dohome.co.th) · เวลา&#58; 2026-12-11T10&#58;53&#58;18.033Z · ความคิดเห็น&#58; วงเงินที่อนุมัติ&#58; 5,000,000 บาท",
+    "Comment_Approve": "วงเงินที่อนุมัติ: 5,000,000 บาท",
+    "field_169": "วงเงินที่อนุมัติ: 5,000,000 บาท",
     "Group": "ทีมขาย-D2-D3-สินเชื่อ",
     "field_170": "ทีมขาย-D2-D3-สินเชื่อ",
     "AdditionalNotes": "English name: บริษัท เพชรถลาง กรุ๊ป จำกัด\nCollateral type: เงินสด\nน๊อต ศักดิ์พิพัฒน์ SG PT | 2026-11-11T00:01:03.280Z\nOperator: น๊อต ศักดิ์พิพัฒน์ SG PT / Sakphipat.Tho@dohome.co.th / employee 1065056\nApproval route: ทีมขาย-D2-D3-สินเชื่อ / Store Operation / PTOO",
@@ -136205,13 +136215,13 @@
     "id": "1569",
     "ชนิดเนื้อหา": "Item",
     "ContentType": "Item",
-    "ปรับเปลี่ยนเมื่อ": "2026-11-16T10:23:15Z",
-    "Modified": "2026-11-16T10:23:15Z",
+    "ปรับเปลี่ยนเมื่อ": "2026-12-11T10:53:21Z",
+    "Modified": "2026-12-11T10:53:21Z",
     "Created": "2026-11-11T00:01:04Z",
     "AuthorLookupId": "2879",
-    "EditorLookupId": "2285",
-    "เวอร์ชัน": "43.0",
-    "_UIVersionString": "43.0",
+    "EditorLookupId": "2132",
+    "เวอร์ชัน": "44.0",
+    "_UIVersionString": "44.0",
     "สิ่งที่แนบมา": true,
     "Attachments": true,
     "ชื่อเรื่อง": "บริษัท จํากัด",
@@ -136224,7 +136234,7 @@
     "AppEditorLookupId": "40",
     "_ID": 1569
    },
-   "_search": "\"f2361d29-67a6-4137-b670-b4989618d9e0,43\" บริษัท จํากัด บริษัท จํากัด 104644442 104644442 lead lead store operation store operation บริษัท เพชรถลาง กรุ๊ป จำกัด บริษัท เพชรถลาง กรุ๊ป จำกัด ptoo ptoo 2026-11-13t03:57:59z 2026-11-13t03:57:59z ผ่านการพิจารณาเบื้องต้น ผ่านการพิจารณาเบื้องต้น คำขอเปิดวงเงินลูกค้าใหม่ คำขอเปิดวงเงินลูกค้าใหม่ 5000000 5000000 น๊อต ศักดิ์พิพัฒน์ sg pt น๊อต ศักดิ์พิพัฒน์ sg pt 09/14/2003 17:00:00 09/14/2003 17:00:00 0825546000247 0825546000247 หล่อยูง หล่อยูง ตะกั่วทุ่ง ตะกั่วทุ่ง พังงา พังงา kyc-001569 kyc-001569 0815977680 0815977680 บริษัท เพชรถลาง กรุ๊ป จำกัด บริษัท เพชรถลาง กรุ๊ป จำกัด ร้านค้าช่วง ร้านค้าช่วง นางสาวนิภาพรรณ แซ่เตียว นางสาวนิภาพรรณ แซ่เตียว กรรมการ กรรมการ 0815977680 0815977680 30 30 30 30 บริษัท จํากัด บริษัท จํากัด เงินสด เงินสด ประเภทธุรกิจ\n23951 การผลิตผลิตภัณฑ์คอนกรีตเพื่อใช้ในงานก่อสร้าง\nวัตถุประสงค์\nประกอบกิจการผลิตแผ่นพื้นคอนกรีต เสาเข็ม ตลอดจนผลิตภัณฑ์ที่เกี่ยวข้องกับคอนกรีต เพื่อจำหน่าย\n\nมุมมองด้าน kyc \nลูกค้าสั่งเหล็กมาเพื่อประกอบการทำผลิตภัณฑ์คอนกรีตอยูู่ตลอด ทั้งทำตามออเดอร์และทำมาสต๊อกหน้าร้าน\n\n ประเภทธุรกิจ\n23951 การผลิตผลิตภัณฑ์คอนกรีตเพื่อใช้ในงานก่อสร้าง\nวัตถุประสงค์\nประกอบกิจการผลิตแผ่นพื้นคอนกรีต เสาเข็ม ตลอดจนผลิตภัณฑ์ที่เกี่ยวข้องกับคอนกรีต เพื่อจำหน่าย\n\nมุมมองด้าน kyc \nลูกค้าสั่งเหล็กมาเพื่อประกอบการทำผลิตภัณฑ์คอนกรีตอยูู่ตลอด ทั้งทำตามออเดอร์และทำมาสต๊อกหน้าร้าน\n\n sakphipat.tho@dohome.co.th sakphipat.tho@dohome.co.th 0954204473 0954204473 gm-pt@dohome.co.th gm-pt@dohome.co.th 11/16/2026 10:23:14 11/16/2026 10:23:14 2026-11-11t00:01:04z 11/11/2026 00:01:03 น๊อต ศักดิ์พิพัฒน์ sg pt น๊อต ศักดิ์พิพัฒน์ sg pt น๊อต ศักดิ์พิพัฒน์ sg pt น๊อต ศักดิ์พิพัฒน์ sg pt 58 หมู่ที่ 5  58 หมู่ที่ 5  82140 82140 น๊อต ศักดิ์พิพัฒน์ sg pt น๊อต ศักดิ์พิพัฒน์ sg pt ฝ้าย ณัฐญา cf hq ฝ้าย ณัฐญา cf hq nattaya.pho@dohome.co.th nattaya.pho@dohome.co.th 1065056 1065056 https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1569/01_ภาพถ่ายกิจการ-ภาพกิจการ.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1569/01_ภาพถ่ายกิจการ-ภาพกิจการ.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1569/02_แผนที่ตั้งภาพเข้าพบลูกค้า-โลเคชั่นที่ตั้ง.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1569/02_แผนที่ตั้งภาพเข้าพบลูกค้า-โลเคชั่นที่ตั้ง.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1569/02_แผนที่ตั้งภาพเข้าพบลูกค้า-ตำแหน่งที่ตั้ง.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1569/02_แผนที่ตั้งภาพเข้าพบลูกค้า-ตำแหน่งที่ตั้ง.pdf sakdinan.yan@dohome.co.th sakdinan.yan@dohome.co.th https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1569/03_ผลตรวจคดี-ผลตรวจคดี.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1569/03_ผลตรวจคดี-ผลตรวจคดี.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1569/03_ผลตรวจคดี-ตรวจคดีบริษัท เพชรถลางกร๊ป จำกัด.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1569/03_ผลตรวจคดี-ตรวจคดีบริษัท เพชรถลางกร๊ป จำกัด.pdf sakphipat.tho@dohome.co.th sakphipat.tho@dohome.co.th <div class=\"externalclass9e2dd44216ab47298538f9f170c05dd9\">ไม่ผ่านการพิจารณาเบื้องต้น · 2026-11-11t06&#58;25&#58;48.257z · ฝ้าย ณัฐญา cf hq (nattaya.pho@dohome.co.th) · เหตุผล&#58; 1.ขอใบเสร็จภพ.30\n2.ขอแผนที่ตั้งใหม่</div>\nไม่ผ่านการพิจารณาเบื้องต้น · เหตุผล&#58; 1.ขาดภพ.30+ใบเสร็จ เดือนมค.69-กย.69\nผ่านการพิจารณาเบื้องต้น <div class=\"externalclass9e2dd44216ab47298538f9f170c05dd9\">ไม่ผ่านการพิจารณาเบื้องต้น · 2026-11-11t06&#58;25&#58;48.257z · ฝ้าย ณัฐญา cf hq (nattaya.pho@dohome.co.th) · เหตุผล&#58; 1.ขอใบเสร็จภพ.30\n2.ขอแผนที่ตั้งใหม่</div>\nไม่ผ่านการพิจารณาเบื้องต้น · เหตุผล&#58; 1.ขาดภพ.30+ใบเสร็จ เดือนมค.69-กย.69\nผ่านการพิจารณาเบื้องต้น ทีมขาย-d2-d3-สินเชื่อ ทีมขาย-d2-d3-สินเชื่อ english name: บริษัท เพชรถลาง กรุ๊ป จำกัด\ncollateral type: เงินสด\nน๊อต ศักดิ์พิพัฒน์ sg pt | 2026-11-11t00:01:03.280z\noperator: น๊อต ศักดิ์พิพัฒน์ sg pt / sakphipat.tho@dohome.co.th / employee 1065056\napproval route: ทีมขาย-d2-d3-สินเชื่อ / store operation / ptoo english name: บริษัท เพชรถลาง กรุ๊ป จำกัด\ncollateral type: เงินสด\nน๊อต ศักดิ์พิพัฒน์ sg pt | 2026-11-11t00:01:03.280z\noperator: น๊อต ศักดิ์พิพัฒน์ sg pt / sakphipat.tho@dohome.co.th / employee 1065056\napproval route: ทีมขาย-d2-d3-สินเชื่อ / store operation / ptoo https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1569/03_ผลตรวจคดี-ผลตรวจคดี.1.pdf petchthalang@hotmil.com 1569 item item 2026-11-16t10:23:15z 2026-11-16t10:23:15z 2026-11-11t00:01:04z 2879 2285 43.0 43.0 true true บริษัท จํากัด บริษัท จํากัด 0 0 0 0 40 40 1569"
+   "_search": "\"f2361d29-67a6-4137-b670-b4989618d9e0,44\" บริษัท จํากัด บริษัท จํากัด 104644442 104644442 lead lead store operation store operation บริษัท เพชรถลาง กรุ๊ป จำกัด บริษัท เพชรถลาง กรุ๊ป จำกัด ptoo ptoo 2026-11-13t03:57:59z 2026-11-13t03:57:59z อนุมัติ-kyc อนุมัติ-kyc คำขอเปิดวงเงินลูกค้าใหม่ คำขอเปิดวงเงินลูกค้าใหม่ 5000000 5000000 5000000 5000000 น๊อต ศักดิ์พิพัฒน์ sg pt น๊อต ศักดิ์พิพัฒน์ sg pt 09/14/2003 17:00:00 09/14/2003 17:00:00 0825546000247 0825546000247 หล่อยูง หล่อยูง ตะกั่วทุ่ง ตะกั่วทุ่ง พังงา พังงา kyc-001569 kyc-001569 0815977680 0815977680 บริษัท เพชรถลาง กรุ๊ป จำกัด บริษัท เพชรถลาง กรุ๊ป จำกัด ร้านค้าช่วง ร้านค้าช่วง นางสาวนิภาพรรณ แซ่เตียว นางสาวนิภาพรรณ แซ่เตียว กรรมการ กรรมการ 0815977680 0815977680 30 30 30 30 บริษัท จํากัด บริษัท จํากัด เงินสด เงินสด ประเภทธุรกิจ\n23951 การผลิตผลิตภัณฑ์คอนกรีตเพื่อใช้ในงานก่อสร้าง\nวัตถุประสงค์\nประกอบกิจการผลิตแผ่นพื้นคอนกรีต เสาเข็ม ตลอดจนผลิตภัณฑ์ที่เกี่ยวข้องกับคอนกรีต เพื่อจำหน่าย\n\nมุมมองด้าน kyc \nลูกค้าสั่งเหล็กมาเพื่อประกอบการทำผลิตภัณฑ์คอนกรีตอยูู่ตลอด ทั้งทำตามออเดอร์และทำมาสต๊อกหน้าร้าน\n\n ประเภทธุรกิจ\n23951 การผลิตผลิตภัณฑ์คอนกรีตเพื่อใช้ในงานก่อสร้าง\nวัตถุประสงค์\nประกอบกิจการผลิตแผ่นพื้นคอนกรีต เสาเข็ม ตลอดจนผลิตภัณฑ์ที่เกี่ยวข้องกับคอนกรีต เพื่อจำหน่าย\n\nมุมมองด้าน kyc \nลูกค้าสั่งเหล็กมาเพื่อประกอบการทำผลิตภัณฑ์คอนกรีตอยูู่ตลอด ทั้งทำตามออเดอร์และทำมาสต๊อกหน้าร้าน\n\n sakphipat.tho@dohome.co.th sakphipat.tho@dohome.co.th 0954204473 0954204473 gm-pt@dohome.co.th gm-pt@dohome.co.th 12/11/2026 10:53:18 12/11/2026 10:53:18 2026-11-11t00:01:04z 11/11/2026 00:01:03 น๊อต ศักดิ์พิพัฒน์ sg pt น๊อต ศักดิ์พิพัฒน์ sg pt น๊อต ศักดิ์พิพัฒน์ sg pt น๊อต ศักดิ์พิพัฒน์ sg pt 58 หมู่ที่ 5  58 หมู่ที่ 5  82140 82140 น๊อต ศักดิ์พิพัฒน์ sg pt น๊อต ศักดิ์พิพัฒน์ sg pt ฟิล์ม ปิยธิดา cf hq ฟิล์ม ปิยธิดา cf hq piyatida.mali@dohome.co.th piyatida.mali@dohome.co.th 1065056 1065056 12/11/2026 10:53:18 12/11/2026 10:53:18 https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1569/01_ภาพถ่ายกิจการ-ภาพกิจการ.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1569/01_ภาพถ่ายกิจการ-ภาพกิจการ.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1569/02_แผนที่ตั้งภาพเข้าพบลูกค้า-โลเคชั่นที่ตั้ง.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1569/02_แผนที่ตั้งภาพเข้าพบลูกค้า-โลเคชั่นที่ตั้ง.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1569/02_แผนที่ตั้งภาพเข้าพบลูกค้า-ตำแหน่งที่ตั้ง.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1569/02_แผนที่ตั้งภาพเข้าพบลูกค้า-ตำแหน่งที่ตั้ง.pdf sakdinan.yan@dohome.co.th sakdinan.yan@dohome.co.th https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1569/03_ผลตรวจคดี-ผลตรวจคดี.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1569/03_ผลตรวจคดี-ผลตรวจคดี.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1569/03_ผลตรวจคดี-ตรวจคดีบริษัท เพชรถลางกร๊ป จำกัด.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1569/03_ผลตรวจคดี-ตรวจคดีบริษัท เพชรถลางกร๊ป จำกัด.pdf sakphipat.tho@dohome.co.th sakphipat.tho@dohome.co.th <div class=\"externalclass9e2dd44216ab47298538f9f170c05dd9\">ไม่ผ่านการพิจารณาเบื้องต้น · 2026-11-11t06&#58;25&#58;48.257z · ฝ้าย ณัฐญา cf hq (nattaya.pho@dohome.co.th) · เหตุผล&#58; 1.ขอใบเสร็จภพ.30\n2.ขอแผนที่ตั้งใหม่</div>\nไม่ผ่านการพิจารณาเบื้องต้น · เหตุผล&#58; 1.ขาดภพ.30+ใบเสร็จ เดือนมค.69-กย.69\nผ่านการพิจารณาเบื้องต้น\nสถานะ&#58; อนุมัติ-kyc · ผู้บันทึก&#58; ฟิล์ม ปิยธิดา cf hq (piyatida.mali@dohome.co.th) · เวลา&#58; 2026-12-11t10&#58;53&#58;18.033z · ความคิดเห็น&#58; วงเงินที่อนุมัติ&#58; 5,000,000 บาท <div class=\"externalclass9e2dd44216ab47298538f9f170c05dd9\">ไม่ผ่านการพิจารณาเบื้องต้น · 2026-11-11t06&#58;25&#58;48.257z · ฝ้าย ณัฐญา cf hq (nattaya.pho@dohome.co.th) · เหตุผล&#58; 1.ขอใบเสร็จภพ.30\n2.ขอแผนที่ตั้งใหม่</div>\nไม่ผ่านการพิจารณาเบื้องต้น · เหตุผล&#58; 1.ขาดภพ.30+ใบเสร็จ เดือนมค.69-กย.69\nผ่านการพิจารณาเบื้องต้น\nสถานะ&#58; อนุมัติ-kyc · ผู้บันทึก&#58; ฟิล์ม ปิยธิดา cf hq (piyatida.mali@dohome.co.th) · เวลา&#58; 2026-12-11t10&#58;53&#58;18.033z · ความคิดเห็น&#58; วงเงินที่อนุมัติ&#58; 5,000,000 บาท วงเงินที่อนุมัติ: 5,000,000 บาท วงเงินที่อนุมัติ: 5,000,000 บาท ทีมขาย-d2-d3-สินเชื่อ ทีมขาย-d2-d3-สินเชื่อ english name: บริษัท เพชรถลาง กรุ๊ป จำกัด\ncollateral type: เงินสด\nน๊อต ศักดิ์พิพัฒน์ sg pt | 2026-11-11t00:01:03.280z\noperator: น๊อต ศักดิ์พิพัฒน์ sg pt / sakphipat.tho@dohome.co.th / employee 1065056\napproval route: ทีมขาย-d2-d3-สินเชื่อ / store operation / ptoo english name: บริษัท เพชรถลาง กรุ๊ป จำกัด\ncollateral type: เงินสด\nน๊อต ศักดิ์พิพัฒน์ sg pt | 2026-11-11t00:01:03.280z\noperator: น๊อต ศักดิ์พิพัฒน์ sg pt / sakphipat.tho@dohome.co.th / employee 1065056\napproval route: ทีมขาย-d2-d3-สินเชื่อ / store operation / ptoo https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1569/03_ผลตรวจคดี-ผลตรวจคดี.1.pdf petchthalang@hotmil.com 1569 item item 2026-12-11t10:53:21z 2026-12-11t10:53:21z 2026-11-11t00:01:04z 2879 2132 44.0 44.0 true true บริษัท จํากัด บริษัท จํากัด 0 0 0 0 40 40 1569"
   },
   {
    "id": 1570,
@@ -141431,7 +141441,7 @@
    "distribution": "ทีมขาย-D2-D3-สินเชื่อ",
    "branch": "BNOO",
    "ts": "2026-11-14T04:30:18Z",
-   "status": "ผ่านการพิจารณาเบื้องต้น",
+   "status": "อนุมัติ-KYC",
    "typeRequest": "คำขอเปิดวงเงินลูกค้าใหม่",
    "limitNum": 2000000.0,
    "limitOther": 0,
@@ -141445,7 +141455,7 @@
    "land": "ที่ดิน",
    "contact": "ส้ม",
    "_raw": {
-    "@odata.etag": "\"f44c16a0-cb98-4813-99f8-1533d506548a,12\"",
+    "@odata.etag": "\"f44c16a0-cb98-4813-99f8-1533d506548a,13\"",
     "Title": "บริษัท จํากัด",
     "LinkTitle": "บริษัท จํากัด",
     "Customer_id": "102410020",
@@ -141462,12 +141472,14 @@
     "field_7": "BNOO",
     "Request TimeStamp": "2026-11-14T04:30:18Z",
     "field_8": "2026-11-14T04:30:18Z",
-    "Status": "ผ่านการพิจารณาเบื้องต้น",
-    "field_9": "ผ่านการพิจารณาเบื้องต้น",
+    "Status": "อนุมัติ-KYC",
+    "field_9": "อนุมัติ-KYC",
     "Type_Request": "คำขอเปิดวงเงินลูกค้าใหม่",
     "field_11": "คำขอเปิดวงเงินลูกค้าใหม่",
     "limit": "2000000",
     "field_12": "2000000",
+    "CraditApprove": "2000000",
+    "field_13": "2000000",
     "Owner": "มิตร นิมิต SG BN",
     "field_16": "มิตร นิมิต SG BN",
     "Data": "12/03/2019 10:00:00",
@@ -141520,8 +141532,8 @@
     "field_86": "0924606381",
     "branch_manager": "GM-BN@dohome.co.th",
     "field_89": "GM-BN@dohome.co.th",
-    "Credit Action Timestamp": "11/17/2026 10:09:47",
-    "field_95": "11/17/2026 10:09:47",
+    "Credit Action Timestamp": "12/11/2026 04:48:24",
+    "field_95": "12/11/2026 04:48:24",
     "สร้างเมื่อ": "2026-11-13T14:48:44Z",
     "field_98": "11/13/2026 14:48:48",
     "ปรับเปลี่ยนโดย": "มิตร นิมิต SG BN",
@@ -141534,12 +141546,14 @@
     "field_106": "10250",
     "CreateDocument": "มิตร นิมิต SG BN",
     "field_112": "มิตร นิมิต SG BN",
-    "AppCredit": "อ้อน นภิศชนัญญ์ CF HQ",
-    "field_115": "อ้อน นภิศชนัญญ์ CF HQ",
-    "AppAssCredit": "Naphitchanan.Su@dohome.co.th",
-    "field_117": "Naphitchanan.Su@dohome.co.th",
+    "AppCredit": "ฟิล์ม ปิยธิดา CF HQ",
+    "field_115": "ฟิล์ม ปิยธิดา CF HQ",
+    "AppAssCredit": "Piyatida.Mali@dohome.co.th",
+    "field_117": "Piyatida.Mali@dohome.co.th",
     "NumberCreateDocument": "1069828",
     "field_118": "1069828",
+    "1credittime": "12/11/2026 04:48:24",
+    "field_137": "12/11/2026 04:48:24",
     "linkPicture": "https://dohomegroup.sharepoint.com/sites/AC-Accounting/Lists/DemoApp/Attachments/1608/01_ภาพถ่ายกิจการ-แผนที่บริษัท รูปเข้าพบลูกค้า รูปถ่ายบริษัท.pdf",
     "field_154": "https://dohomegroup.sharepoint.com/sites/AC-Accounting/Lists/DemoApp/Attachments/1608/01_ภาพถ่ายกิจการ-แผนที่บริษัท รูปเข้าพบลูกค้า รูปถ่ายบริษัท.pdf",
     "LinkPictureCustomer": "https://dohomegroup.sharepoint.com/sites/AC-Accounting/Lists/DemoApp/Attachments/1608/02_แผนที่ตั้ง-แผนที่บริษัท รูปเข้าพบลูกค้า รูปถ่ายบริษัท.pdf",
@@ -141552,8 +141566,10 @@
     "field_165": "https://dohomegroup.sharepoint.com/sites/AC-Accounting/Lists/DemoApp/Attachments/1608/04_ขอสินเชื่อเพื่อเป็นค่าวัสดุก่อสร้างสถานประกอบ-ภพ30ปี69 1-9.pdf",
     "Approve Edit": "NIMIT.AR@dohome.co.th",
     "field_166": "NIMIT.AR@dohome.co.th",
-    "Approve History": "<div class=\"ExternalClass2BB77EC0980643C896E80DBE334A2239\">สถานะ&#58; ผ่านการพิจารณาเบื้องต้น · ผู้บันทึก&#58; อ้อน นภิศชนัญญ์ CF HQ (Naphitchanan.Su@dohome.co.th) · เวลา&#58; 2026-11-17T10&#58;09&#58;47.747Z · ความคิดเห็น&#58; -</div>",
-    "field_167": "<div class=\"ExternalClass2BB77EC0980643C896E80DBE334A2239\">สถานะ&#58; ผ่านการพิจารณาเบื้องต้น · ผู้บันทึก&#58; อ้อน นภิศชนัญญ์ CF HQ (Naphitchanan.Su@dohome.co.th) · เวลา&#58; 2026-11-17T10&#58;09&#58;47.747Z · ความคิดเห็น&#58; -</div>",
+    "Approve History": "<div class=\"ExternalClass2BB77EC0980643C896E80DBE334A2239\">สถานะ&#58; ผ่านการพิจารณาเบื้องต้น · ผู้บันทึก&#58; อ้อน นภิศชนัญญ์ CF HQ (Naphitchanan.Su@dohome.co.th) · เวลา&#58; 2026-11-17T10&#58;09&#58;47.747Z · ความคิดเห็น&#58; -</div>\nสถานะ&#58; อนุมัติ-KYC · ผู้บันทึก&#58; ฟิล์ม ปิยธิดา CF HQ (Piyatida.Mali@dohome.co.th) · เวลา&#58; 2026-12-11T04&#58;48&#58;24.481Z · ความคิดเห็น&#58; วงเงินที่อนุมัติ&#58; 2,000,000 บาท",
+    "field_167": "<div class=\"ExternalClass2BB77EC0980643C896E80DBE334A2239\">สถานะ&#58; ผ่านการพิจารณาเบื้องต้น · ผู้บันทึก&#58; อ้อน นภิศชนัญญ์ CF HQ (Naphitchanan.Su@dohome.co.th) · เวลา&#58; 2026-11-17T10&#58;09&#58;47.747Z · ความคิดเห็น&#58; -</div>\nสถานะ&#58; อนุมัติ-KYC · ผู้บันทึก&#58; ฟิล์ม ปิยธิดา CF HQ (Piyatida.Mali@dohome.co.th) · เวลา&#58; 2026-12-11T04&#58;48&#58;24.481Z · ความคิดเห็น&#58; วงเงินที่อนุมัติ&#58; 2,000,000 บาท",
+    "Comment_Approve": "วงเงินที่อนุมัติ: 2,000,000 บาท",
+    "field_169": "วงเงินที่อนุมัติ: 2,000,000 บาท",
     "Group": "ทีมขาย-D2-D3-สินเชื่อ",
     "field_170": "ทีมขาย-D2-D3-สินเชื่อ",
     "AdditionalNotes": "English name: NIMIT CORPORATION CO., LTD.\nCollateral type: ที่ดิน\nมิตร นิมิต SG BN | 2026-11-13T14:48:48.942Z\nOperator: มิตร นิมิต SG BN / NIMIT.AR@dohome.co.th / employee 1069828\nApproval route: ทีมขาย-D2-D3-สินเชื่อ / Store Operation / BNOO",
@@ -141565,13 +141581,13 @@
     "id": "1608",
     "ชนิดเนื้อหา": "Item",
     "ContentType": "Item",
-    "ปรับเปลี่ยนเมื่อ": "2026-11-17T10:09:52Z",
-    "Modified": "2026-11-17T10:09:52Z",
+    "ปรับเปลี่ยนเมื่อ": "2026-12-11T04:48:25Z",
+    "Modified": "2026-12-11T04:48:25Z",
     "Created": "2026-11-13T14:48:44Z",
     "AuthorLookupId": "2009",
-    "EditorLookupId": "4578",
-    "เวอร์ชัน": "12.0",
-    "_UIVersionString": "12.0",
+    "EditorLookupId": "2132",
+    "เวอร์ชัน": "13.0",
+    "_UIVersionString": "13.0",
     "สิ่งที่แนบมา": true,
     "Attachments": true,
     "ชื่อเรื่อง": "บริษัท จํากัด",
@@ -141584,7 +141600,7 @@
     "AppEditorLookupId": "40",
     "_ID": 1608
    },
-   "_search": "\"f44c16a0-cb98-4813-99f8-1533d506548a,12\" บริษัท จํากัด บริษัท จํากัด 102410020 102410020 existing existing store operation store operation ทีมขาย-d2-d3-สินเชื่อ ทีมขาย-d2-d3-สินเชื่อ บริษัท นิมิต คอร์ปอเรชั่น จำกัด บริษัท นิมิต คอร์ปอเรชั่น จำกัด bnoo bnoo 2026-11-14t04:30:18z 2026-11-14t04:30:18z ผ่านการพิจารณาเบื้องต้น ผ่านการพิจารณาเบื้องต้น คำขอเปิดวงเงินลูกค้าใหม่ คำขอเปิดวงเงินลูกค้าใหม่ 2000000 2000000 มิตร นิมิต sg bn มิตร นิมิต sg bn 12/03/2019 10:00:00 12/03/2019 10:00:00 0135562027703 0135562027703 พัฒนาการ พัฒนาการ สวนหลวง สวนหลวง กรุงเทพมหานคร กรุงเทพมหานคร kyc-001608 kyc-001608 0631565259 0631565259 บริษัท นิมิต คอร์ปอเรชั่น จำกัด บริษัท นิมิต คอร์ปอเรชั่น จำกัด อื่นๆ อื่นๆ ส้ม ส้ม จัดซื้อ จัดซื้อ 0631565259 0631565259 30 30 30 30 ที่ดิน ที่ดิน ที่ดิน ที่ดิน ปลอดภาระ ปลอดภาระ ปลอดภาระ ปลอดภาระ 00000 00000 บริษัท จํากัด บริษัท จํากัด ที่ดิน ที่ดิน ประเภทธุรกิจ: การติดตั้งส่วนประกอบอาคารและการตกแต่งภายใน\nลักษณ์การซื้อ: จัดซื้อวัสดุก่อสร้างและวัสดุตกแต่งภายใน\nระยะเวลาดำเนินธุรกิจ: 7ปี\nผู้บริหารหลัก: นายภูวนัย คำป้อง\n\nลักษณะธุรกิจ: การติดตั้งส่วนประกอบอาคารและการตกแต่งภายใน\nมุมมองด้านkyc (สำหรับ sales): ลูกค้ารับงานส่วนใหญ่กับเซ็นทรัลและโรงงาน\nลักษณะพฤติกรรมลูกค้า:การซื้อขายเป็นลักษณะหาซื้อสินค้าเอง ประเภทธุรกิจ: การติดตั้งส่วนประกอบอาคารและการตกแต่งภายใน\nลักษณ์การซื้อ: จัดซื้อวัสดุก่อสร้างและวัสดุตกแต่งภายใน\nระยะเวลาดำเนินธุรกิจ: 7ปี\nผู้บริหารหลัก: นายภูวนัย คำป้อง\n\nลักษณะธุรกิจ: การติดตั้งส่วนประกอบอาคารและการตกแต่งภายใน\nมุมมองด้านkyc (สำหรับ sales): ลูกค้ารับงานส่วนใหญ่กับเซ็นทรัลและโรงงาน\nลักษณะพฤติกรรมลูกค้า:การซื้อขายเป็นลักษณะหาซื้อสินค้าเอง nimit.ar@dohome.co.th nimit.ar@dohome.co.th 0924606381 0924606381 gm-bn@dohome.co.th gm-bn@dohome.co.th 11/17/2026 10:09:47 11/17/2026 10:09:47 2026-11-13t14:48:44z 11/13/2026 14:48:48 มิตร นิมิต sg bn มิตร นิมิต sg bn มิตร นิมิต sg bn มิตร นิมิต sg bn 565 ซอยพระรามเก้า 51 (ถนนเสรี 6) แขวงพัฒนาการ เขตสวนหลวง กรุงเทพมหานคร 10250  565 ซอยพระรามเก้า 51 (ถนนเสรี 6) แขวงพัฒนาการ เขตสวนหลวง กรุงเทพมหานคร 10250  10250 10250 มิตร นิมิต sg bn มิตร นิมิต sg bn อ้อน นภิศชนัญญ์ cf hq อ้อน นภิศชนัญญ์ cf hq naphitchanan.su@dohome.co.th naphitchanan.su@dohome.co.th 1069828 1069828 https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1608/01_ภาพถ่ายกิจการ-แผนที่บริษัท รูปเข้าพบลูกค้า รูปถ่ายบริษัท.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1608/01_ภาพถ่ายกิจการ-แผนที่บริษัท รูปเข้าพบลูกค้า รูปถ่ายบริษัท.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1608/02_แผนที่ตั้ง-แผนที่บริษัท รูปเข้าพบลูกค้า รูปถ่ายบริษัท.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1608/02_แผนที่ตั้ง-แผนที่บริษัท รูปเข้าพบลูกค้า รูปถ่ายบริษัท.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1608/03_ผลตรวจคดี-ตรวจสอบคดีบริษัท นิมิต และรูปถ่ายศาล.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1608/03_ผลตรวจคดี-ตรวจสอบคดีบริษัท นิมิต และรูปถ่ายศาล.pdf d3-bn@dohome.co.th d3-bn@dohome.co.th https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1608/04_ขอสินเชื่อเพื่อเป็นค่าวัสดุก่อสร้างสถานประกอบ-ภพ30ปี69 1-9.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1608/04_ขอสินเชื่อเพื่อเป็นค่าวัสดุก่อสร้างสถานประกอบ-ภพ30ปี69 1-9.pdf nimit.ar@dohome.co.th nimit.ar@dohome.co.th <div class=\"externalclass2bb77ec0980643c896e80dbe334a2239\">สถานะ&#58; ผ่านการพิจารณาเบื้องต้น · ผู้บันทึก&#58; อ้อน นภิศชนัญญ์ cf hq (naphitchanan.su@dohome.co.th) · เวลา&#58; 2026-11-17t10&#58;09&#58;47.747z · ความคิดเห็น&#58; -</div> <div class=\"externalclass2bb77ec0980643c896e80dbe334a2239\">สถานะ&#58; ผ่านการพิจารณาเบื้องต้น · ผู้บันทึก&#58; อ้อน นภิศชนัญญ์ cf hq (naphitchanan.su@dohome.co.th) · เวลา&#58; 2026-11-17t10&#58;09&#58;47.747z · ความคิดเห็น&#58; -</div> ทีมขาย-d2-d3-สินเชื่อ ทีมขาย-d2-d3-สินเชื่อ english name: nimit corporation co., ltd.\ncollateral type: ที่ดิน\nมิตร นิมิต sg bn | 2026-11-13t14:48:48.942z\noperator: มิตร นิมิต sg bn / nimit.ar@dohome.co.th / employee 1069828\napproval route: ทีมขาย-d2-d3-สินเชื่อ / store operation / bnoo english name: nimit corporation co., ltd.\ncollateral type: ที่ดิน\nมิตร นิมิต sg bn | 2026-11-13t14:48:48.942z\noperator: มิตร นิมิต sg bn / nimit.ar@dohome.co.th / employee 1069828\napproval route: ทีมขาย-d2-d3-สินเชื่อ / store operation / bnoo patcharee.s@nimitcorp.co.th การติดตั้งส่วนประกอบอาคารและอุปกรณ์ตกแต่งภายใน 43301 ค้าวัสดุและอุปกรณ์ก่อสร้าง พร้อมออกแบบ ตกแต่ง ติดตั้ง วัสดุและอุปกรณ์ก่อสร้าง 1608 item item 2026-11-17t10:09:52z 2026-11-17t10:09:52z 2026-11-13t14:48:44z 2009 4578 12.0 12.0 true true บริษัท จํากัด บริษัท จํากัด 0 0 0 0 40 40 1608"
+   "_search": "\"f44c16a0-cb98-4813-99f8-1533d506548a,13\" บริษัท จํากัด บริษัท จํากัด 102410020 102410020 existing existing store operation store operation ทีมขาย-d2-d3-สินเชื่อ ทีมขาย-d2-d3-สินเชื่อ บริษัท นิมิต คอร์ปอเรชั่น จำกัด บริษัท นิมิต คอร์ปอเรชั่น จำกัด bnoo bnoo 2026-11-14t04:30:18z 2026-11-14t04:30:18z อนุมัติ-kyc อนุมัติ-kyc คำขอเปิดวงเงินลูกค้าใหม่ คำขอเปิดวงเงินลูกค้าใหม่ 2000000 2000000 2000000 2000000 มิตร นิมิต sg bn มิตร นิมิต sg bn 12/03/2019 10:00:00 12/03/2019 10:00:00 0135562027703 0135562027703 พัฒนาการ พัฒนาการ สวนหลวง สวนหลวง กรุงเทพมหานคร กรุงเทพมหานคร kyc-001608 kyc-001608 0631565259 0631565259 บริษัท นิมิต คอร์ปอเรชั่น จำกัด บริษัท นิมิต คอร์ปอเรชั่น จำกัด อื่นๆ อื่นๆ ส้ม ส้ม จัดซื้อ จัดซื้อ 0631565259 0631565259 30 30 30 30 ที่ดิน ที่ดิน ที่ดิน ที่ดิน ปลอดภาระ ปลอดภาระ ปลอดภาระ ปลอดภาระ 00000 00000 บริษัท จํากัด บริษัท จํากัด ที่ดิน ที่ดิน ประเภทธุรกิจ: การติดตั้งส่วนประกอบอาคารและการตกแต่งภายใน\nลักษณ์การซื้อ: จัดซื้อวัสดุก่อสร้างและวัสดุตกแต่งภายใน\nระยะเวลาดำเนินธุรกิจ: 7ปี\nผู้บริหารหลัก: นายภูวนัย คำป้อง\n\nลักษณะธุรกิจ: การติดตั้งส่วนประกอบอาคารและการตกแต่งภายใน\nมุมมองด้านkyc (สำหรับ sales): ลูกค้ารับงานส่วนใหญ่กับเซ็นทรัลและโรงงาน\nลักษณะพฤติกรรมลูกค้า:การซื้อขายเป็นลักษณะหาซื้อสินค้าเอง ประเภทธุรกิจ: การติดตั้งส่วนประกอบอาคารและการตกแต่งภายใน\nลักษณ์การซื้อ: จัดซื้อวัสดุก่อสร้างและวัสดุตกแต่งภายใน\nระยะเวลาดำเนินธุรกิจ: 7ปี\nผู้บริหารหลัก: นายภูวนัย คำป้อง\n\nลักษณะธุรกิจ: การติดตั้งส่วนประกอบอาคารและการตกแต่งภายใน\nมุมมองด้านkyc (สำหรับ sales): ลูกค้ารับงานส่วนใหญ่กับเซ็นทรัลและโรงงาน\nลักษณะพฤติกรรมลูกค้า:การซื้อขายเป็นลักษณะหาซื้อสินค้าเอง nimit.ar@dohome.co.th nimit.ar@dohome.co.th 0924606381 0924606381 gm-bn@dohome.co.th gm-bn@dohome.co.th 12/11/2026 04:48:24 12/11/2026 04:48:24 2026-11-13t14:48:44z 11/13/2026 14:48:48 มิตร นิมิต sg bn มิตร นิมิต sg bn มิตร นิมิต sg bn มิตร นิมิต sg bn 565 ซอยพระรามเก้า 51 (ถนนเสรี 6) แขวงพัฒนาการ เขตสวนหลวง กรุงเทพมหานคร 10250  565 ซอยพระรามเก้า 51 (ถนนเสรี 6) แขวงพัฒนาการ เขตสวนหลวง กรุงเทพมหานคร 10250  10250 10250 มิตร นิมิต sg bn มิตร นิมิต sg bn ฟิล์ม ปิยธิดา cf hq ฟิล์ม ปิยธิดา cf hq piyatida.mali@dohome.co.th piyatida.mali@dohome.co.th 1069828 1069828 12/11/2026 04:48:24 12/11/2026 04:48:24 https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1608/01_ภาพถ่ายกิจการ-แผนที่บริษัท รูปเข้าพบลูกค้า รูปถ่ายบริษัท.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1608/01_ภาพถ่ายกิจการ-แผนที่บริษัท รูปเข้าพบลูกค้า รูปถ่ายบริษัท.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1608/02_แผนที่ตั้ง-แผนที่บริษัท รูปเข้าพบลูกค้า รูปถ่ายบริษัท.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1608/02_แผนที่ตั้ง-แผนที่บริษัท รูปเข้าพบลูกค้า รูปถ่ายบริษัท.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1608/03_ผลตรวจคดี-ตรวจสอบคดีบริษัท นิมิต และรูปถ่ายศาล.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1608/03_ผลตรวจคดี-ตรวจสอบคดีบริษัท นิมิต และรูปถ่ายศาล.pdf d3-bn@dohome.co.th d3-bn@dohome.co.th https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1608/04_ขอสินเชื่อเพื่อเป็นค่าวัสดุก่อสร้างสถานประกอบ-ภพ30ปี69 1-9.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1608/04_ขอสินเชื่อเพื่อเป็นค่าวัสดุก่อสร้างสถานประกอบ-ภพ30ปี69 1-9.pdf nimit.ar@dohome.co.th nimit.ar@dohome.co.th <div class=\"externalclass2bb77ec0980643c896e80dbe334a2239\">สถานะ&#58; ผ่านการพิจารณาเบื้องต้น · ผู้บันทึก&#58; อ้อน นภิศชนัญญ์ cf hq (naphitchanan.su@dohome.co.th) · เวลา&#58; 2026-11-17t10&#58;09&#58;47.747z · ความคิดเห็น&#58; -</div>\nสถานะ&#58; อนุมัติ-kyc · ผู้บันทึก&#58; ฟิล์ม ปิยธิดา cf hq (piyatida.mali@dohome.co.th) · เวลา&#58; 2026-12-11t04&#58;48&#58;24.481z · ความคิดเห็น&#58; วงเงินที่อนุมัติ&#58; 2,000,000 บาท <div class=\"externalclass2bb77ec0980643c896e80dbe334a2239\">สถานะ&#58; ผ่านการพิจารณาเบื้องต้น · ผู้บันทึก&#58; อ้อน นภิศชนัญญ์ cf hq (naphitchanan.su@dohome.co.th) · เวลา&#58; 2026-11-17t10&#58;09&#58;47.747z · ความคิดเห็น&#58; -</div>\nสถานะ&#58; อนุมัติ-kyc · ผู้บันทึก&#58; ฟิล์ม ปิยธิดา cf hq (piyatida.mali@dohome.co.th) · เวลา&#58; 2026-12-11t04&#58;48&#58;24.481z · ความคิดเห็น&#58; วงเงินที่อนุมัติ&#58; 2,000,000 บาท วงเงินที่อนุมัติ: 2,000,000 บาท วงเงินที่อนุมัติ: 2,000,000 บาท ทีมขาย-d2-d3-สินเชื่อ ทีมขาย-d2-d3-สินเชื่อ english name: nimit corporation co., ltd.\ncollateral type: ที่ดิน\nมิตร นิมิต sg bn | 2026-11-13t14:48:48.942z\noperator: มิตร นิมิต sg bn / nimit.ar@dohome.co.th / employee 1069828\napproval route: ทีมขาย-d2-d3-สินเชื่อ / store operation / bnoo english name: nimit corporation co., ltd.\ncollateral type: ที่ดิน\nมิตร นิมิต sg bn | 2026-11-13t14:48:48.942z\noperator: มิตร นิมิต sg bn / nimit.ar@dohome.co.th / employee 1069828\napproval route: ทีมขาย-d2-d3-สินเชื่อ / store operation / bnoo patcharee.s@nimitcorp.co.th การติดตั้งส่วนประกอบอาคารและอุปกรณ์ตกแต่งภายใน 43301 ค้าวัสดุและอุปกรณ์ก่อสร้าง พร้อมออกแบบ ตกแต่ง ติดตั้ง วัสดุและอุปกรณ์ก่อสร้าง 1608 item item 2026-12-11t04:48:25z 2026-12-11t04:48:25z 2026-11-13t14:48:44z 2009 2132 13.0 13.0 true true บริษัท จํากัด บริษัท จํากัด 0 0 0 0 40 40 1608"
   },
   {
    "id": 1609,
@@ -158154,7 +158170,7 @@
    "distribution": "ทีมขาย-D2-D3-สินเชื่อ",
    "branch": "BWOO",
    "ts": "2026-11-25T02:50:29Z",
-   "status": "ผ่านการพิจารณาเบื้องต้น",
+   "status": "อนุมัติ-KYC",
    "typeRequest": "คำขอเปิดวงเงินลูกค้าใหม่",
    "limitNum": 500000.0,
    "limitOther": 0,
@@ -158168,7 +158184,7 @@
    "land": null,
    "contact": "ลลิตา ติ๊บปาละ",
    "_raw": {
-    "@odata.etag": "\"b4cd9777-3606-4e7d-bc9e-8c77ed760d6d,32\"",
+    "@odata.etag": "\"b4cd9777-3606-4e7d-bc9e-8c77ed760d6d,33\"",
     "Title": "บริษัท จํากัด",
     "LinkTitle": "บริษัท จํากัด",
     "Customer_id": "101312857",
@@ -158185,12 +158201,14 @@
     "field_7": "BWOO",
     "Request TimeStamp": "2026-11-25T02:50:29Z",
     "field_8": "2026-11-25T02:50:29Z",
-    "Status": "ผ่านการพิจารณาเบื้องต้น",
-    "field_9": "ผ่านการพิจารณาเบื้องต้น",
+    "Status": "อนุมัติ-KYC",
+    "field_9": "อนุมัติ-KYC",
     "Type_Request": "คำขอเปิดวงเงินลูกค้าใหม่",
     "field_11": "คำขอเปิดวงเงินลูกค้าใหม่",
     "limit": "500000",
     "field_12": "500000",
+    "CraditApprove": "200000",
+    "field_13": "200000",
     "Owner": "ผึ้ง สุภาพันธ์ D2 BW",
     "field_16": "ผึ้ง สุภาพันธ์ D2 BW",
     "Data": "01/19/1997 10:00:00",
@@ -158231,8 +158249,8 @@
     "field_84": "0921312255",
     "branch_manager": "gm-bw@dohome.co.th",
     "field_89": "gm-bw@dohome.co.th",
-    "Credit Action Timestamp": "12/04/2026 01:25:15",
-    "field_95": "12/04/2026 01:25:15",
+    "Credit Action Timestamp": "12/11/2026 09:54:40",
+    "field_95": "12/11/2026 09:54:40",
     "สร้างเมื่อ": "2026-11-20T04:31:32Z",
     "field_98": "11/20/2026 04:31:29",
     "ปรับเปลี่ยนโดย": "ผึ้ง สุภาพันธ์ D2 BW",
@@ -158245,12 +158263,14 @@
     "field_106": "21140",
     "CreateDocument": "ผึ้ง สุภาพันธ์ D2 BW",
     "field_112": "ผึ้ง สุภาพันธ์ D2 BW",
-    "AppCredit": "ฝ้าย ณัฐญา CF HQ",
-    "field_115": "ฝ้าย ณัฐญา CF HQ",
-    "AppAssCredit": "Nattaya.Pho@dohome.co.th",
-    "field_117": "Nattaya.Pho@dohome.co.th",
+    "AppCredit": "ฟิล์ม ปิยธิดา CF HQ",
+    "field_115": "ฟิล์ม ปิยธิดา CF HQ",
+    "AppAssCredit": "Piyatida.Mali@dohome.co.th",
+    "field_117": "Piyatida.Mali@dohome.co.th",
     "NumberCreateDocument": "1078114",
     "field_118": "1078114",
+    "1credittime": "12/11/2026 09:54:40",
+    "field_137": "12/11/2026 09:54:40",
     "linkPicture": "https://dohomegroup.sharepoint.com/sites/AC-Accounting/Lists/DemoApp/Attachments/1728/01_ภาพถ่ายกิจการ-เข้าพบลูกค้า.pdf",
     "field_154": "https://dohomegroup.sharepoint.com/sites/AC-Accounting/Lists/DemoApp/Attachments/1728/01_ภาพถ่ายกิจการ-เข้าพบลูกค้า.pdf",
     "LinkPictureCustomer": "https://dohomegroup.sharepoint.com/sites/AC-Accounting/Lists/DemoApp/Attachments/1728/01_ภาพถ่ายกิจการ-รูปหน้าโรงงาน.pdf",
@@ -158265,10 +158285,10 @@
     "field_165": "https://dohomegroup.sharepoint.com/sites/AC-Accounting/Lists/DemoApp/Attachments/1728/02_แผนที่ตั้ง-เข้าพบลูกค้า.pdf",
     "Approve Edit": "D2-bw@dohome.co.th",
     "field_166": "D2-bw@dohome.co.th",
-    "Approve History": "<div class=\"ExternalClass57DBFC3CB90145D8A8B0E407FE86EB66\">สถานะ&#58; ขอเอกสารประกอบกิจการพิจารณา · ผู้บันทึก&#58; ฝ้าย ณัฐญา CF HQ (Nattaya.Pho@dohome.co.th) · เวลา&#58; 2026-11-25T02&#58;12&#58;26.151Z · ความคิดเห็น&#58; ขอแผนที่ตั้งกิจการค่ะ</div>\nสถานะ&#58; ขอเอกสารประกอบกิจการพิจารณา · ผู้บันทึก&#58; ฝ้าย ณัฐญา CF HQ (Nattaya.Pho@dohome.co.th) · เวลา&#58; 2026-12-02T06&#58;19&#58;55.689Z · ความคิดเห็น&#58; ขอแผนที่ตั้งกิจการค่ะ\nสถานะ&#58; ผ่านการพิจารณาเบื้องต้น · ผู้บันทึก&#58; ฝ้าย ณัฐญา CF HQ (Nattaya.Pho@dohome.co.th) · เวลา&#58; 2026-12-04T01&#58;25&#58;15.611Z · ความคิดเห็น&#58; ขอแผนที่ตั้งกิจการค่ะ",
-    "field_167": "<div class=\"ExternalClass57DBFC3CB90145D8A8B0E407FE86EB66\">สถานะ&#58; ขอเอกสารประกอบกิจการพิจารณา · ผู้บันทึก&#58; ฝ้าย ณัฐญา CF HQ (Nattaya.Pho@dohome.co.th) · เวลา&#58; 2026-11-25T02&#58;12&#58;26.151Z · ความคิดเห็น&#58; ขอแผนที่ตั้งกิจการค่ะ</div>\nสถานะ&#58; ขอเอกสารประกอบกิจการพิจารณา · ผู้บันทึก&#58; ฝ้าย ณัฐญา CF HQ (Nattaya.Pho@dohome.co.th) · เวลา&#58; 2026-12-02T06&#58;19&#58;55.689Z · ความคิดเห็น&#58; ขอแผนที่ตั้งกิจการค่ะ\nสถานะ&#58; ผ่านการพิจารณาเบื้องต้น · ผู้บันทึก&#58; ฝ้าย ณัฐญา CF HQ (Nattaya.Pho@dohome.co.th) · เวลา&#58; 2026-12-04T01&#58;25&#58;15.611Z · ความคิดเห็น&#58; ขอแผนที่ตั้งกิจการค่ะ",
-    "Comment_Approve": "ขอแผนที่ตั้งกิจการค่ะ",
-    "field_169": "ขอแผนที่ตั้งกิจการค่ะ",
+    "Approve History": "<div class=\"ExternalClass57DBFC3CB90145D8A8B0E407FE86EB66\">สถานะ&#58; ขอเอกสารประกอบกิจการพิจารณา · ผู้บันทึก&#58; ฝ้าย ณัฐญา CF HQ (Nattaya.Pho@dohome.co.th) · เวลา&#58; 2026-11-25T02&#58;12&#58;26.151Z · ความคิดเห็น&#58; ขอแผนที่ตั้งกิจการค่ะ</div>\nสถานะ&#58; ขอเอกสารประกอบกิจการพิจารณา · ผู้บันทึก&#58; ฝ้าย ณัฐญา CF HQ (Nattaya.Pho@dohome.co.th) · เวลา&#58; 2026-12-02T06&#58;19&#58;55.689Z · ความคิดเห็น&#58; ขอแผนที่ตั้งกิจการค่ะ\nสถานะ&#58; ผ่านการพิจารณาเบื้องต้น · ผู้บันทึก&#58; ฝ้าย ณัฐญา CF HQ (Nattaya.Pho@dohome.co.th) · เวลา&#58; 2026-12-04T01&#58;25&#58;15.611Z · ความคิดเห็น&#58; ขอแผนที่ตั้งกิจการค่ะ\nสถานะ&#58; อนุมัติ-KYC · ผู้บันทึก&#58; ฟิล์ม ปิยธิดา CF HQ (Piyatida.Mali@dohome.co.th) · เวลา&#58; 2026-12-11T09&#58;54&#58;40.121Z · ความคิดเห็น&#58; วงเงินที่อนุมัติ&#58; 200,000 บาท",
+    "field_167": "<div class=\"ExternalClass57DBFC3CB90145D8A8B0E407FE86EB66\">สถานะ&#58; ขอเอกสารประกอบกิจการพิจารณา · ผู้บันทึก&#58; ฝ้าย ณัฐญา CF HQ (Nattaya.Pho@dohome.co.th) · เวลา&#58; 2026-11-25T02&#58;12&#58;26.151Z · ความคิดเห็น&#58; ขอแผนที่ตั้งกิจการค่ะ</div>\nสถานะ&#58; ขอเอกสารประกอบกิจการพิจารณา · ผู้บันทึก&#58; ฝ้าย ณัฐญา CF HQ (Nattaya.Pho@dohome.co.th) · เวลา&#58; 2026-12-02T06&#58;19&#58;55.689Z · ความคิดเห็น&#58; ขอแผนที่ตั้งกิจการค่ะ\nสถานะ&#58; ผ่านการพิจารณาเบื้องต้น · ผู้บันทึก&#58; ฝ้าย ณัฐญา CF HQ (Nattaya.Pho@dohome.co.th) · เวลา&#58; 2026-12-04T01&#58;25&#58;15.611Z · ความคิดเห็น&#58; ขอแผนที่ตั้งกิจการค่ะ\nสถานะ&#58; อนุมัติ-KYC · ผู้บันทึก&#58; ฟิล์ม ปิยธิดา CF HQ (Piyatida.Mali@dohome.co.th) · เวลา&#58; 2026-12-11T09&#58;54&#58;40.121Z · ความคิดเห็น&#58; วงเงินที่อนุมัติ&#58; 200,000 บาท",
+    "Comment_Approve": "วงเงินที่อนุมัติ: 200,000 บาท",
+    "field_169": "วงเงินที่อนุมัติ: 200,000 บาท",
     "Group": "ทีมขาย-D2-D3-สินเชื่อ",
     "field_170": "ทีมขาย-D2-D3-สินเชื่อ",
     "AdditionalNotes": "ผึ้ง สุภาพันธ์ D2 BW | 2026-11-20T04:31:29.311Z\nOperator: ผึ้ง สุภาพันธ์ D2 BW / D2-bw@dohome.co.th / employee 1078114\nApproval route: ทีมขาย-D2-D3-สินเชื่อ / Store Operation / BWOO",
@@ -158281,13 +158301,13 @@
     "id": "1728",
     "ชนิดเนื้อหา": "Item",
     "ContentType": "Item",
-    "ปรับเปลี่ยนเมื่อ": "2026-12-04T01:25:16Z",
-    "Modified": "2026-12-04T01:25:16Z",
+    "ปรับเปลี่ยนเมื่อ": "2026-12-11T09:54:41Z",
+    "Modified": "2026-12-11T09:54:41Z",
     "Created": "2026-11-20T04:31:32Z",
     "AuthorLookupId": "1133",
-    "EditorLookupId": "2285",
-    "เวอร์ชัน": "32.0",
-    "_UIVersionString": "32.0",
+    "EditorLookupId": "2132",
+    "เวอร์ชัน": "33.0",
+    "_UIVersionString": "33.0",
     "สิ่งที่แนบมา": true,
     "Attachments": true,
     "ชื่อเรื่อง": "บริษัท จํากัด",
@@ -158300,7 +158320,7 @@
     "AppEditorLookupId": "40",
     "_ID": 1728
    },
-   "_search": "\"b4cd9777-3606-4e7d-bc9e-8c77ed760d6d,32\" บริษัท จํากัด บริษัท จํากัด 101312857 101312857 lead lead store operation store operation ทีมขาย-d2-d3-สินเชื่อ ทีมขาย-d2-d3-สินเชื่อ แอมคอล อินเตอร์เนชั่นแนล (ไทยแลนด์) แอมคอล อินเตอร์เนชั่นแนล (ไทยแลนด์) bwoo bwoo 2026-11-25t02:50:29z 2026-11-25t02:50:29z ผ่านการพิจารณาเบื้องต้น ผ่านการพิจารณาเบื้องต้น คำขอเปิดวงเงินลูกค้าใหม่ คำขอเปิดวงเงินลูกค้าใหม่ 500000 500000 ผึ้ง สุภาพันธ์ d2 bw ผึ้ง สุภาพันธ์ d2 bw 01/19/1997 10:00:00 01/19/1997 10:00:00 0105540006444 0105540006444 มาบยางพร มาบยางพร ปลวกแดง ปลวกแดง ระยอง ระยอง kyc-001728 kyc-001728 038891227 038891227 แอมคอล อินเตอร์เนชั่นแนล (ไทยแลนด์) แอมคอล อินเตอร์เนชั่นแนล (ไทยแลนด์) อื่นๆ อื่นๆ ลลิตา ติ๊บปาละ ลลิตา ติ๊บปาละ จัดซื้อ จัดซื้อ 0876956749 0876956749 30 30 30 30 บริษัท จํากัด บริษัท จํากัด ประเภทธุรกิจ\n20221 การผลิตสีน้ำมันชักเงาและสารเคลือบประเภทเดียวกันและ น้ำมันทาไม้\nวัตถุประสงค์\nจัดจำหน่าย วัตถุดิบและผลิตภัณฑ์เบนโทไนท์และเส้นแถบยาแนว\nประเภทธุรกิจที่ส่งงบการเงินปีล่าสุด\nประเภทธุรกิจ\n20113 การผลิตเคมีภัณฑ์อนินทรีย์ขั้นมูลฐานอื่น ๆ\nวัตถุประสงค์\nเบนโทไนท์ ประเภทธุรกิจ\n20221 การผลิตสีน้ำมันชักเงาและสารเคลือบประเภทเดียวกันและ น้ำมันทาไม้\nวัตถุประสงค์\nจัดจำหน่าย วัตถุดิบและผลิตภัณฑ์เบนโทไนท์และเส้นแถบยาแนว\nประเภทธุรกิจที่ส่งงบการเงินปีล่าสุด\nประเภทธุรกิจ\n20113 การผลิตเคมีภัณฑ์อนินทรีย์ขั้นมูลฐานอื่น ๆ\nวัตถุประสงค์\nเบนโทไนท์ d2-bw@dohome.co.th d2-bw@dohome.co.th 0921312255 0921312255 gm-bw@dohome.co.th gm-bw@dohome.co.th 12/04/2026 01:25:15 12/04/2026 01:25:15 2026-11-20t04:31:32z 11/20/2026 04:31:29 ผึ้ง สุภาพันธ์ d2 bw ผึ้ง สุภาพันธ์ d2 bw ผึ้ง สุภาพันธ์ d2 bw ผึ้ง สุภาพันธ์ d2 bw 60/15 หมู่ 3 ต.มาบยางพร อ.ปลวกแดง จ.ระยอง 21140 60/15 หมู่ 3 ต.มาบยางพร อ.ปลวกแดง จ.ระยอง 21140 21140 21140 ผึ้ง สุภาพันธ์ d2 bw ผึ้ง สุภาพันธ์ d2 bw ฝ้าย ณัฐญา cf hq ฝ้าย ณัฐญา cf hq nattaya.pho@dohome.co.th nattaya.pho@dohome.co.th 1078114 1078114 https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1728/01_ภาพถ่ายกิจการ-เข้าพบลูกค้า.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1728/01_ภาพถ่ายกิจการ-เข้าพบลูกค้า.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1728/01_ภาพถ่ายกิจการ-รูปหน้าโรงงาน.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1728/01_ภาพถ่ายกิจการ-รูปหน้าโรงงาน.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1728/02_แผนที่ตั้ง-map.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1728/02_แผนที่ตั้ง-map.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1728/09_เอกสารเพิ่มเติม-เข้าพบลูกค้า.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1728/09_เอกสารเพิ่มเติม-เข้าพบลูกค้า.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1728/04_ขอสินเชื่อเพื่อเป็นค่าวัสดุก่อสร้างสถานประกอบ-เอกสาร.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1728/04_ขอสินเชื่อเพื่อเป็นค่าวัสดุก่อสร้างสถานประกอบ-เอกสาร.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1728/02_แผนที่ตั้ง-เข้าพบลูกค้า.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1728/02_แผนที่ตั้ง-เข้าพบลูกค้า.pdf d2-bw@dohome.co.th d2-bw@dohome.co.th <div class=\"externalclass57dbfc3cb90145d8a8b0e407fe86eb66\">สถานะ&#58; ขอเอกสารประกอบกิจการพิจารณา · ผู้บันทึก&#58; ฝ้าย ณัฐญา cf hq (nattaya.pho@dohome.co.th) · เวลา&#58; 2026-11-25t02&#58;12&#58;26.151z · ความคิดเห็น&#58; ขอแผนที่ตั้งกิจการค่ะ</div>\nสถานะ&#58; ขอเอกสารประกอบกิจการพิจารณา · ผู้บันทึก&#58; ฝ้าย ณัฐญา cf hq (nattaya.pho@dohome.co.th) · เวลา&#58; 2026-12-02t06&#58;19&#58;55.689z · ความคิดเห็น&#58; ขอแผนที่ตั้งกิจการค่ะ\nสถานะ&#58; ผ่านการพิจารณาเบื้องต้น · ผู้บันทึก&#58; ฝ้าย ณัฐญา cf hq (nattaya.pho@dohome.co.th) · เวลา&#58; 2026-12-04t01&#58;25&#58;15.611z · ความคิดเห็น&#58; ขอแผนที่ตั้งกิจการค่ะ <div class=\"externalclass57dbfc3cb90145d8a8b0e407fe86eb66\">สถานะ&#58; ขอเอกสารประกอบกิจการพิจารณา · ผู้บันทึก&#58; ฝ้าย ณัฐญา cf hq (nattaya.pho@dohome.co.th) · เวลา&#58; 2026-11-25t02&#58;12&#58;26.151z · ความคิดเห็น&#58; ขอแผนที่ตั้งกิจการค่ะ</div>\nสถานะ&#58; ขอเอกสารประกอบกิจการพิจารณา · ผู้บันทึก&#58; ฝ้าย ณัฐญา cf hq (nattaya.pho@dohome.co.th) · เวลา&#58; 2026-12-02t06&#58;19&#58;55.689z · ความคิดเห็น&#58; ขอแผนที่ตั้งกิจการค่ะ\nสถานะ&#58; ผ่านการพิจารณาเบื้องต้น · ผู้บันทึก&#58; ฝ้าย ณัฐญา cf hq (nattaya.pho@dohome.co.th) · เวลา&#58; 2026-12-04t01&#58;25&#58;15.611z · ความคิดเห็น&#58; ขอแผนที่ตั้งกิจการค่ะ ขอแผนที่ตั้งกิจการค่ะ ขอแผนที่ตั้งกิจการค่ะ ทีมขาย-d2-d3-สินเชื่อ ทีมขาย-d2-d3-สินเชื่อ ผึ้ง สุภาพันธ์ d2 bw | 2026-11-20t04:31:29.311z\noperator: ผึ้ง สุภาพันธ์ d2 bw / d2-bw@dohome.co.th / employee 1078114\napproval route: ทีมขาย-d2-d3-สินเชื่อ / store operation / bwoo ผึ้ง สุภาพันธ์ d2 bw | 2026-11-20t04:31:29.311z\noperator: ผึ้ง สุภาพันธ์ d2 bw / d2-bw@dohome.co.th / employee 1078114\napproval route: ทีมขาย-d2-d3-สินเชื่อ / store operation / bwoo https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1728/02_แผนที่ตั้ง-หน้าโรงงาน.pdf lalita.thippala@mineralstech.com การผลิตเคมีภัณฑ์อนินทรีย์ขั้นมูลฐานอื่น ๆ 20113 เบนโทไนท์ 1728 item item 2026-12-04t01:25:16z 2026-12-04t01:25:16z 2026-11-20t04:31:32z 1133 2285 32.0 32.0 true true บริษัท จํากัด บริษัท จํากัด 0 0 0 0 40 40 1728"
+   "_search": "\"b4cd9777-3606-4e7d-bc9e-8c77ed760d6d,33\" บริษัท จํากัด บริษัท จํากัด 101312857 101312857 lead lead store operation store operation ทีมขาย-d2-d3-สินเชื่อ ทีมขาย-d2-d3-สินเชื่อ แอมคอล อินเตอร์เนชั่นแนล (ไทยแลนด์) แอมคอล อินเตอร์เนชั่นแนล (ไทยแลนด์) bwoo bwoo 2026-11-25t02:50:29z 2026-11-25t02:50:29z อนุมัติ-kyc อนุมัติ-kyc คำขอเปิดวงเงินลูกค้าใหม่ คำขอเปิดวงเงินลูกค้าใหม่ 500000 500000 200000 200000 ผึ้ง สุภาพันธ์ d2 bw ผึ้ง สุภาพันธ์ d2 bw 01/19/1997 10:00:00 01/19/1997 10:00:00 0105540006444 0105540006444 มาบยางพร มาบยางพร ปลวกแดง ปลวกแดง ระยอง ระยอง kyc-001728 kyc-001728 038891227 038891227 แอมคอล อินเตอร์เนชั่นแนล (ไทยแลนด์) แอมคอล อินเตอร์เนชั่นแนล (ไทยแลนด์) อื่นๆ อื่นๆ ลลิตา ติ๊บปาละ ลลิตา ติ๊บปาละ จัดซื้อ จัดซื้อ 0876956749 0876956749 30 30 30 30 บริษัท จํากัด บริษัท จํากัด ประเภทธุรกิจ\n20221 การผลิตสีน้ำมันชักเงาและสารเคลือบประเภทเดียวกันและ น้ำมันทาไม้\nวัตถุประสงค์\nจัดจำหน่าย วัตถุดิบและผลิตภัณฑ์เบนโทไนท์และเส้นแถบยาแนว\nประเภทธุรกิจที่ส่งงบการเงินปีล่าสุด\nประเภทธุรกิจ\n20113 การผลิตเคมีภัณฑ์อนินทรีย์ขั้นมูลฐานอื่น ๆ\nวัตถุประสงค์\nเบนโทไนท์ ประเภทธุรกิจ\n20221 การผลิตสีน้ำมันชักเงาและสารเคลือบประเภทเดียวกันและ น้ำมันทาไม้\nวัตถุประสงค์\nจัดจำหน่าย วัตถุดิบและผลิตภัณฑ์เบนโทไนท์และเส้นแถบยาแนว\nประเภทธุรกิจที่ส่งงบการเงินปีล่าสุด\nประเภทธุรกิจ\n20113 การผลิตเคมีภัณฑ์อนินทรีย์ขั้นมูลฐานอื่น ๆ\nวัตถุประสงค์\nเบนโทไนท์ d2-bw@dohome.co.th d2-bw@dohome.co.th 0921312255 0921312255 gm-bw@dohome.co.th gm-bw@dohome.co.th 12/11/2026 09:54:40 12/11/2026 09:54:40 2026-11-20t04:31:32z 11/20/2026 04:31:29 ผึ้ง สุภาพันธ์ d2 bw ผึ้ง สุภาพันธ์ d2 bw ผึ้ง สุภาพันธ์ d2 bw ผึ้ง สุภาพันธ์ d2 bw 60/15 หมู่ 3 ต.มาบยางพร อ.ปลวกแดง จ.ระยอง 21140 60/15 หมู่ 3 ต.มาบยางพร อ.ปลวกแดง จ.ระยอง 21140 21140 21140 ผึ้ง สุภาพันธ์ d2 bw ผึ้ง สุภาพันธ์ d2 bw ฟิล์ม ปิยธิดา cf hq ฟิล์ม ปิยธิดา cf hq piyatida.mali@dohome.co.th piyatida.mali@dohome.co.th 1078114 1078114 12/11/2026 09:54:40 12/11/2026 09:54:40 https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1728/01_ภาพถ่ายกิจการ-เข้าพบลูกค้า.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1728/01_ภาพถ่ายกิจการ-เข้าพบลูกค้า.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1728/01_ภาพถ่ายกิจการ-รูปหน้าโรงงาน.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1728/01_ภาพถ่ายกิจการ-รูปหน้าโรงงาน.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1728/02_แผนที่ตั้ง-map.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1728/02_แผนที่ตั้ง-map.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1728/09_เอกสารเพิ่มเติม-เข้าพบลูกค้า.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1728/09_เอกสารเพิ่มเติม-เข้าพบลูกค้า.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1728/04_ขอสินเชื่อเพื่อเป็นค่าวัสดุก่อสร้างสถานประกอบ-เอกสาร.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1728/04_ขอสินเชื่อเพื่อเป็นค่าวัสดุก่อสร้างสถานประกอบ-เอกสาร.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1728/02_แผนที่ตั้ง-เข้าพบลูกค้า.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1728/02_แผนที่ตั้ง-เข้าพบลูกค้า.pdf d2-bw@dohome.co.th d2-bw@dohome.co.th <div class=\"externalclass57dbfc3cb90145d8a8b0e407fe86eb66\">สถานะ&#58; ขอเอกสารประกอบกิจการพิจารณา · ผู้บันทึก&#58; ฝ้าย ณัฐญา cf hq (nattaya.pho@dohome.co.th) · เวลา&#58; 2026-11-25t02&#58;12&#58;26.151z · ความคิดเห็น&#58; ขอแผนที่ตั้งกิจการค่ะ</div>\nสถานะ&#58; ขอเอกสารประกอบกิจการพิจารณา · ผู้บันทึก&#58; ฝ้าย ณัฐญา cf hq (nattaya.pho@dohome.co.th) · เวลา&#58; 2026-12-02t06&#58;19&#58;55.689z · ความคิดเห็น&#58; ขอแผนที่ตั้งกิจการค่ะ\nสถานะ&#58; ผ่านการพิจารณาเบื้องต้น · ผู้บันทึก&#58; ฝ้าย ณัฐญา cf hq (nattaya.pho@dohome.co.th) · เวลา&#58; 2026-12-04t01&#58;25&#58;15.611z · ความคิดเห็น&#58; ขอแผนที่ตั้งกิจการค่ะ\nสถานะ&#58; อนุมัติ-kyc · ผู้บันทึก&#58; ฟิล์ม ปิยธิดา cf hq (piyatida.mali@dohome.co.th) · เวลา&#58; 2026-12-11t09&#58;54&#58;40.121z · ความคิดเห็น&#58; วงเงินที่อนุมัติ&#58; 200,000 บาท <div class=\"externalclass57dbfc3cb90145d8a8b0e407fe86eb66\">สถานะ&#58; ขอเอกสารประกอบกิจการพิจารณา · ผู้บันทึก&#58; ฝ้าย ณัฐญา cf hq (nattaya.pho@dohome.co.th) · เวลา&#58; 2026-11-25t02&#58;12&#58;26.151z · ความคิดเห็น&#58; ขอแผนที่ตั้งกิจการค่ะ</div>\nสถานะ&#58; ขอเอกสารประกอบกิจการพิจารณา · ผู้บันทึก&#58; ฝ้าย ณัฐญา cf hq (nattaya.pho@dohome.co.th) · เวลา&#58; 2026-12-02t06&#58;19&#58;55.689z · ความคิดเห็น&#58; ขอแผนที่ตั้งกิจการค่ะ\nสถานะ&#58; ผ่านการพิจารณาเบื้องต้น · ผู้บันทึก&#58; ฝ้าย ณัฐญา cf hq (nattaya.pho@dohome.co.th) · เวลา&#58; 2026-12-04t01&#58;25&#58;15.611z · ความคิดเห็น&#58; ขอแผนที่ตั้งกิจการค่ะ\nสถานะ&#58; อนุมัติ-kyc · ผู้บันทึก&#58; ฟิล์ม ปิยธิดา cf hq (piyatida.mali@dohome.co.th) · เวลา&#58; 2026-12-11t09&#58;54&#58;40.121z · ความคิดเห็น&#58; วงเงินที่อนุมัติ&#58; 200,000 บาท วงเงินที่อนุมัติ: 200,000 บาท วงเงินที่อนุมัติ: 200,000 บาท ทีมขาย-d2-d3-สินเชื่อ ทีมขาย-d2-d3-สินเชื่อ ผึ้ง สุภาพันธ์ d2 bw | 2026-11-20t04:31:29.311z\noperator: ผึ้ง สุภาพันธ์ d2 bw / d2-bw@dohome.co.th / employee 1078114\napproval route: ทีมขาย-d2-d3-สินเชื่อ / store operation / bwoo ผึ้ง สุภาพันธ์ d2 bw | 2026-11-20t04:31:29.311z\noperator: ผึ้ง สุภาพันธ์ d2 bw / d2-bw@dohome.co.th / employee 1078114\napproval route: ทีมขาย-d2-d3-สินเชื่อ / store operation / bwoo https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1728/02_แผนที่ตั้ง-หน้าโรงงาน.pdf lalita.thippala@mineralstech.com การผลิตเคมีภัณฑ์อนินทรีย์ขั้นมูลฐานอื่น ๆ 20113 เบนโทไนท์ 1728 item item 2026-12-11t09:54:41z 2026-12-11t09:54:41z 2026-11-20t04:31:32z 1133 2132 33.0 33.0 true true บริษัท จํากัด บริษัท จํากัด 0 0 0 0 40 40 1728"
   },
   {
    "id": 1729,
@@ -162570,8 +162590,8 @@
    "team": "Store Operation",
    "distribution": "ทีมขาย-D2-D3-สินเชื่อ",
    "branch": "KROO",
-   "ts": "2026-11-24T01:40:55Z",
-   "status": "ขอเอกสารประกอบกิจการพิจารณา",
+   "ts": "2026-12-11T02:12:21Z",
+   "status": "รอการพิจารณาเบื้องต้น",
    "typeRequest": "คำขอเปิดวงเงินลูกค้าใหม่",
    "limitNum": 500000.0,
    "limitOther": 0,
@@ -162585,7 +162605,7 @@
    "land": null,
    "contact": "นายพรเทพ ภูมิสง่า",
    "_raw": {
-    "@odata.etag": "\"af32173a-6b86-4722-859d-701173a61b9b,14\"",
+    "@odata.etag": "\"af32173a-6b86-4722-859d-701173a61b9b,27\"",
     "Title": "บริษัท จํากัด",
     "LinkTitle": "บริษัท จํากัด",
     "Customer_id": "101520479",
@@ -162600,10 +162620,10 @@
     "field_6": "บริษัท ฐานาสิทธิ์พัฒน์คอนเซาท์ จำกัด",
     "branch": "KROO",
     "field_7": "KROO",
-    "Request TimeStamp": "2026-11-24T01:40:55Z",
-    "field_8": "2026-11-24T01:40:55Z",
-    "Status": "ขอเอกสารประกอบกิจการพิจารณา",
-    "field_9": "ขอเอกสารประกอบกิจการพิจารณา",
+    "Request TimeStamp": "2026-12-11T02:12:21Z",
+    "field_8": "2026-12-11T02:12:21Z",
+    "Status": "รอการพิจารณาเบื้องต้น",
+    "field_9": "รอการพิจารณาเบื้องต้น",
     "Type_Request": "คำขอเปิดวงเงินลูกค้าใหม่",
     "field_11": "คำขอเปิดวงเงินลูกค้าใหม่",
     "limit": "500000",
@@ -162722,6 +162742,7 @@
     "field_170": "ทีมขาย-D2-D3-สินเชื่อ",
     "AdditionalNotes": "อี๊ด อัญชุลี SG KR | 2026-11-24T01:38:44.118Z\nOperator: อี๊ด อัญชุลี SG KR / ANCHULEE.NOI@dohome.co.th / employee 1063097\nApproval route: ทีมขาย-D2-D3-สินเชื่อ / Store Operation / KROO",
     "field_171": "อี๊ด อัญชุลี SG KR | 2026-11-24T01:38:44.118Z\nOperator: อี๊ด อัญชุลี SG KR / ANCHULEE.NOI@dohome.co.th / employee 1063097\nApproval route: ทีมขาย-D2-D3-สินเชื่อ / Store Operation / KROO",
+    "URL": "https://dohomegroup.sharepoint.com/sites/AC-Accounting/Lists/DemoApp/Attachments/1758/04_ภาพเข้าพบลูกค้า-รูปเข้าพบลูกค้าฐานาสิทธิ์ล่าสุด.pdf",
     "NotificationSent": "thanasit9584@gmail.com",
     "TISC_TYPE": "ประกอบกิจการค้าและติดตั้งเสาไฟฟ้าแสงสว่าง ราวกันตกสัญญาณไฟจราจรและอุปกรณ์ของสินค้าดังกล่าว",
     "TSIC": "43210",
@@ -162729,13 +162750,13 @@
     "id": "1758",
     "ชนิดเนื้อหา": "Item",
     "ContentType": "Item",
-    "ปรับเปลี่ยนเมื่อ": "2026-12-09T09:57:28Z",
-    "Modified": "2026-12-09T09:57:28Z",
+    "ปรับเปลี่ยนเมื่อ": "2026-12-11T02:12:47Z",
+    "Modified": "2026-12-11T02:12:47Z",
     "Created": "2026-11-24T01:38:46Z",
     "AuthorLookupId": "4499",
-    "EditorLookupId": "2285",
-    "เวอร์ชัน": "14.0",
-    "_UIVersionString": "14.0",
+    "EditorLookupId": "18",
+    "เวอร์ชัน": "27.0",
+    "_UIVersionString": "27.0",
     "สิ่งที่แนบมา": true,
     "Attachments": true,
     "ชื่อเรื่อง": "บริษัท จํากัด",
@@ -162748,7 +162769,7 @@
     "AppEditorLookupId": "40",
     "_ID": 1758
    },
-   "_search": "\"af32173a-6b86-4722-859d-701173a61b9b,14\" บริษัท จํากัด บริษัท จํากัด 101520479 101520479 existing existing store operation store operation ทีมขาย-d2-d3-สินเชื่อ ทีมขาย-d2-d3-สินเชื่อ บริษัท ฐานาสิทธิ์พัฒน์คอนเซาท์ จำกัด บริษัท ฐานาสิทธิ์พัฒน์คอนเซาท์ จำกัด kroo kroo 2026-11-24t01:40:55z 2026-11-24t01:40:55z ขอเอกสารประกอบกิจการพิจารณา ขอเอกสารประกอบกิจการพิจารณา คำขอเปิดวงเงินลูกค้าใหม่ คำขอเปิดวงเงินลูกค้าใหม่ 500000 500000 อี๊ด อัญชุลี sg kr อี๊ด อัญชุลี sg kr 11/04/2021 10:00:00 11/04/2021 10:00:00 0305564008496 0305564008496 สุรนารี สุรนารี เมืองนครราชสีมา เมืองนครราชสีมา นครราชสีมา นครราชสีมา kyc-001758 kyc-001758 0652832299 0652832299 บริษัท ฐานาสิทธิ์พัฒน์คอนเซาท์ จำกัด บริษัท ฐานาสิทธิ์พัฒน์คอนเซาท์ จำกัด รับเหมาก่อสร้าง รับเหมาก่อสร้าง นายพรเทพ ภูมิสง่า นายพรเทพ ภูมิสง่า กรรมการ กรรมการ 0652832299 0652832299 30 30 30 30 ก่อสร้างและติดตั้งถังกักเก็บน้ำด้วยพลังงานแสงอาทิตย์บ้านสบป้าด ก่อสร้างและติดตั้งถังกักเก็บน้ำด้วยพลังงานแสงอาทิตย์บ้านสบป้าด องค์การบริหารส่วนตำบลสบป้าด องค์การบริหารส่วนตำบลสบป้าด 3048000 3048000 05/23/2025 10:00:00 05/23/2025 10:00:00 ไม่มี ไม่มี - - 2388000 2388000 กำลังดำเนินการ กำลังดำเนินการ โครงการพัฒนาแหล่งท่องเที่ยวบ้านอีต่อง อ.ทองผาภูมิ จ.กาญจนบุรี โครงการพัฒนาแหล่งท่องเที่ยวบ้านอีต่อง อ.ทองผาภูมิ จ.กาญจนบุรี 2026-11-05t17:00:00z 2026-11-05t17:00:00z ติดตั้งไฟฟ้าแสงสว่างโซล่าเซลล์ภายในพื้นที่ต.บางเหรียง อ.ทับปุด จ.พังงา ติดตั้งไฟฟ้าแสงสว่างโซล่าเซลล์ภายในพื้นที่ต.บางเหรียง อ.ทับปุด จ.พังงา 5072000 5072000 องค์การบริหารส่วนตำบลบางเหรียง อ.ทับปุด จ.พังงา องค์การบริหารส่วนตำบลบางเหรียง อ.ทับปุด จ.พังงา 2026-12-20t17:00:00z 2026-12-20t17:00:00z บริษัท จํากัด บริษัท จํากัด ประเภทธุรกิจ รับเหมาติดตั้งเสาไฟฟ้าแสงสว่าง ราวกันตก สัญญาณไฟจราจรรวมถึงงานระบบและอุปกรณ์ที่เกี่ยวข้อง\nลักษณะการซื้อ ซื้อสินค้าใช้ประจำตามหน้างานที่ประมูลงานได้\nระยะเวลาดำเนินธุรกิจ 5 ปี\nผู้บริหารหลัก นายพรเทพ ภูมิสง่า\nลักษณะธุรกิจ รับเหมาติดตั้งงานเสาไฟฟ้า\nมุมมองด้าน kyc ซื้อสินค้าใช้ประจำตามหน้างานที่ประมูลงานได้\n ประเภทธุรกิจ รับเหมาติดตั้งเสาไฟฟ้าแสงสว่าง ราวกันตก สัญญาณไฟจราจรรวมถึงงานระบบและอุปกรณ์ที่เกี่ยวข้อง\nลักษณะการซื้อ ซื้อสินค้าใช้ประจำตามหน้างานที่ประมูลงานได้\nระยะเวลาดำเนินธุรกิจ 5 ปี\nผู้บริหารหลัก นายพรเทพ ภูมิสง่า\nลักษณะธุรกิจ รับเหมาติดตั้งงานเสาไฟฟ้า\nมุมมองด้าน kyc ซื้อสินค้าใช้ประจำตามหน้างานที่ประมูลงานได้\n anchulee.noi@dohome.co.th anchulee.noi@dohome.co.th 0834294566 0834294566 0812650101 0812650101 0834294566 0834294566 gm-kr@dohome.co.th gm-kr@dohome.co.th 0879601225 0879601225 12/09/2026 09:57:27 12/09/2026 09:57:27 2026-11-24t01:38:46z 11/24/2026 01:38:44 อี๊ด อัญชุลี sg kr อี๊ด อัญชุลี sg kr อี๊ด อัญชุลี sg kr อี๊ด อัญชุลี sg kr \n512 หมู่ที่ 2 ต.สุรนารี อ.เมืองนครราชสีมา จ.นครราชสีมา \n512 หมู่ที่ 2 ต.สุรนารี อ.เมืองนครราชสีมา จ.นครราชสีมา 30000 30000 อี๊ด อัญชุลี sg kr อี๊ด อัญชุลี sg kr ฝ้าย ณัฐญา cf hq ฝ้าย ณัฐญา cf hq nattaya.pho@dohome.co.th nattaya.pho@dohome.co.th 1063097 1063097 https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1758/01_สัญญางานระหว่างทำ-สัญญางานฐานาสิทธิ์.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1758/01_สัญญางานระหว่างทำ-สัญญางานฐานาสิทธิ์.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1758/02_ภาพถ่ายหน้างานปัจจุบัน-รูปหน้างานฐานาสิทธิ์.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1758/02_ภาพถ่ายหน้างานปัจจุบัน-รูปหน้างานฐานาสิทธิ์.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1758/03_ภพ0ปีก่อนหน้า-แบบและใบเสร็จ ภพ.30 ม.ค.-ก.ค.69ฐานาสิทธิ์.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1758/03_ภพ0ปีก่อนหน้า-แบบและใบเสร็จ ภพ.30 ม.ค.-ก.ค.69ฐานาสิทธิ์.pdf d3-kr@dohome.co.th d3-kr@dohome.co.th https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1758/04_ภาพเข้าพบลูกค้า-รูปเข้าพบลูกค้าฐานาสิทธิ์แก้ไข.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1758/04_ภาพเข้าพบลูกค้า-รูปเข้าพบลูกค้าฐานาสิทธิ์แก้ไข.pdf anchulee.noi@dohome.co.th anchulee.noi@dohome.co.th <div class=\"externalclass158d411fdfa44c19917f5506b5d7034d\">สถานะ&#58; ขอเอกสารประกอบกิจการพิจารณา · ผู้บันทึก&#58; ฝ้าย ณัฐญา cf hq (nattaya.pho@dohome.co.th) · เวลา&#58; 2026-12-09t09&#58;57&#58;27.238z · ความคิดเห็น&#58; 1.ขอภพ.30+ใบเสร็จ เดือน ส.ค69-ต.ค.69ค่ะ</div> <div class=\"externalclass158d411fdfa44c19917f5506b5d7034d\">สถานะ&#58; ขอเอกสารประกอบกิจการพิจารณา · ผู้บันทึก&#58; ฝ้าย ณัฐญา cf hq (nattaya.pho@dohome.co.th) · เวลา&#58; 2026-12-09t09&#58;57&#58;27.238z · ความคิดเห็น&#58; 1.ขอภพ.30+ใบเสร็จ เดือน ส.ค69-ต.ค.69ค่ะ</div> 1.ขอภพ.30+ใบเสร็จ เดือน ส.ค69-ต.ค.69ค่ะ 1.ขอภพ.30+ใบเสร็จ เดือน ส.ค69-ต.ค.69ค่ะ ทีมขาย-d2-d3-สินเชื่อ ทีมขาย-d2-d3-สินเชื่อ อี๊ด อัญชุลี sg kr | 2026-11-24t01:38:44.118z\noperator: อี๊ด อัญชุลี sg kr / anchulee.noi@dohome.co.th / employee 1063097\napproval route: ทีมขาย-d2-d3-สินเชื่อ / store operation / kroo อี๊ด อัญชุลี sg kr | 2026-11-24t01:38:44.118z\noperator: อี๊ด อัญชุลี sg kr / anchulee.noi@dohome.co.th / employee 1063097\napproval route: ทีมขาย-d2-d3-สินเชื่อ / store operation / kroo thanasit9584@gmail.com ประกอบกิจการค้าและติดตั้งเสาไฟฟ้าแสงสว่าง ราวกันตกสัญญาณไฟจราจรและอุปกรณ์ของสินค้าดังกล่าว 43210 \nประกอบกิจการค้าและติดตั้งเสาไฟฟ้าแสงสว่าง ราวกันตก สัญญาณไฟจราจรและอุปกรณ์ของสินค้าดังกล่าว 1758 item item 2026-12-09t09:57:28z 2026-12-09t09:57:28z 2026-11-24t01:38:46z 4499 2285 14.0 14.0 true true บริษัท จํากัด บริษัท จํากัด 0 0 0 0 40 40 1758"
+   "_search": "\"af32173a-6b86-4722-859d-701173a61b9b,27\" บริษัท จํากัด บริษัท จํากัด 101520479 101520479 existing existing store operation store operation ทีมขาย-d2-d3-สินเชื่อ ทีมขาย-d2-d3-สินเชื่อ บริษัท ฐานาสิทธิ์พัฒน์คอนเซาท์ จำกัด บริษัท ฐานาสิทธิ์พัฒน์คอนเซาท์ จำกัด kroo kroo 2026-12-11t02:12:21z 2026-12-11t02:12:21z รอการพิจารณาเบื้องต้น รอการพิจารณาเบื้องต้น คำขอเปิดวงเงินลูกค้าใหม่ คำขอเปิดวงเงินลูกค้าใหม่ 500000 500000 อี๊ด อัญชุลี sg kr อี๊ด อัญชุลี sg kr 11/04/2021 10:00:00 11/04/2021 10:00:00 0305564008496 0305564008496 สุรนารี สุรนารี เมืองนครราชสีมา เมืองนครราชสีมา นครราชสีมา นครราชสีมา kyc-001758 kyc-001758 0652832299 0652832299 บริษัท ฐานาสิทธิ์พัฒน์คอนเซาท์ จำกัด บริษัท ฐานาสิทธิ์พัฒน์คอนเซาท์ จำกัด รับเหมาก่อสร้าง รับเหมาก่อสร้าง นายพรเทพ ภูมิสง่า นายพรเทพ ภูมิสง่า กรรมการ กรรมการ 0652832299 0652832299 30 30 30 30 ก่อสร้างและติดตั้งถังกักเก็บน้ำด้วยพลังงานแสงอาทิตย์บ้านสบป้าด ก่อสร้างและติดตั้งถังกักเก็บน้ำด้วยพลังงานแสงอาทิตย์บ้านสบป้าด องค์การบริหารส่วนตำบลสบป้าด องค์การบริหารส่วนตำบลสบป้าด 3048000 3048000 05/23/2025 10:00:00 05/23/2025 10:00:00 ไม่มี ไม่มี - - 2388000 2388000 กำลังดำเนินการ กำลังดำเนินการ โครงการพัฒนาแหล่งท่องเที่ยวบ้านอีต่อง อ.ทองผาภูมิ จ.กาญจนบุรี โครงการพัฒนาแหล่งท่องเที่ยวบ้านอีต่อง อ.ทองผาภูมิ จ.กาญจนบุรี 2026-11-05t17:00:00z 2026-11-05t17:00:00z ติดตั้งไฟฟ้าแสงสว่างโซล่าเซลล์ภายในพื้นที่ต.บางเหรียง อ.ทับปุด จ.พังงา ติดตั้งไฟฟ้าแสงสว่างโซล่าเซลล์ภายในพื้นที่ต.บางเหรียง อ.ทับปุด จ.พังงา 5072000 5072000 องค์การบริหารส่วนตำบลบางเหรียง อ.ทับปุด จ.พังงา องค์การบริหารส่วนตำบลบางเหรียง อ.ทับปุด จ.พังงา 2026-12-20t17:00:00z 2026-12-20t17:00:00z บริษัท จํากัด บริษัท จํากัด ประเภทธุรกิจ รับเหมาติดตั้งเสาไฟฟ้าแสงสว่าง ราวกันตก สัญญาณไฟจราจรรวมถึงงานระบบและอุปกรณ์ที่เกี่ยวข้อง\nลักษณะการซื้อ ซื้อสินค้าใช้ประจำตามหน้างานที่ประมูลงานได้\nระยะเวลาดำเนินธุรกิจ 5 ปี\nผู้บริหารหลัก นายพรเทพ ภูมิสง่า\nลักษณะธุรกิจ รับเหมาติดตั้งงานเสาไฟฟ้า\nมุมมองด้าน kyc ซื้อสินค้าใช้ประจำตามหน้างานที่ประมูลงานได้\n ประเภทธุรกิจ รับเหมาติดตั้งเสาไฟฟ้าแสงสว่าง ราวกันตก สัญญาณไฟจราจรรวมถึงงานระบบและอุปกรณ์ที่เกี่ยวข้อง\nลักษณะการซื้อ ซื้อสินค้าใช้ประจำตามหน้างานที่ประมูลงานได้\nระยะเวลาดำเนินธุรกิจ 5 ปี\nผู้บริหารหลัก นายพรเทพ ภูมิสง่า\nลักษณะธุรกิจ รับเหมาติดตั้งงานเสาไฟฟ้า\nมุมมองด้าน kyc ซื้อสินค้าใช้ประจำตามหน้างานที่ประมูลงานได้\n anchulee.noi@dohome.co.th anchulee.noi@dohome.co.th 0834294566 0834294566 0812650101 0812650101 0834294566 0834294566 gm-kr@dohome.co.th gm-kr@dohome.co.th 0879601225 0879601225 12/09/2026 09:57:27 12/09/2026 09:57:27 2026-11-24t01:38:46z 11/24/2026 01:38:44 อี๊ด อัญชุลี sg kr อี๊ด อัญชุลี sg kr อี๊ด อัญชุลี sg kr อี๊ด อัญชุลี sg kr \n512 หมู่ที่ 2 ต.สุรนารี อ.เมืองนครราชสีมา จ.นครราชสีมา \n512 หมู่ที่ 2 ต.สุรนารี อ.เมืองนครราชสีมา จ.นครราชสีมา 30000 30000 อี๊ด อัญชุลี sg kr อี๊ด อัญชุลี sg kr ฝ้าย ณัฐญา cf hq ฝ้าย ณัฐญา cf hq nattaya.pho@dohome.co.th nattaya.pho@dohome.co.th 1063097 1063097 https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1758/01_สัญญางานระหว่างทำ-สัญญางานฐานาสิทธิ์.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1758/01_สัญญางานระหว่างทำ-สัญญางานฐานาสิทธิ์.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1758/02_ภาพถ่ายหน้างานปัจจุบัน-รูปหน้างานฐานาสิทธิ์.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1758/02_ภาพถ่ายหน้างานปัจจุบัน-รูปหน้างานฐานาสิทธิ์.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1758/03_ภพ0ปีก่อนหน้า-แบบและใบเสร็จ ภพ.30 ม.ค.-ก.ค.69ฐานาสิทธิ์.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1758/03_ภพ0ปีก่อนหน้า-แบบและใบเสร็จ ภพ.30 ม.ค.-ก.ค.69ฐานาสิทธิ์.pdf d3-kr@dohome.co.th d3-kr@dohome.co.th https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1758/04_ภาพเข้าพบลูกค้า-รูปเข้าพบลูกค้าฐานาสิทธิ์แก้ไข.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1758/04_ภาพเข้าพบลูกค้า-รูปเข้าพบลูกค้าฐานาสิทธิ์แก้ไข.pdf anchulee.noi@dohome.co.th anchulee.noi@dohome.co.th <div class=\"externalclass158d411fdfa44c19917f5506b5d7034d\">สถานะ&#58; ขอเอกสารประกอบกิจการพิจารณา · ผู้บันทึก&#58; ฝ้าย ณัฐญา cf hq (nattaya.pho@dohome.co.th) · เวลา&#58; 2026-12-09t09&#58;57&#58;27.238z · ความคิดเห็น&#58; 1.ขอภพ.30+ใบเสร็จ เดือน ส.ค69-ต.ค.69ค่ะ</div> <div class=\"externalclass158d411fdfa44c19917f5506b5d7034d\">สถานะ&#58; ขอเอกสารประกอบกิจการพิจารณา · ผู้บันทึก&#58; ฝ้าย ณัฐญา cf hq (nattaya.pho@dohome.co.th) · เวลา&#58; 2026-12-09t09&#58;57&#58;27.238z · ความคิดเห็น&#58; 1.ขอภพ.30+ใบเสร็จ เดือน ส.ค69-ต.ค.69ค่ะ</div> 1.ขอภพ.30+ใบเสร็จ เดือน ส.ค69-ต.ค.69ค่ะ 1.ขอภพ.30+ใบเสร็จ เดือน ส.ค69-ต.ค.69ค่ะ ทีมขาย-d2-d3-สินเชื่อ ทีมขาย-d2-d3-สินเชื่อ อี๊ด อัญชุลี sg kr | 2026-11-24t01:38:44.118z\noperator: อี๊ด อัญชุลี sg kr / anchulee.noi@dohome.co.th / employee 1063097\napproval route: ทีมขาย-d2-d3-สินเชื่อ / store operation / kroo อี๊ด อัญชุลี sg kr | 2026-11-24t01:38:44.118z\noperator: อี๊ด อัญชุลี sg kr / anchulee.noi@dohome.co.th / employee 1063097\napproval route: ทีมขาย-d2-d3-สินเชื่อ / store operation / kroo https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1758/04_ภาพเข้าพบลูกค้า-รูปเข้าพบลูกค้าฐานาสิทธิ์ล่าสุด.pdf thanasit9584@gmail.com ประกอบกิจการค้าและติดตั้งเสาไฟฟ้าแสงสว่าง ราวกันตกสัญญาณไฟจราจรและอุปกรณ์ของสินค้าดังกล่าว 43210 \nประกอบกิจการค้าและติดตั้งเสาไฟฟ้าแสงสว่าง ราวกันตก สัญญาณไฟจราจรและอุปกรณ์ของสินค้าดังกล่าว 1758 item item 2026-12-11t02:12:47z 2026-12-11t02:12:47z 2026-11-24t01:38:46z 4499 18 27.0 27.0 true true บริษัท จํากัด บริษัท จํากัด 0 0 0 0 40 40 1758"
   },
   {
    "id": 1759,
@@ -169309,7 +169330,7 @@
    "distribution": null,
    "branch": "SROO",
    "ts": "2026-11-27T03:13:32Z",
-   "status": "ผ่านการพิจารณาเบื้องต้น",
+   "status": "อนุมัติ-KYC",
    "typeRequest": "คำขอเปิดวงเงินลูกค้าใหม่",
    "limitNum": 1000000.0,
    "limitOther": 0,
@@ -169323,7 +169344,7 @@
    "land": null,
    "contact": "ไพศาล สุวรรณ",
    "_raw": {
-    "@odata.etag": "\"570b83ef-86d0-417d-9352-d7c6e63824d9,16\"",
+    "@odata.etag": "\"570b83ef-86d0-417d-9352-d7c6e63824d9,17\"",
     "Title": "บริษัท จํากัด",
     "LinkTitle": "บริษัท จํากัด",
     "Customer_id": "102115611",
@@ -169338,12 +169359,14 @@
     "field_7": "SROO",
     "Request TimeStamp": "2026-11-27T03:13:32Z",
     "field_8": "2026-11-27T03:13:32Z",
-    "Status": "ผ่านการพิจารณาเบื้องต้น",
-    "field_9": "ผ่านการพิจารณาเบื้องต้น",
+    "Status": "อนุมัติ-KYC",
+    "field_9": "อนุมัติ-KYC",
     "Type_Request": "คำขอเปิดวงเงินลูกค้าใหม่",
     "field_11": "คำขอเปิดวงเงินลูกค้าใหม่",
     "limit": "1000000",
     "field_12": "1000000",
+    "CraditApprove": "700000",
+    "field_13": "700000",
     "Owner": "เบนซ์ ผุสชา D3 SR",
     "field_16": "เบนซ์ ผุสชา D3 SR",
     "Data": "01/31/2007 17:00:00",
@@ -169412,8 +169435,8 @@
     "field_84": "0649246896",
     "branch_manager": "GM-SR@dohome.co.th",
     "field_89": "GM-SR@dohome.co.th",
-    "Credit Action Timestamp": "12/08/2026 08:59:01",
-    "field_95": "12/08/2026 08:59:01",
+    "Credit Action Timestamp": "12/11/2026 02:49:01",
+    "field_95": "12/11/2026 02:49:01",
     "สร้างเมื่อ": "2026-11-27T03:11:48Z",
     "field_98": "11/27/2026 03:11:47",
     "ปรับเปลี่ยนโดย": "เบนซ์ ผุสชา D3 SR",
@@ -169426,12 +169449,14 @@
     "field_106": "84000",
     "CreateDocument": "เบนซ์ ผุสชา D3 SR",
     "field_112": "เบนซ์ ผุสชา D3 SR",
-    "AppCredit": "ข้าวโอ๊ต ยุธิมา CF HQ",
-    "field_115": "ข้าวโอ๊ต ยุธิมา CF HQ",
-    "AppAssCredit": "Yutima.Hem@dohome.co.th",
-    "field_117": "Yutima.Hem@dohome.co.th",
+    "AppCredit": "ฟิล์ม ปิยธิดา CF HQ",
+    "field_115": "ฟิล์ม ปิยธิดา CF HQ",
+    "AppAssCredit": "Piyatida.Mali@dohome.co.th",
+    "field_117": "Piyatida.Mali@dohome.co.th",
     "NumberCreateDocument": "1055955",
     "field_118": "1055955",
+    "1credittime": "12/11/2026 02:49:01",
+    "field_137": "12/11/2026 02:49:01",
     "linkPicture": "https://dohomegroup.sharepoint.com/sites/AC-Accounting/Lists/DemoApp/Attachments/1805/01_สัญญางานระหว่างทำ-สัญญางานบีโอ.pdf",
     "field_154": "https://dohomegroup.sharepoint.com/sites/AC-Accounting/Lists/DemoApp/Attachments/1805/01_สัญญางานระหว่างทำ-สัญญางานบีโอ.pdf",
     "LinkPictureCustomer": "https://dohomegroup.sharepoint.com/sites/AC-Accounting/Lists/DemoApp/Attachments/1805/02_ภาพถ่ายหน้างานปัจจุบัน-รูปถ่ายหน้างาน บีโอ.pdf",
@@ -169444,8 +169469,10 @@
     "field_165": "https://dohomegroup.sharepoint.com/sites/AC-Accounting/Lists/DemoApp/Attachments/1805/04_ภาพเข้าพบลูกค้า-แผนที่และภาพเข้าพบลูกค้า.pdf",
     "Approve Edit": "D3-SR@dohome.co.th",
     "field_166": "D3-SR@dohome.co.th",
-    "Approve History": "<div class=\"ExternalClass124EEE0A361D4659A304F253E23FEFE2\">สถานะ&#58; ผ่านการพิจารณาเบื้องต้น · ผู้บันทึก&#58; ข้าวโอ๊ต ยุธิมา CF HQ (Yutima.Hem@dohome.co.th) · เวลา&#58; 2026-12-08T08&#58;59&#58;01.087Z · ความคิดเห็น&#58; -</div>",
-    "field_167": "<div class=\"ExternalClass124EEE0A361D4659A304F253E23FEFE2\">สถานะ&#58; ผ่านการพิจารณาเบื้องต้น · ผู้บันทึก&#58; ข้าวโอ๊ต ยุธิมา CF HQ (Yutima.Hem@dohome.co.th) · เวลา&#58; 2026-12-08T08&#58;59&#58;01.087Z · ความคิดเห็น&#58; -</div>",
+    "Approve History": "<div class=\"ExternalClass124EEE0A361D4659A304F253E23FEFE2\">สถานะ&#58; ผ่านการพิจารณาเบื้องต้น · ผู้บันทึก&#58; ข้าวโอ๊ต ยุธิมา CF HQ (Yutima.Hem@dohome.co.th) · เวลา&#58; 2026-12-08T08&#58;59&#58;01.087Z · ความคิดเห็น&#58; -</div>\nสถานะ&#58; อนุมัติ-KYC · ผู้บันทึก&#58; ฟิล์ม ปิยธิดา CF HQ (Piyatida.Mali@dohome.co.th) · เวลา&#58; 2026-12-11T02&#58;49&#58;01.547Z · ความคิดเห็น&#58; วงเงินที่อนุมัติ&#58; 700,000 บาท",
+    "field_167": "<div class=\"ExternalClass124EEE0A361D4659A304F253E23FEFE2\">สถานะ&#58; ผ่านการพิจารณาเบื้องต้น · ผู้บันทึก&#58; ข้าวโอ๊ต ยุธิมา CF HQ (Yutima.Hem@dohome.co.th) · เวลา&#58; 2026-12-08T08&#58;59&#58;01.087Z · ความคิดเห็น&#58; -</div>\nสถานะ&#58; อนุมัติ-KYC · ผู้บันทึก&#58; ฟิล์ม ปิยธิดา CF HQ (Piyatida.Mali@dohome.co.th) · เวลา&#58; 2026-12-11T02&#58;49&#58;01.547Z · ความคิดเห็น&#58; วงเงินที่อนุมัติ&#58; 700,000 บาท",
+    "Comment_Approve": "วงเงินที่อนุมัติ: 700,000 บาท",
+    "field_169": "วงเงินที่อนุมัติ: 700,000 บาท",
     "Group": "ทีมขาย-D2-D3-สินเชื่อ",
     "field_170": "ทีมขาย-D2-D3-สินเชื่อ",
     "AdditionalNotes": "English name: BO Powertech Company Limited\nFuture project status: กำลังดำเนินการ\nเบนซ์ ผุสชา D3 SR | 2026-11-27T03:11:47.554Z\nOperator: เบนซ์ ผุสชา D3 SR / D3-SR@dohome.co.th / employee 1055955\nApproval route: ทีมขาย-D2-D3-สินเชื่อ / Store Operation / SROO",
@@ -169458,13 +169485,13 @@
     "id": "1805",
     "ชนิดเนื้อหา": "Item",
     "ContentType": "Item",
-    "ปรับเปลี่ยนเมื่อ": "2026-12-08T08:59:02Z",
-    "Modified": "2026-12-08T08:59:02Z",
+    "ปรับเปลี่ยนเมื่อ": "2026-12-11T02:49:05Z",
+    "Modified": "2026-12-11T02:49:05Z",
     "Created": "2026-11-27T03:11:48Z",
     "AuthorLookupId": "340",
-    "EditorLookupId": "3041",
-    "เวอร์ชัน": "16.0",
-    "_UIVersionString": "16.0",
+    "EditorLookupId": "2132",
+    "เวอร์ชัน": "17.0",
+    "_UIVersionString": "17.0",
     "สิ่งที่แนบมา": true,
     "Attachments": true,
     "ชื่อเรื่อง": "บริษัท จํากัด",
@@ -169477,7 +169504,7 @@
     "AppEditorLookupId": "40",
     "_ID": 1805
    },
-   "_search": "\"570b83ef-86d0-417d-9352-d7c6e63824d9,16\" บริษัท จํากัด บริษัท จํากัด 102115611 102115611 existing existing store operation store operation บริษัท บีโอ เพาเวอร์เทค จำกัด บริษัท บีโอ เพาเวอร์เทค จำกัด sroo sroo 2026-11-27t03:13:32z 2026-11-27t03:13:32z ผ่านการพิจารณาเบื้องต้น ผ่านการพิจารณาเบื้องต้น คำขอเปิดวงเงินลูกค้าใหม่ คำขอเปิดวงเงินลูกค้าใหม่ 1000000 1000000 เบนซ์ ผุสชา d3 sr เบนซ์ ผุสชา d3 sr 01/31/2007 17:00:00 01/31/2007 17:00:00 0845550000892 0845550000892 มะขามเตี้ย มะขามเตี้ย เมืองสุราษฎร์ธานี เมืองสุราษฎร์ธานี สุราษฎร์ธานี สุราษฎร์ธานี kyc-001805 kyc-001805 0950909993 0950909993 บริษัท บีโอ เพาเวอร์เทค จำกัด บริษัท บีโอ เพาเวอร์เทค จำกัด รับเหมาก่อสร้าง รับเหมาก่อสร้าง ไพศาล สุวรรณ ไพศาล สุวรรณ กรรมการ กรรมการ 0950909993 0950909993 30 30 30 30 งานติดตั้งและทดสอบระบบไฟฟ้าพลังงานแสงอาทิตย์แบบ3เฟสขนาดไม่น้อยกว่า 10 kwp งานติดตั้งและทดสอบระบบไฟฟ้าพลังงานแสงอาทิตย์แบบ3เฟสขนาดไม่น้อยกว่า 10 kwp มอ.สุราษ มอ.สุราษ 350000 350000 12/06/2026 17:00:00 12/06/2026 17:00:00 ไม่มี ไม่มี 8000000 8000000 กำลังดำเนินการ กำลังดำเนินการ ev scg ทุ่งสง ev scg ทุ่งสง 2027-02-27t17:00:00z 2027-02-27t17:00:00z โรงงานชัวร์เทค โรงงานชัวร์เทค 600000 600000 กำลังดำเนินการ กำลังดำเนินการ พุนพิน พุนพิน 2026-11-26t17:00:00z 2026-11-26t17:00:00z บริษัท จํากัด บริษัท จํากัด บริษัท บีโอ เพาเวอร์เทค จำกัด (bo powertech company limited) จดทะเบียนจัดตั้งเมื่อวันที่ 1 กุมภาพันธ์ 2550 ด้วยทุนจดทะเบียน 2,000,000 บาท ปัจจุบันยังคงดำเนินกิจการอยู่และมีสำนักงานใหญ่อยู่ที่จังหวัดสุราษฎร์ธานี\n\nข้อมูลสำคัญของบริษัท\n\n• เลขทะเบียนนิติบุคคล: 0845550000892\n• วันที่จดทะเบียน: 1 กุมภาพันธ์ 2550\n• สถานะ: ยังดำเนินกิจการอยู่\n• ทุนจดทะเบียน: 2,000,000 บาท\n• ที่ตั้งสำนักงานใหญ่: 87/97 หมู่บ้านศรีไพลิน หมู่ที่ 5 ถนนวิภาวดี ตำบลมะขามเตี้ย อำเภอเมืองสุราษฎร์ธานี จังหวัดสุราษฎร์ธานี 84000\n• เวลาทำการ: วันจันทร์–เสาร์ 08:00–17:00 น.\n\nลักษณะธุรกิจและบริการ\n\nบริษัทดำเนินธุรกิจรับเหมาก่อสร้างงานระบบและจำหน่ายอุปกรณ์ที่เกี่ยวข้อง โดยมีขอบข่ายหลักดังนี้\n• ให้คำปรึกษา ออกแบบ และรับเหมาติดตั้งระบบไฟฟ้าแรงสูงและแรงต่ำ สำหรับโรงงานอุตสาหกรรมและอาคารประเภทต่าง ๆ\n• งานประกอบตู้ควบคุมไฟฟ้า\n• จำหน่ายหม้อแปลงไฟฟ้าและอุปกรณ์ไฟฟ้าแรงสูง-แรงต่ำ\n• งานระบบสื่อสารและระบบประปา\nสามารถดูข้อมูลเพิ่มเติมได้ที่ บริษัท บีโอ เพาเวอร์เทค จำกัด หรือ บริษัท บีโอ เพาเวอร์เทค จำกัด บน google maps\nหากคุณต้องการข้อมูลด้านอื่นเพิ่มเติม เช่น งบการเงินย้อนหลัง หรือ ช่องทางการติดต่อและขอใบเสนอราคา สามารถแจ้งได้เลยครับ บริษัท บีโอ เพาเวอร์เทค จำกัด (bo powertech company limited) จดทะเบียนจัดตั้งเมื่อวันที่ 1 กุมภาพันธ์ 2550 ด้วยทุนจดทะเบียน 2,000,000 บาท ปัจจุบันยังคงดำเนินกิจการอยู่และมีสำนักงานใหญ่อยู่ที่จังหวัดสุราษฎร์ธานี\n\nข้อมูลสำคัญของบริษัท\n\n• เลขทะเบียนนิติบุคคล: 0845550000892\n• วันที่จดทะเบียน: 1 กุมภาพันธ์ 2550\n• สถานะ: ยังดำเนินกิจการอยู่\n• ทุนจดทะเบียน: 2,000,000 บาท\n• ที่ตั้งสำนักงานใหญ่: 87/97 หมู่บ้านศรีไพลิน หมู่ที่ 5 ถนนวิภาวดี ตำบลมะขามเตี้ย อำเภอเมืองสุราษฎร์ธานี จังหวัดสุราษฎร์ธานี 84000\n• เวลาทำการ: วันจันทร์–เสาร์ 08:00–17:00 น.\n\nลักษณะธุรกิจและบริการ\n\nบริษัทดำเนินธุรกิจรับเหมาก่อสร้างงานระบบและจำหน่ายอุปกรณ์ที่เกี่ยวข้อง โดยมีขอบข่ายหลักดังนี้\n• ให้คำปรึกษา ออกแบบ และรับเหมาติดตั้งระบบไฟฟ้าแรงสูงและแรงต่ำ สำหรับโรงงานอุตสาหกรรมและอาคารประเภทต่าง ๆ\n• งานประกอบตู้ควบคุมไฟฟ้า\n• จำหน่ายหม้อแปลงไฟฟ้าและอุปกรณ์ไฟฟ้าแรงสูง-แรงต่ำ\n• งานระบบสื่อสารและระบบประปา\nสามารถดูข้อมูลเพิ่มเติมได้ที่ บริษัท บีโอ เพาเวอร์เทค จำกัด หรือ บริษัท บีโอ เพาเวอร์เทค จำกัด บน google maps\nหากคุณต้องการข้อมูลด้านอื่นเพิ่มเติม เช่น งบการเงินย้อนหลัง หรือ ช่องทางการติดต่อและขอใบเสนอราคา สามารถแจ้งได้เลยครับ nattawut.jam@dohome.co.th nattawut.jam@dohome.co.th 0649246896 0649246896 gm-sr@dohome.co.th gm-sr@dohome.co.th 12/08/2026 08:59:01 12/08/2026 08:59:01 2026-11-27t03:11:48z 11/27/2026 03:11:47 เบนซ์ ผุสชา d3 sr เบนซ์ ผุสชา d3 sr เบนซ์ ผุสชา d3 sr เบนซ์ ผุสชา d3 sr 87/97 หมู่บ้านศรีไพลิน หมู่ที่ 5 ถนนถนนวิภาวดี ต.มะขามเตี้ย อ.เมืองสุราษฎร์ธานี จ.สุราษฎร์ธานี 87/97 หมู่บ้านศรีไพลิน หมู่ที่ 5 ถนนถนนวิภาวดี ต.มะขามเตี้ย อ.เมืองสุราษฎร์ธานี จ.สุราษฎร์ธานี 84000 84000 เบนซ์ ผุสชา d3 sr เบนซ์ ผุสชา d3 sr ข้าวโอ๊ต ยุธิมา cf hq ข้าวโอ๊ต ยุธิมา cf hq yutima.hem@dohome.co.th yutima.hem@dohome.co.th 1055955 1055955 https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1805/01_สัญญางานระหว่างทำ-สัญญางานบีโอ.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1805/01_สัญญางานระหว่างทำ-สัญญางานบีโอ.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1805/02_ภาพถ่ายหน้างานปัจจุบัน-รูปถ่ายหน้างาน บีโอ.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1805/02_ภาพถ่ายหน้างานปัจจุบัน-รูปถ่ายหน้างาน บีโอ.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1805/03_ภพ0ปีก่อนหน้า-ภพ30lสเตสเม้น.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1805/03_ภพ0ปีก่อนหน้า-ภพ30lสเตสเม้น.pdf d3-sr@dohome.co.th d3-sr@dohome.co.th https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1805/04_ภาพเข้าพบลูกค้า-แผนที่และภาพเข้าพบลูกค้า.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1805/04_ภาพเข้าพบลูกค้า-แผนที่และภาพเข้าพบลูกค้า.pdf d3-sr@dohome.co.th d3-sr@dohome.co.th <div class=\"externalclass124eee0a361d4659a304f253e23fefe2\">สถานะ&#58; ผ่านการพิจารณาเบื้องต้น · ผู้บันทึก&#58; ข้าวโอ๊ต ยุธิมา cf hq (yutima.hem@dohome.co.th) · เวลา&#58; 2026-12-08t08&#58;59&#58;01.087z · ความคิดเห็น&#58; -</div> <div class=\"externalclass124eee0a361d4659a304f253e23fefe2\">สถานะ&#58; ผ่านการพิจารณาเบื้องต้น · ผู้บันทึก&#58; ข้าวโอ๊ต ยุธิมา cf hq (yutima.hem@dohome.co.th) · เวลา&#58; 2026-12-08t08&#58;59&#58;01.087z · ความคิดเห็น&#58; -</div> ทีมขาย-d2-d3-สินเชื่อ ทีมขาย-d2-d3-สินเชื่อ english name: bo powertech company limited\nfuture project status: กำลังดำเนินการ\nเบนซ์ ผุสชา d3 sr | 2026-11-27t03:11:47.554z\noperator: เบนซ์ ผุสชา d3 sr / d3-sr@dohome.co.th / employee 1055955\napproval route: ทีมขาย-d2-d3-สินเชื่อ / store operation / sroo english name: bo powertech company limited\nfuture project status: กำลังดำเนินการ\nเบนซ์ ผุสชา d3 sr | 2026-11-27t03:11:47.554z\noperator: เบนซ์ ผุสชา d3 sr / d3-sr@dohome.co.th / employee 1055955\napproval route: ทีมขาย-d2-d3-สินเชื่อ / store operation / sroo https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1805/05_ผลตรวจคดี-ตรวจเช็คคดีบีโอเพาเวอร์เทค.pdf ฺbo_powertech@yahoo.co.th 43210 การติดตั้งไฟฟ้า 43210 \nประกอบกิจการรับเหมาก่อสร้างงานระบบ ไฟฟ้าแรงสูง-แรงต่ำ ระบบสื่อสาร ประปาและจำหน่ายอุปกรณ์ต่าง ๆ 1805 item item 2026-12-08t08:59:02z 2026-12-08t08:59:02z 2026-11-27t03:11:48z 340 3041 16.0 16.0 true true บริษัท จํากัด บริษัท จํากัด 0 0 0 0 40 40 1805"
+   "_search": "\"570b83ef-86d0-417d-9352-d7c6e63824d9,17\" บริษัท จํากัด บริษัท จํากัด 102115611 102115611 existing existing store operation store operation บริษัท บีโอ เพาเวอร์เทค จำกัด บริษัท บีโอ เพาเวอร์เทค จำกัด sroo sroo 2026-11-27t03:13:32z 2026-11-27t03:13:32z อนุมัติ-kyc อนุมัติ-kyc คำขอเปิดวงเงินลูกค้าใหม่ คำขอเปิดวงเงินลูกค้าใหม่ 1000000 1000000 700000 700000 เบนซ์ ผุสชา d3 sr เบนซ์ ผุสชา d3 sr 01/31/2007 17:00:00 01/31/2007 17:00:00 0845550000892 0845550000892 มะขามเตี้ย มะขามเตี้ย เมืองสุราษฎร์ธานี เมืองสุราษฎร์ธานี สุราษฎร์ธานี สุราษฎร์ธานี kyc-001805 kyc-001805 0950909993 0950909993 บริษัท บีโอ เพาเวอร์เทค จำกัด บริษัท บีโอ เพาเวอร์เทค จำกัด รับเหมาก่อสร้าง รับเหมาก่อสร้าง ไพศาล สุวรรณ ไพศาล สุวรรณ กรรมการ กรรมการ 0950909993 0950909993 30 30 30 30 งานติดตั้งและทดสอบระบบไฟฟ้าพลังงานแสงอาทิตย์แบบ3เฟสขนาดไม่น้อยกว่า 10 kwp งานติดตั้งและทดสอบระบบไฟฟ้าพลังงานแสงอาทิตย์แบบ3เฟสขนาดไม่น้อยกว่า 10 kwp มอ.สุราษ มอ.สุราษ 350000 350000 12/06/2026 17:00:00 12/06/2026 17:00:00 ไม่มี ไม่มี 8000000 8000000 กำลังดำเนินการ กำลังดำเนินการ ev scg ทุ่งสง ev scg ทุ่งสง 2027-02-27t17:00:00z 2027-02-27t17:00:00z โรงงานชัวร์เทค โรงงานชัวร์เทค 600000 600000 กำลังดำเนินการ กำลังดำเนินการ พุนพิน พุนพิน 2026-11-26t17:00:00z 2026-11-26t17:00:00z บริษัท จํากัด บริษัท จํากัด บริษัท บีโอ เพาเวอร์เทค จำกัด (bo powertech company limited) จดทะเบียนจัดตั้งเมื่อวันที่ 1 กุมภาพันธ์ 2550 ด้วยทุนจดทะเบียน 2,000,000 บาท ปัจจุบันยังคงดำเนินกิจการอยู่และมีสำนักงานใหญ่อยู่ที่จังหวัดสุราษฎร์ธานี\n\nข้อมูลสำคัญของบริษัท\n\n• เลขทะเบียนนิติบุคคล: 0845550000892\n• วันที่จดทะเบียน: 1 กุมภาพันธ์ 2550\n• สถานะ: ยังดำเนินกิจการอยู่\n• ทุนจดทะเบียน: 2,000,000 บาท\n• ที่ตั้งสำนักงานใหญ่: 87/97 หมู่บ้านศรีไพลิน หมู่ที่ 5 ถนนวิภาวดี ตำบลมะขามเตี้ย อำเภอเมืองสุราษฎร์ธานี จังหวัดสุราษฎร์ธานี 84000\n• เวลาทำการ: วันจันทร์–เสาร์ 08:00–17:00 น.\n\nลักษณะธุรกิจและบริการ\n\nบริษัทดำเนินธุรกิจรับเหมาก่อสร้างงานระบบและจำหน่ายอุปกรณ์ที่เกี่ยวข้อง โดยมีขอบข่ายหลักดังนี้\n• ให้คำปรึกษา ออกแบบ และรับเหมาติดตั้งระบบไฟฟ้าแรงสูงและแรงต่ำ สำหรับโรงงานอุตสาหกรรมและอาคารประเภทต่าง ๆ\n• งานประกอบตู้ควบคุมไฟฟ้า\n• จำหน่ายหม้อแปลงไฟฟ้าและอุปกรณ์ไฟฟ้าแรงสูง-แรงต่ำ\n• งานระบบสื่อสารและระบบประปา\nสามารถดูข้อมูลเพิ่มเติมได้ที่ บริษัท บีโอ เพาเวอร์เทค จำกัด หรือ บริษัท บีโอ เพาเวอร์เทค จำกัด บน google maps\nหากคุณต้องการข้อมูลด้านอื่นเพิ่มเติม เช่น งบการเงินย้อนหลัง หรือ ช่องทางการติดต่อและขอใบเสนอราคา สามารถแจ้งได้เลยครับ บริษัท บีโอ เพาเวอร์เทค จำกัด (bo powertech company limited) จดทะเบียนจัดตั้งเมื่อวันที่ 1 กุมภาพันธ์ 2550 ด้วยทุนจดทะเบียน 2,000,000 บาท ปัจจุบันยังคงดำเนินกิจการอยู่และมีสำนักงานใหญ่อยู่ที่จังหวัดสุราษฎร์ธานี\n\nข้อมูลสำคัญของบริษัท\n\n• เลขทะเบียนนิติบุคคล: 0845550000892\n• วันที่จดทะเบียน: 1 กุมภาพันธ์ 2550\n• สถานะ: ยังดำเนินกิจการอยู่\n• ทุนจดทะเบียน: 2,000,000 บาท\n• ที่ตั้งสำนักงานใหญ่: 87/97 หมู่บ้านศรีไพลิน หมู่ที่ 5 ถนนวิภาวดี ตำบลมะขามเตี้ย อำเภอเมืองสุราษฎร์ธานี จังหวัดสุราษฎร์ธานี 84000\n• เวลาทำการ: วันจันทร์–เสาร์ 08:00–17:00 น.\n\nลักษณะธุรกิจและบริการ\n\nบริษัทดำเนินธุรกิจรับเหมาก่อสร้างงานระบบและจำหน่ายอุปกรณ์ที่เกี่ยวข้อง โดยมีขอบข่ายหลักดังนี้\n• ให้คำปรึกษา ออกแบบ และรับเหมาติดตั้งระบบไฟฟ้าแรงสูงและแรงต่ำ สำหรับโรงงานอุตสาหกรรมและอาคารประเภทต่าง ๆ\n• งานประกอบตู้ควบคุมไฟฟ้า\n• จำหน่ายหม้อแปลงไฟฟ้าและอุปกรณ์ไฟฟ้าแรงสูง-แรงต่ำ\n• งานระบบสื่อสารและระบบประปา\nสามารถดูข้อมูลเพิ่มเติมได้ที่ บริษัท บีโอ เพาเวอร์เทค จำกัด หรือ บริษัท บีโอ เพาเวอร์เทค จำกัด บน google maps\nหากคุณต้องการข้อมูลด้านอื่นเพิ่มเติม เช่น งบการเงินย้อนหลัง หรือ ช่องทางการติดต่อและขอใบเสนอราคา สามารถแจ้งได้เลยครับ nattawut.jam@dohome.co.th nattawut.jam@dohome.co.th 0649246896 0649246896 gm-sr@dohome.co.th gm-sr@dohome.co.th 12/11/2026 02:49:01 12/11/2026 02:49:01 2026-11-27t03:11:48z 11/27/2026 03:11:47 เบนซ์ ผุสชา d3 sr เบนซ์ ผุสชา d3 sr เบนซ์ ผุสชา d3 sr เบนซ์ ผุสชา d3 sr 87/97 หมู่บ้านศรีไพลิน หมู่ที่ 5 ถนนถนนวิภาวดี ต.มะขามเตี้ย อ.เมืองสุราษฎร์ธานี จ.สุราษฎร์ธานี 87/97 หมู่บ้านศรีไพลิน หมู่ที่ 5 ถนนถนนวิภาวดี ต.มะขามเตี้ย อ.เมืองสุราษฎร์ธานี จ.สุราษฎร์ธานี 84000 84000 เบนซ์ ผุสชา d3 sr เบนซ์ ผุสชา d3 sr ฟิล์ม ปิยธิดา cf hq ฟิล์ม ปิยธิดา cf hq piyatida.mali@dohome.co.th piyatida.mali@dohome.co.th 1055955 1055955 12/11/2026 02:49:01 12/11/2026 02:49:01 https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1805/01_สัญญางานระหว่างทำ-สัญญางานบีโอ.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1805/01_สัญญางานระหว่างทำ-สัญญางานบีโอ.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1805/02_ภาพถ่ายหน้างานปัจจุบัน-รูปถ่ายหน้างาน บีโอ.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1805/02_ภาพถ่ายหน้างานปัจจุบัน-รูปถ่ายหน้างาน บีโอ.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1805/03_ภพ0ปีก่อนหน้า-ภพ30lสเตสเม้น.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1805/03_ภพ0ปีก่อนหน้า-ภพ30lสเตสเม้น.pdf d3-sr@dohome.co.th d3-sr@dohome.co.th https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1805/04_ภาพเข้าพบลูกค้า-แผนที่และภาพเข้าพบลูกค้า.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1805/04_ภาพเข้าพบลูกค้า-แผนที่และภาพเข้าพบลูกค้า.pdf d3-sr@dohome.co.th d3-sr@dohome.co.th <div class=\"externalclass124eee0a361d4659a304f253e23fefe2\">สถานะ&#58; ผ่านการพิจารณาเบื้องต้น · ผู้บันทึก&#58; ข้าวโอ๊ต ยุธิมา cf hq (yutima.hem@dohome.co.th) · เวลา&#58; 2026-12-08t08&#58;59&#58;01.087z · ความคิดเห็น&#58; -</div>\nสถานะ&#58; อนุมัติ-kyc · ผู้บันทึก&#58; ฟิล์ม ปิยธิดา cf hq (piyatida.mali@dohome.co.th) · เวลา&#58; 2026-12-11t02&#58;49&#58;01.547z · ความคิดเห็น&#58; วงเงินที่อนุมัติ&#58; 700,000 บาท <div class=\"externalclass124eee0a361d4659a304f253e23fefe2\">สถานะ&#58; ผ่านการพิจารณาเบื้องต้น · ผู้บันทึก&#58; ข้าวโอ๊ต ยุธิมา cf hq (yutima.hem@dohome.co.th) · เวลา&#58; 2026-12-08t08&#58;59&#58;01.087z · ความคิดเห็น&#58; -</div>\nสถานะ&#58; อนุมัติ-kyc · ผู้บันทึก&#58; ฟิล์ม ปิยธิดา cf hq (piyatida.mali@dohome.co.th) · เวลา&#58; 2026-12-11t02&#58;49&#58;01.547z · ความคิดเห็น&#58; วงเงินที่อนุมัติ&#58; 700,000 บาท วงเงินที่อนุมัติ: 700,000 บาท วงเงินที่อนุมัติ: 700,000 บาท ทีมขาย-d2-d3-สินเชื่อ ทีมขาย-d2-d3-สินเชื่อ english name: bo powertech company limited\nfuture project status: กำลังดำเนินการ\nเบนซ์ ผุสชา d3 sr | 2026-11-27t03:11:47.554z\noperator: เบนซ์ ผุสชา d3 sr / d3-sr@dohome.co.th / employee 1055955\napproval route: ทีมขาย-d2-d3-สินเชื่อ / store operation / sroo english name: bo powertech company limited\nfuture project status: กำลังดำเนินการ\nเบนซ์ ผุสชา d3 sr | 2026-11-27t03:11:47.554z\noperator: เบนซ์ ผุสชา d3 sr / d3-sr@dohome.co.th / employee 1055955\napproval route: ทีมขาย-d2-d3-สินเชื่อ / store operation / sroo https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1805/05_ผลตรวจคดี-ตรวจเช็คคดีบีโอเพาเวอร์เทค.pdf ฺbo_powertech@yahoo.co.th 43210 การติดตั้งไฟฟ้า 43210 \nประกอบกิจการรับเหมาก่อสร้างงานระบบ ไฟฟ้าแรงสูง-แรงต่ำ ระบบสื่อสาร ประปาและจำหน่ายอุปกรณ์ต่าง ๆ 1805 item item 2026-12-11t02:49:05z 2026-12-11t02:49:05z 2026-11-27t03:11:48z 340 2132 17.0 17.0 true true บริษัท จํากัด บริษัท จํากัด 0 0 0 0 40 40 1805"
   },
   {
    "id": 1806,
@@ -183144,7 +183171,7 @@
    "distribution": "ทีมขาย-D2-D3-สินเชื่อ",
    "branch": "CPOO",
    "ts": "2026-12-07T02:39:02Z",
-   "status": "รอการพิจารณาเบื้องต้น",
+   "status": "ขอเอกสารประกอบกิจการพิจารณา",
    "typeRequest": "คำขอเปิดวงเงินลูกค้าใหม่",
    "limitNum": 3500000.0,
    "limitOther": 0,
@@ -183158,7 +183185,7 @@
    "land": null,
    "contact": "กิติบดี ศรีนวกุล",
    "_raw": {
-    "@odata.etag": "\"215da112-1456-4748-81a7-d0786d2ea993,13\"",
+    "@odata.etag": "\"215da112-1456-4748-81a7-d0786d2ea993,14\"",
     "Title": "บริษัท จํากัด",
     "LinkTitle": "บริษัท จํากัด",
     "Customer_id": "101488236",
@@ -183175,8 +183202,8 @@
     "field_7": "CPOO",
     "Request TimeStamp": "2026-12-07T02:39:02Z",
     "field_8": "2026-12-07T02:39:02Z",
-    "Status": "รอการพิจารณาเบื้องต้น",
-    "field_9": "รอการพิจารณาเบื้องต้น",
+    "Status": "ขอเอกสารประกอบกิจการพิจารณา",
+    "field_9": "ขอเอกสารประกอบกิจการพิจารณา",
     "Type_Request": "คำขอเปิดวงเงินลูกค้าใหม่",
     "field_11": "คำขอเปิดวงเงินลูกค้าใหม่",
     "limit": "3500000",
@@ -183227,6 +183254,8 @@
     "field_89": "GM-CP@dohome.co.th",
     "phone_number4": "0835243428",
     "field_90": "0835243428",
+    "Credit Action Timestamp": "12/11/2026 04:21:02",
+    "field_95": "12/11/2026 04:21:02",
     "สร้างเมื่อ": "2026-12-07T02:39:04Z",
     "field_98": "12/07/2026 02:39:02",
     "ปรับเปลี่ยนโดย": "นนท์ นนทพันธ์ SG CP",
@@ -183239,6 +183268,10 @@
     "field_106": "36130",
     "CreateDocument": "นนท์ นนทพันธ์ SG CP",
     "field_112": "นนท์ นนทพันธ์ SG CP",
+    "AppCredit": "อ้อน นภิศชนัญญ์ CF HQ",
+    "field_115": "อ้อน นภิศชนัญญ์ CF HQ",
+    "AppAssCredit": "Naphitchanan.Su@dohome.co.th",
+    "field_117": "Naphitchanan.Su@dohome.co.th",
     "NumberCreateDocument": "1074394",
     "field_118": "1074394",
     "linkPicture": "https://dohomegroup.sharepoint.com/sites/AC-Accounting/Lists/DemoApp/Attachments/1926/01_ภาพถ่ายกิจการ-ภาพประกอบกิจเจริญค้าวัสดุจัตุรัส.pdf",
@@ -183253,6 +183286,10 @@
     "field_165": "https://dohomegroup.sharepoint.com/sites/AC-Accounting/Lists/DemoApp/Attachments/1926/04_กรณีร้านค้าไม่มีงบการเงิน-เอกสารกิจเจริญค้าวัสดุจัตุรัส.pdf",
     "Approve Edit": "Nontapat.Nur@dohome.co.th",
     "field_166": "Nontapat.Nur@dohome.co.th",
+    "Approve History": "<div class=\"ExternalClass81795C80946442F2A1D55ED2B42E6A6C\">สถานะ&#58; ขอเอกสารประกอบกิจการพิจารณา · ผู้บันทึก&#58; อ้อน นภิศชนัญญ์ CF HQ (Naphitchanan.Su@dohome.co.th) · เวลา&#58; 2026-12-11T04&#58;21&#58;02.464Z · ความคิดเห็น&#58; แนบเอกสารไม่ครบ ขอเอกสารเพิ่มเติม\n1.ภพ.30 ปี69 เดือน ม.ค.-เม.ษ.</div>",
+    "field_167": "<div class=\"ExternalClass81795C80946442F2A1D55ED2B42E6A6C\">สถานะ&#58; ขอเอกสารประกอบกิจการพิจารณา · ผู้บันทึก&#58; อ้อน นภิศชนัญญ์ CF HQ (Naphitchanan.Su@dohome.co.th) · เวลา&#58; 2026-12-11T04&#58;21&#58;02.464Z · ความคิดเห็น&#58; แนบเอกสารไม่ครบ ขอเอกสารเพิ่มเติม\n1.ภพ.30 ปี69 เดือน ม.ค.-เม.ษ.</div>",
+    "Comment_Approve": "แนบเอกสารไม่ครบ ขอเอกสารเพิ่มเติม\n1.ภพ.30 ปี69 เดือน ม.ค.-เม.ษ.",
+    "field_169": "แนบเอกสารไม่ครบ ขอเอกสารเพิ่มเติม\n1.ภพ.30 ปี69 เดือน ม.ค.-เม.ษ.",
     "Group": "ทีมขาย-D2-D3-สินเชื่อ",
     "field_170": "ทีมขาย-D2-D3-สินเชื่อ",
     "AdditionalNotes": "English name: KITJAROEN KHAWATSADU CHATTURAT COMPANY LIMITED\nนนท์ นนทพันธ์ SG CP | 2026-12-07T02:39:02.505Z\nOperator: นนท์ นนทพันธ์ SG CP / Nontapat.Nur@dohome.co.th / employee 1074394\nApproval route: ทีมขาย-D2-D3-สินเชื่อ / Store Operation / CPOO",
@@ -183263,13 +183300,13 @@
     "id": "1926",
     "ชนิดเนื้อหา": "Item",
     "ContentType": "Item",
-    "ปรับเปลี่ยนเมื่อ": "2026-12-07T02:48:57Z",
-    "Modified": "2026-12-07T02:48:57Z",
+    "ปรับเปลี่ยนเมื่อ": "2026-12-11T04:21:04Z",
+    "Modified": "2026-12-11T04:21:04Z",
     "Created": "2026-12-07T02:39:04Z",
     "AuthorLookupId": "4503",
-    "EditorLookupId": "18",
-    "เวอร์ชัน": "13.0",
-    "_UIVersionString": "13.0",
+    "EditorLookupId": "4578",
+    "เวอร์ชัน": "14.0",
+    "_UIVersionString": "14.0",
     "สิ่งที่แนบมา": true,
     "Attachments": true,
     "ชื่อเรื่อง": "บริษัท จํากัด",
@@ -183282,7 +183319,7 @@
     "AppEditorLookupId": "40",
     "_ID": 1926
    },
-   "_search": "\"215da112-1456-4748-81a7-d0786d2ea993,13\" บริษัท จํากัด บริษัท จํากัด 101488236 101488236 existing existing store operation store operation ทีมขาย-d2-d3-สินเชื่อ ทีมขาย-d2-d3-สินเชื่อ บริษัท กิจเจริญค้าวัสดุ จัตุรัส จำกัด บริษัท กิจเจริญค้าวัสดุ จัตุรัส จำกัด cpoo cpoo 2026-12-07t02:39:02z 2026-12-07t02:39:02z รอการพิจารณาเบื้องต้น รอการพิจารณาเบื้องต้น คำขอเปิดวงเงินลูกค้าใหม่ คำขอเปิดวงเงินลูกค้าใหม่ 3500000 3500000 นนท์ นนทพันธ์ sg cp นนท์ นนทพันธ์ sg cp 11/19/2017 17:00:00 11/19/2017 17:00:00 0365560001101 0365560001101 หนองบัวใหญ่ หนองบัวใหญ่ จัตุรัส จัตุรัส ชัยภูมิ ชัยภูมิ kyc-001926 kyc-001926 0991566987 0991566987 บริษัท กิจเจริญค้าวัสดุ จัตุรัส จำกัด บริษัท กิจเจริญค้าวัสดุ จัตุรัส จำกัด ร้านค้าช่วง ร้านค้าช่วง กิติบดี ศรีนวกุล กิติบดี ศรีนวกุล กรรมการ กรรมการ 0991566987 0991566987 30 30 30 30 บริษัท จํากัด บริษัท จํากัด บริษัท กิจเจริญค้าวัสดุ จัตุรัส จำกัด จดทะเบียนจัดตั้งเมื่อวันที่ 20 พฤศจิกายน 2560 ด้วยทุนจดทะเบียน 5,000,000 บาท \nเพื่อดำเนินธุรกิจจำหน่ายวัสดุก่อสร้างในอำเภอจัตุรัส จังหวัดชัยภูมิ\n\nข้อมูลสำคัญของกิจการ\n\n• ชื่อนิติบุคคล: บริษัท กิจเจริญค้าวัสดุ จัตุรัส จำกัด (kitjaroen khawatsadu chatturat company limited)\n• เลขทะเบียนนิติบุคคล: 0365560001101\n• วันที่จดทะเบียน: 20 พฤศจิกายน 2560\n• ทุนจดทะเบียน: 5,000,000 บาท\n• ประเภทธุรกิจ: ขายปลีกวัสดุก่อสร้างและจำหน่ายวัสดุก่อสร้างทั่วไป\n• สถานะปัจจุบัน: ยังดำเนินกิจการอยู่\nต้องการสั่งสินค้า และขอเปิดวงเงินเครดิตกับดูโฮมเพื่อหมุนเวียนเงินทุน และบริหารจัดการยอดขายภายในร้าน\n บริษัท กิจเจริญค้าวัสดุ จัตุรัส จำกัด จดทะเบียนจัดตั้งเมื่อวันที่ 20 พฤศจิกายน 2560 ด้วยทุนจดทะเบียน 5,000,000 บาท \nเพื่อดำเนินธุรกิจจำหน่ายวัสดุก่อสร้างในอำเภอจัตุรัส จังหวัดชัยภูมิ\n\nข้อมูลสำคัญของกิจการ\n\n• ชื่อนิติบุคคล: บริษัท กิจเจริญค้าวัสดุ จัตุรัส จำกัด (kitjaroen khawatsadu chatturat company limited)\n• เลขทะเบียนนิติบุคคล: 0365560001101\n• วันที่จดทะเบียน: 20 พฤศจิกายน 2560\n• ทุนจดทะเบียน: 5,000,000 บาท\n• ประเภทธุรกิจ: ขายปลีกวัสดุก่อสร้างและจำหน่ายวัสดุก่อสร้างทั่วไป\n• สถานะปัจจุบัน: ยังดำเนินกิจการอยู่\nต้องการสั่งสินค้า และขอเปิดวงเงินเครดิตกับดูโฮมเพื่อหมุนเวียนเงินทุน และบริหารจัดการยอดขายภายในร้าน\n smallb2b-cp@dohome.co.th smallb2b-cp@dohome.co.th 0980967913 0980967913 0837853567 0837853567 0980967913 0980967913 gm-cp@dohome.co.th gm-cp@dohome.co.th 0835243428 0835243428 2026-12-07t02:39:04z 12/07/2026 02:39:02 นนท์ นนทพันธ์ sg cp นนท์ นนทพันธ์ sg cp นนท์ นนทพันธ์ sg cp นนท์ นนทพันธ์ sg cp 111/3 หมู่ที่ 10 ตำบลหนองบัวใหญ่ อำเภอจัตุรัส จังหวัดชัยภูมิ 36130 111/3 หมู่ที่ 10 ตำบลหนองบัวใหญ่ อำเภอจัตุรัส จังหวัดชัยภูมิ 36130 36130 36130 นนท์ นนทพันธ์ sg cp นนท์ นนทพันธ์ sg cp 1074394 1074394 https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1926/01_ภาพถ่ายกิจการ-ภาพประกอบกิจเจริญค้าวัสดุจัตุรัส.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1926/01_ภาพถ่ายกิจการ-ภาพประกอบกิจเจริญค้าวัสดุจัตุรัส.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1926/02_แผนที่ตั้งภาพเข้าพบลูกค้า-แผนที่ตั้งและการเข้าพบลูกค้า.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1926/02_แผนที่ตั้งภาพเข้าพบลูกค้า-แผนที่ตั้งและการเข้าพบลูกค้า.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1926/03_ผลตรวจคดี-ข้อมูลคดี_ภาพศาล_merged.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1926/03_ผลตรวจคดี-ข้อมูลคดี_ภาพศาล_merged.pdf d3-cp@dohome.co.th d3-cp@dohome.co.th https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1926/04_กรณีร้านค้าไม่มีงบการเงิน-เอกสารกิจเจริญค้าวัสดุจัตุรัส.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1926/04_กรณีร้านค้าไม่มีงบการเงิน-เอกสารกิจเจริญค้าวัสดุจัตุรัส.pdf nontapat.nur@dohome.co.th nontapat.nur@dohome.co.th ทีมขาย-d2-d3-สินเชื่อ ทีมขาย-d2-d3-สินเชื่อ english name: kitjaroen khawatsadu chatturat company limited\nนนท์ นนทพันธ์ sg cp | 2026-12-07t02:39:02.505z\noperator: นนท์ นนทพันธ์ sg cp / nontapat.nur@dohome.co.th / employee 1074394\napproval route: ทีมขาย-d2-d3-สินเชื่อ / store operation / cpoo english name: kitjaroen khawatsadu chatturat company limited\nนนท์ นนทพันธ์ sg cp | 2026-12-07t02:39:02.505z\noperator: นนท์ นนทพันธ์ sg cp / nontapat.nur@dohome.co.th / employee 1074394\napproval route: ทีมขาย-d2-d3-สินเชื่อ / store operation / cpoo https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1926/09_เอกสารเพิ่มเติม-ใบเสนอราคากิจเจริญ.pdf nakatasung@hotmail.co.th ประกอบกิจการจำหน่ายวัสดุก่อสร้าง\nหมวดธุรกิจ : ร้านขายปลีกวัสดุก่อสร้างอื่นๆ 1926 item item 2026-12-07t02:48:57z 2026-12-07t02:48:57z 2026-12-07t02:39:04z 4503 18 13.0 13.0 true true บริษัท จํากัด บริษัท จํากัด 0 0 0 0 40 40 1926"
+   "_search": "\"215da112-1456-4748-81a7-d0786d2ea993,14\" บริษัท จํากัด บริษัท จํากัด 101488236 101488236 existing existing store operation store operation ทีมขาย-d2-d3-สินเชื่อ ทีมขาย-d2-d3-สินเชื่อ บริษัท กิจเจริญค้าวัสดุ จัตุรัส จำกัด บริษัท กิจเจริญค้าวัสดุ จัตุรัส จำกัด cpoo cpoo 2026-12-07t02:39:02z 2026-12-07t02:39:02z ขอเอกสารประกอบกิจการพิจารณา ขอเอกสารประกอบกิจการพิจารณา คำขอเปิดวงเงินลูกค้าใหม่ คำขอเปิดวงเงินลูกค้าใหม่ 3500000 3500000 นนท์ นนทพันธ์ sg cp นนท์ นนทพันธ์ sg cp 11/19/2017 17:00:00 11/19/2017 17:00:00 0365560001101 0365560001101 หนองบัวใหญ่ หนองบัวใหญ่ จัตุรัส จัตุรัส ชัยภูมิ ชัยภูมิ kyc-001926 kyc-001926 0991566987 0991566987 บริษัท กิจเจริญค้าวัสดุ จัตุรัส จำกัด บริษัท กิจเจริญค้าวัสดุ จัตุรัส จำกัด ร้านค้าช่วง ร้านค้าช่วง กิติบดี ศรีนวกุล กิติบดี ศรีนวกุล กรรมการ กรรมการ 0991566987 0991566987 30 30 30 30 บริษัท จํากัด บริษัท จํากัด บริษัท กิจเจริญค้าวัสดุ จัตุรัส จำกัด จดทะเบียนจัดตั้งเมื่อวันที่ 20 พฤศจิกายน 2560 ด้วยทุนจดทะเบียน 5,000,000 บาท \nเพื่อดำเนินธุรกิจจำหน่ายวัสดุก่อสร้างในอำเภอจัตุรัส จังหวัดชัยภูมิ\n\nข้อมูลสำคัญของกิจการ\n\n• ชื่อนิติบุคคล: บริษัท กิจเจริญค้าวัสดุ จัตุรัส จำกัด (kitjaroen khawatsadu chatturat company limited)\n• เลขทะเบียนนิติบุคคล: 0365560001101\n• วันที่จดทะเบียน: 20 พฤศจิกายน 2560\n• ทุนจดทะเบียน: 5,000,000 บาท\n• ประเภทธุรกิจ: ขายปลีกวัสดุก่อสร้างและจำหน่ายวัสดุก่อสร้างทั่วไป\n• สถานะปัจจุบัน: ยังดำเนินกิจการอยู่\nต้องการสั่งสินค้า และขอเปิดวงเงินเครดิตกับดูโฮมเพื่อหมุนเวียนเงินทุน และบริหารจัดการยอดขายภายในร้าน\n บริษัท กิจเจริญค้าวัสดุ จัตุรัส จำกัด จดทะเบียนจัดตั้งเมื่อวันที่ 20 พฤศจิกายน 2560 ด้วยทุนจดทะเบียน 5,000,000 บาท \nเพื่อดำเนินธุรกิจจำหน่ายวัสดุก่อสร้างในอำเภอจัตุรัส จังหวัดชัยภูมิ\n\nข้อมูลสำคัญของกิจการ\n\n• ชื่อนิติบุคคล: บริษัท กิจเจริญค้าวัสดุ จัตุรัส จำกัด (kitjaroen khawatsadu chatturat company limited)\n• เลขทะเบียนนิติบุคคล: 0365560001101\n• วันที่จดทะเบียน: 20 พฤศจิกายน 2560\n• ทุนจดทะเบียน: 5,000,000 บาท\n• ประเภทธุรกิจ: ขายปลีกวัสดุก่อสร้างและจำหน่ายวัสดุก่อสร้างทั่วไป\n• สถานะปัจจุบัน: ยังดำเนินกิจการอยู่\nต้องการสั่งสินค้า และขอเปิดวงเงินเครดิตกับดูโฮมเพื่อหมุนเวียนเงินทุน และบริหารจัดการยอดขายภายในร้าน\n smallb2b-cp@dohome.co.th smallb2b-cp@dohome.co.th 0980967913 0980967913 0837853567 0837853567 0980967913 0980967913 gm-cp@dohome.co.th gm-cp@dohome.co.th 0835243428 0835243428 12/11/2026 04:21:02 12/11/2026 04:21:02 2026-12-07t02:39:04z 12/07/2026 02:39:02 นนท์ นนทพันธ์ sg cp นนท์ นนทพันธ์ sg cp นนท์ นนทพันธ์ sg cp นนท์ นนทพันธ์ sg cp 111/3 หมู่ที่ 10 ตำบลหนองบัวใหญ่ อำเภอจัตุรัส จังหวัดชัยภูมิ 36130 111/3 หมู่ที่ 10 ตำบลหนองบัวใหญ่ อำเภอจัตุรัส จังหวัดชัยภูมิ 36130 36130 36130 นนท์ นนทพันธ์ sg cp นนท์ นนทพันธ์ sg cp อ้อน นภิศชนัญญ์ cf hq อ้อน นภิศชนัญญ์ cf hq naphitchanan.su@dohome.co.th naphitchanan.su@dohome.co.th 1074394 1074394 https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1926/01_ภาพถ่ายกิจการ-ภาพประกอบกิจเจริญค้าวัสดุจัตุรัส.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1926/01_ภาพถ่ายกิจการ-ภาพประกอบกิจเจริญค้าวัสดุจัตุรัส.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1926/02_แผนที่ตั้งภาพเข้าพบลูกค้า-แผนที่ตั้งและการเข้าพบลูกค้า.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1926/02_แผนที่ตั้งภาพเข้าพบลูกค้า-แผนที่ตั้งและการเข้าพบลูกค้า.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1926/03_ผลตรวจคดี-ข้อมูลคดี_ภาพศาล_merged.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1926/03_ผลตรวจคดี-ข้อมูลคดี_ภาพศาล_merged.pdf d3-cp@dohome.co.th d3-cp@dohome.co.th https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1926/04_กรณีร้านค้าไม่มีงบการเงิน-เอกสารกิจเจริญค้าวัสดุจัตุรัส.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1926/04_กรณีร้านค้าไม่มีงบการเงิน-เอกสารกิจเจริญค้าวัสดุจัตุรัส.pdf nontapat.nur@dohome.co.th nontapat.nur@dohome.co.th <div class=\"externalclass81795c80946442f2a1d55ed2b42e6a6c\">สถานะ&#58; ขอเอกสารประกอบกิจการพิจารณา · ผู้บันทึก&#58; อ้อน นภิศชนัญญ์ cf hq (naphitchanan.su@dohome.co.th) · เวลา&#58; 2026-12-11t04&#58;21&#58;02.464z · ความคิดเห็น&#58; แนบเอกสารไม่ครบ ขอเอกสารเพิ่มเติม\n1.ภพ.30 ปี69 เดือน ม.ค.-เม.ษ.</div> <div class=\"externalclass81795c80946442f2a1d55ed2b42e6a6c\">สถานะ&#58; ขอเอกสารประกอบกิจการพิจารณา · ผู้บันทึก&#58; อ้อน นภิศชนัญญ์ cf hq (naphitchanan.su@dohome.co.th) · เวลา&#58; 2026-12-11t04&#58;21&#58;02.464z · ความคิดเห็น&#58; แนบเอกสารไม่ครบ ขอเอกสารเพิ่มเติม\n1.ภพ.30 ปี69 เดือน ม.ค.-เม.ษ.</div> แนบเอกสารไม่ครบ ขอเอกสารเพิ่มเติม\n1.ภพ.30 ปี69 เดือน ม.ค.-เม.ษ. แนบเอกสารไม่ครบ ขอเอกสารเพิ่มเติม\n1.ภพ.30 ปี69 เดือน ม.ค.-เม.ษ. ทีมขาย-d2-d3-สินเชื่อ ทีมขาย-d2-d3-สินเชื่อ english name: kitjaroen khawatsadu chatturat company limited\nนนท์ นนทพันธ์ sg cp | 2026-12-07t02:39:02.505z\noperator: นนท์ นนทพันธ์ sg cp / nontapat.nur@dohome.co.th / employee 1074394\napproval route: ทีมขาย-d2-d3-สินเชื่อ / store operation / cpoo english name: kitjaroen khawatsadu chatturat company limited\nนนท์ นนทพันธ์ sg cp | 2026-12-07t02:39:02.505z\noperator: นนท์ นนทพันธ์ sg cp / nontapat.nur@dohome.co.th / employee 1074394\napproval route: ทีมขาย-d2-d3-สินเชื่อ / store operation / cpoo https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1926/09_เอกสารเพิ่มเติม-ใบเสนอราคากิจเจริญ.pdf nakatasung@hotmail.co.th ประกอบกิจการจำหน่ายวัสดุก่อสร้าง\nหมวดธุรกิจ : ร้านขายปลีกวัสดุก่อสร้างอื่นๆ 1926 item item 2026-12-11t04:21:04z 2026-12-11t04:21:04z 2026-12-07t02:39:04z 4503 4578 14.0 14.0 true true บริษัท จํากัด บริษัท จํากัด 0 0 0 0 40 40 1926"
   },
   {
    "id": 1927,
@@ -184549,7 +184586,7 @@
    "distribution": null,
    "branch": "CBOO",
    "ts": "2026-12-08T01:44:29Z",
-   "status": "รอการพิจารณาเบื้องต้น",
+   "status": "ผ่านการพิจารณาเบื้องต้น",
    "typeRequest": "คำขอเปิดวงเงินลูกค้าใหม่",
    "limitNum": 200000.0,
    "limitOther": 0,
@@ -184563,7 +184600,7 @@
    "land": null,
    "contact": "คุณเนย",
    "_raw": {
-    "@odata.etag": "\"ceccfb25-6c90-4a63-9d94-302074356fbb,17\"",
+    "@odata.etag": "\"ceccfb25-6c90-4a63-9d94-302074356fbb,18\"",
     "Title": "บริษัท จํากัด",
     "LinkTitle": "บริษัท จํากัด",
     "Customer_id": "103209615",
@@ -184578,8 +184615,8 @@
     "field_7": "CBOO",
     "Request TimeStamp": "2026-12-08T01:44:29Z",
     "field_8": "2026-12-08T01:44:29Z",
-    "Status": "รอการพิจารณาเบื้องต้น",
-    "field_9": "รอการพิจารณาเบื้องต้น",
+    "Status": "ผ่านการพิจารณาเบื้องต้น",
+    "field_9": "ผ่านการพิจารณาเบื้องต้น",
     "Type_Request": "คำขอเปิดวงเงินลูกค้าใหม่",
     "field_11": "คำขอเปิดวงเงินลูกค้าใหม่",
     "limit": "200000",
@@ -184622,6 +184659,8 @@
     "field_84": "0654654817",
     "branch_manager": "GM-CB@dohome.co.th",
     "field_89": "GM-CB@dohome.co.th",
+    "Credit Action Timestamp": "12/11/2026 02:45:33",
+    "field_95": "12/11/2026 02:45:33",
     "สร้างเมื่อ": "2026-12-08T01:43:05Z",
     "field_98": "12/08/2026 01:42:59",
     "ปรับเปลี่ยนโดย": "หมิว ศรศิริภัส SG CB",
@@ -184634,6 +184673,10 @@
     "field_106": "20160",
     "CreateDocument": "หมิว ศรศิริภัส SG CB",
     "field_112": "หมิว ศรศิริภัส SG CB",
+    "AppCredit": "ปาล์ม ปิยวุฒิ CF HQ",
+    "field_115": "ปาล์ม ปิยวุฒิ CF HQ",
+    "AppAssCredit": "Piyawut.Son@dohome.co.th",
+    "field_117": "Piyawut.Son@dohome.co.th",
     "NumberCreateDocument": "1079703",
     "field_118": "1079703",
     "linkPicture": "https://dohomegroup.sharepoint.com/sites/AC-Accounting/Lists/DemoApp/Attachments/1937/01_ภาพถ่ายกิจการ.pdf",
@@ -184650,6 +184693,8 @@
     "field_165": "https://dohomegroup.sharepoint.com/sites/AC-Accounting/Lists/DemoApp/Attachments/1937/02_แผนที่ตั้งและภาพเข้าพบลูกค้า.pdf",
     "Approve Edit": "Sornsiriphat.Sap@dohome.co.th",
     "field_166": "Sornsiriphat.Sap@dohome.co.th",
+    "Approve History": "<div class=\"ExternalClassE6C3CB558B6845E0B4C9812BACFE9F7E\">สถานะ&#58; ผ่านการพิจารณาเบื้องต้น · ผู้บันทึก&#58; ปาล์ม ปิยวุฒิ CF HQ (Piyawut.Son@dohome.co.th) · เวลา&#58; 2026-12-11T02&#58;45&#58;33.268Z · ความคิดเห็น&#58; -</div>",
+    "field_167": "<div class=\"ExternalClassE6C3CB558B6845E0B4C9812BACFE9F7E\">สถานะ&#58; ผ่านการพิจารณาเบื้องต้น · ผู้บันทึก&#58; ปาล์ม ปิยวุฒิ CF HQ (Piyawut.Son@dohome.co.th) · เวลา&#58; 2026-12-11T02&#58;45&#58;33.268Z · ความคิดเห็น&#58; -</div>",
     "Group": "ทีมขาย-D2-D3-สินเชื่อ",
     "field_170": "ทีมขาย-D2-D3-สินเชื่อ",
     "AdditionalNotes": "English name: JT MOLD TECHNOLOGY (THAILAND) CO., LTD.\nหมิว ศรศิริภัส SG CB | 2026-12-08T01:42:59.427Z\nOperator: หมิว ศรศิริภัส SG CB / Sornsiriphat.Sap@dohome.co.th / employee 1079703\nApproval route: ทีมขาย-D2-D3-สินเชื่อ / Store Operation / CBOO",
@@ -184662,13 +184707,13 @@
     "id": "1937",
     "ชนิดเนื้อหา": "Item",
     "ContentType": "Item",
-    "ปรับเปลี่ยนเมื่อ": "2026-12-08T01:44:38Z",
-    "Modified": "2026-12-08T01:44:38Z",
+    "ปรับเปลี่ยนเมื่อ": "2026-12-11T02:45:37Z",
+    "Modified": "2026-12-11T02:45:37Z",
     "Created": "2026-12-08T01:43:05Z",
     "AuthorLookupId": "4899",
-    "EditorLookupId": "18",
-    "เวอร์ชัน": "17.0",
-    "_UIVersionString": "17.0",
+    "EditorLookupId": "4864",
+    "เวอร์ชัน": "18.0",
+    "_UIVersionString": "18.0",
     "สิ่งที่แนบมา": true,
     "Attachments": true,
     "ชื่อเรื่อง": "บริษัท จํากัด",
@@ -184681,7 +184726,7 @@
     "AppEditorLookupId": "40",
     "_ID": 1937
    },
-   "_search": "\"ceccfb25-6c90-4a63-9d94-302074356fbb,17\" บริษัท จํากัด บริษัท จํากัด 103209615 103209615 existing existing store operation store operation บริษัท เจที โมลด์ เทคโนโลยี (ไทยแลนด์) จำกัด บริษัท เจที โมลด์ เทคโนโลยี (ไทยแลนด์) จำกัด cboo cboo 2026-12-08t01:44:29z 2026-12-08t01:44:29z รอการพิจารณาเบื้องต้น รอการพิจารณาเบื้องต้น คำขอเปิดวงเงินลูกค้าใหม่ คำขอเปิดวงเงินลูกค้าใหม่ 200000 200000 หมิว ศรศิริภัส sg cb หมิว ศรศิริภัส sg cb 09/14/2023 17:00:00 09/14/2023 17:00:00 0105566180417 0105566180417 หนองกะขะ หนองกะขะ พานทอง พานทอง ชลบุรี ชลบุรี kyc-001937 kyc-001937 084296495 084296495 บริษัท เจที โมลด์ เทคโนโลยี (ไทยแลนด์) จำกัด บริษัท เจที โมลด์ เทคโนโลยี (ไทยแลนด์) จำกัด อื่นๆ อื่นๆ คุณเนย คุณเนย จัดซื้อ จัดซื้อ 084296495 084296495 30 30 30 30 บริษัท จํากัด บริษัท จํากัด วันที่จดทะเบียนจัดตั้ง\n15 ก.ย. 2566\nทุนจดทะเบียน\n75,000,000.00 บาท\nประกอบกิจการโรงงานในการผลิต โมลด์ แม่พิมพ์\nหมวดธุรกิจ : การผลิตเครื่องจักรสำหรับงานโลหะกรรม\nรายชื่อกรรมการ\nนายอง เตี่ย เจี้ยน\nประเภทธุรกิจ การผลิตเครื่องจักรสำหรับงานโลหะกรรม\nวัตถุประสงค์ ประกอบกิจการโรงงานในการผลิต โมลด์ แม่พิมพ์ วันที่จดทะเบียนจัดตั้ง\n15 ก.ย. 2566\nทุนจดทะเบียน\n75,000,000.00 บาท\nประกอบกิจการโรงงานในการผลิต โมลด์ แม่พิมพ์\nหมวดธุรกิจ : การผลิตเครื่องจักรสำหรับงานโลหะกรรม\nรายชื่อกรรมการ\nนายอง เตี่ย เจี้ยน\nประเภทธุรกิจ การผลิตเครื่องจักรสำหรับงานโลหะกรรม\nวัตถุประสงค์ ประกอบกิจการโรงงานในการผลิต โมลด์ แม่พิมพ์ 0654654817 0654654817 gm-cb@dohome.co.th gm-cb@dohome.co.th 2026-12-08t01:43:05z 12/08/2026 01:42:59 หมิว ศรศิริภัส sg cb หมิว ศรศิริภัส sg cb หมิว ศรศิริภัส sg cb หมิว ศรศิริภัส sg cb 700/939 หมู่ที่ 5 ตำบลหนองกะขะ อำเภอพานทอง จังหวัดชลบุรี 20160 700/939 หมู่ที่ 5 ตำบลหนองกะขะ อำเภอพานทอง จังหวัดชลบุรี 20160 20160 20160 หมิว ศรศิริภัส sg cb หมิว ศรศิริภัส sg cb 1079703 1079703 https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1937/01_ภาพถ่ายกิจการ.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1937/01_ภาพถ่ายกิจการ.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1937/01_ภาพถ่ายกิจการ-ภาพกิจการ.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1937/01_ภาพถ่ายกิจการ-ภาพกิจการ.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1937/02_แผนที่ตั้ง-แผนที่และภาพคู่ลูกค้า.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1937/02_แผนที่ตั้ง-แผนที่และภาพคู่ลูกค้า.pdf d3-cb@dohome.co.th d3-cb@dohome.co.th https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1937/04_เอกสารค่าวัสดุก่อสร้างสถานประกอบการ_2.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1937/04_เอกสารค่าวัสดุก่อสร้างสถานประกอบการ_2.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1937/02_แผนที่ตั้งและภาพเข้าพบลูกค้า.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1937/02_แผนที่ตั้งและภาพเข้าพบลูกค้า.pdf sornsiriphat.sap@dohome.co.th sornsiriphat.sap@dohome.co.th ทีมขาย-d2-d3-สินเชื่อ ทีมขาย-d2-d3-สินเชื่อ english name: jt mold technology (thailand) co., ltd.\nหมิว ศรศิริภัส sg cb | 2026-12-08t01:42:59.427z\noperator: หมิว ศรศิริภัส sg cb / sornsiriphat.sap@dohome.co.th / employee 1079703\napproval route: ทีมขาย-d2-d3-สินเชื่อ / store operation / cboo english name: jt mold technology (thailand) co., ltd.\nหมิว ศรศิริภัส sg cb | 2026-12-08t01:42:59.427z\noperator: หมิว ศรศิริภัส sg cb / sornsiriphat.sap@dohome.co.th / employee 1079703\napproval route: ทีมขาย-d2-d3-สินเชื่อ / store operation / cboo https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1937/04_เอกสารค่าวัสดุก่อสร้างสถานประกอบการ.pdf pur.tha@jtmold.net การผลิตเครื่องจักรสำหรับงานโลหะกรรม 28230 \nประกอบกิจการฉีดขึ้นรูปพลาสติก และผลิตแม่พิมพ์ 1937 item item 2026-12-08t01:44:38z 2026-12-08t01:44:38z 2026-12-08t01:43:05z 4899 18 17.0 17.0 true true บริษัท จํากัด บริษัท จํากัด 0 0 0 0 40 40 1937"
+   "_search": "\"ceccfb25-6c90-4a63-9d94-302074356fbb,18\" บริษัท จํากัด บริษัท จํากัด 103209615 103209615 existing existing store operation store operation บริษัท เจที โมลด์ เทคโนโลยี (ไทยแลนด์) จำกัด บริษัท เจที โมลด์ เทคโนโลยี (ไทยแลนด์) จำกัด cboo cboo 2026-12-08t01:44:29z 2026-12-08t01:44:29z ผ่านการพิจารณาเบื้องต้น ผ่านการพิจารณาเบื้องต้น คำขอเปิดวงเงินลูกค้าใหม่ คำขอเปิดวงเงินลูกค้าใหม่ 200000 200000 หมิว ศรศิริภัส sg cb หมิว ศรศิริภัส sg cb 09/14/2023 17:00:00 09/14/2023 17:00:00 0105566180417 0105566180417 หนองกะขะ หนองกะขะ พานทอง พานทอง ชลบุรี ชลบุรี kyc-001937 kyc-001937 084296495 084296495 บริษัท เจที โมลด์ เทคโนโลยี (ไทยแลนด์) จำกัด บริษัท เจที โมลด์ เทคโนโลยี (ไทยแลนด์) จำกัด อื่นๆ อื่นๆ คุณเนย คุณเนย จัดซื้อ จัดซื้อ 084296495 084296495 30 30 30 30 บริษัท จํากัด บริษัท จํากัด วันที่จดทะเบียนจัดตั้ง\n15 ก.ย. 2566\nทุนจดทะเบียน\n75,000,000.00 บาท\nประกอบกิจการโรงงานในการผลิต โมลด์ แม่พิมพ์\nหมวดธุรกิจ : การผลิตเครื่องจักรสำหรับงานโลหะกรรม\nรายชื่อกรรมการ\nนายอง เตี่ย เจี้ยน\nประเภทธุรกิจ การผลิตเครื่องจักรสำหรับงานโลหะกรรม\nวัตถุประสงค์ ประกอบกิจการโรงงานในการผลิต โมลด์ แม่พิมพ์ วันที่จดทะเบียนจัดตั้ง\n15 ก.ย. 2566\nทุนจดทะเบียน\n75,000,000.00 บาท\nประกอบกิจการโรงงานในการผลิต โมลด์ แม่พิมพ์\nหมวดธุรกิจ : การผลิตเครื่องจักรสำหรับงานโลหะกรรม\nรายชื่อกรรมการ\nนายอง เตี่ย เจี้ยน\nประเภทธุรกิจ การผลิตเครื่องจักรสำหรับงานโลหะกรรม\nวัตถุประสงค์ ประกอบกิจการโรงงานในการผลิต โมลด์ แม่พิมพ์ 0654654817 0654654817 gm-cb@dohome.co.th gm-cb@dohome.co.th 12/11/2026 02:45:33 12/11/2026 02:45:33 2026-12-08t01:43:05z 12/08/2026 01:42:59 หมิว ศรศิริภัส sg cb หมิว ศรศิริภัส sg cb หมิว ศรศิริภัส sg cb หมิว ศรศิริภัส sg cb 700/939 หมู่ที่ 5 ตำบลหนองกะขะ อำเภอพานทอง จังหวัดชลบุรี 20160 700/939 หมู่ที่ 5 ตำบลหนองกะขะ อำเภอพานทอง จังหวัดชลบุรี 20160 20160 20160 หมิว ศรศิริภัส sg cb หมิว ศรศิริภัส sg cb ปาล์ม ปิยวุฒิ cf hq ปาล์ม ปิยวุฒิ cf hq piyawut.son@dohome.co.th piyawut.son@dohome.co.th 1079703 1079703 https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1937/01_ภาพถ่ายกิจการ.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1937/01_ภาพถ่ายกิจการ.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1937/01_ภาพถ่ายกิจการ-ภาพกิจการ.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1937/01_ภาพถ่ายกิจการ-ภาพกิจการ.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1937/02_แผนที่ตั้ง-แผนที่และภาพคู่ลูกค้า.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1937/02_แผนที่ตั้ง-แผนที่และภาพคู่ลูกค้า.pdf d3-cb@dohome.co.th d3-cb@dohome.co.th https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1937/04_เอกสารค่าวัสดุก่อสร้างสถานประกอบการ_2.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1937/04_เอกสารค่าวัสดุก่อสร้างสถานประกอบการ_2.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1937/02_แผนที่ตั้งและภาพเข้าพบลูกค้า.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1937/02_แผนที่ตั้งและภาพเข้าพบลูกค้า.pdf sornsiriphat.sap@dohome.co.th sornsiriphat.sap@dohome.co.th <div class=\"externalclasse6c3cb558b6845e0b4c9812bacfe9f7e\">สถานะ&#58; ผ่านการพิจารณาเบื้องต้น · ผู้บันทึก&#58; ปาล์ม ปิยวุฒิ cf hq (piyawut.son@dohome.co.th) · เวลา&#58; 2026-12-11t02&#58;45&#58;33.268z · ความคิดเห็น&#58; -</div> <div class=\"externalclasse6c3cb558b6845e0b4c9812bacfe9f7e\">สถานะ&#58; ผ่านการพิจารณาเบื้องต้น · ผู้บันทึก&#58; ปาล์ม ปิยวุฒิ cf hq (piyawut.son@dohome.co.th) · เวลา&#58; 2026-12-11t02&#58;45&#58;33.268z · ความคิดเห็น&#58; -</div> ทีมขาย-d2-d3-สินเชื่อ ทีมขาย-d2-d3-สินเชื่อ english name: jt mold technology (thailand) co., ltd.\nหมิว ศรศิริภัส sg cb | 2026-12-08t01:42:59.427z\noperator: หมิว ศรศิริภัส sg cb / sornsiriphat.sap@dohome.co.th / employee 1079703\napproval route: ทีมขาย-d2-d3-สินเชื่อ / store operation / cboo english name: jt mold technology (thailand) co., ltd.\nหมิว ศรศิริภัส sg cb | 2026-12-08t01:42:59.427z\noperator: หมิว ศรศิริภัส sg cb / sornsiriphat.sap@dohome.co.th / employee 1079703\napproval route: ทีมขาย-d2-d3-สินเชื่อ / store operation / cboo https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1937/04_เอกสารค่าวัสดุก่อสร้างสถานประกอบการ.pdf pur.tha@jtmold.net การผลิตเครื่องจักรสำหรับงานโลหะกรรม 28230 \nประกอบกิจการฉีดขึ้นรูปพลาสติก และผลิตแม่พิมพ์ 1937 item item 2026-12-11t02:45:37z 2026-12-11t02:45:37z 2026-12-08t01:43:05z 4899 4864 18.0 18.0 true true บริษัท จํากัด บริษัท จํากัด 0 0 0 0 40 40 1937"
   },
   {
    "id": 1938,
@@ -188694,7 +188739,7 @@
    "distribution": null,
    "branch": "CBOO",
    "ts": "2026-12-09T09:21:52Z",
-   "status": "ผ่านการพิจารณาเบื้องต้น",
+   "status": "อนุมัติ-KYC",
    "typeRequest": "คำขอเปิดวงเงินลูกค้าใหม่",
    "limitNum": 200000.0,
    "limitOther": 0,
@@ -188708,7 +188753,7 @@
    "land": null,
    "contact": "คุณเอิงเอย",
    "_raw": {
-    "@odata.etag": "\"f6f1852c-4a46-4677-b97b-8e541b84f56c,22\"",
+    "@odata.etag": "\"f6f1852c-4a46-4677-b97b-8e541b84f56c,23\"",
     "Title": "บริษัท จํากัด",
     "LinkTitle": "บริษัท จํากัด",
     "Customer_id": "101543773",
@@ -188723,12 +188768,14 @@
     "field_7": "CBOO",
     "Request TimeStamp": "2026-12-09T09:21:52Z",
     "field_8": "2026-12-09T09:21:52Z",
-    "Status": "ผ่านการพิจารณาเบื้องต้น",
-    "field_9": "ผ่านการพิจารณาเบื้องต้น",
+    "Status": "อนุมัติ-KYC",
+    "field_9": "อนุมัติ-KYC",
     "Type_Request": "คำขอเปิดวงเงินลูกค้าใหม่",
     "field_11": "คำขอเปิดวงเงินลูกค้าใหม่",
     "limit": "200000",
     "field_12": "200000",
+    "CraditApprove": "200000",
+    "field_13": "200000",
     "Owner": "หมิว ศรศิริภัส SG CB",
     "field_16": "หมิว ศรศิริภัส SG CB",
     "Data": "10/27/1988 17:00:00",
@@ -188765,8 +188812,8 @@
     "field_81": "ประกอบธุรกิจ\t\nนำเข้า ส่งออก ผลิต จำหน่ายส่ง-ปลีกหมากฝรั่ง ลูกอม\nหมวดธุรกิจ : การผลิตหมากฝรั่ง\nทุนจดทะเบียน\n1,807,800,000.00 บาท\nรายชื่อกรรมการ\nนายฮิโรอากิ อิชิโกโร\nนายมาสาโยชิ มัสซึคุระ\nนายซาดาฟูมิ มัตซึชิตะ\nนายมาสะยะ อิชิดะ\nนางพิไลลักษณ์ บุญมา\nประเภทธุรกิจ การผลิตขนมปังกรอบและผลิตภัณฑ์ขนมอบกรอบอื่น ๆ\nวัตถุประสงค์ การผลิตขนมปังกรอบและผลิตภัณฑ์ขนมอบกรอบอื่นๆ (manufacture of biscuits and other dry bakery products)",
     "branch_manager": "GM-CB@dohome.co.th",
     "field_89": "GM-CB@dohome.co.th",
-    "Credit Action Timestamp": "12/10/2026 07:33:58",
-    "field_95": "12/10/2026 07:33:58",
+    "Credit Action Timestamp": "12/11/2026 09:50:51",
+    "field_95": "12/11/2026 09:50:51",
     "สร้างเมื่อ": "2026-12-09T09:20:10Z",
     "field_98": "12/09/2026 09:20:09",
     "ปรับเปลี่ยนโดย": "หมิว ศรศิริภัส SG CB",
@@ -188779,12 +188826,14 @@
     "field_106": "20160",
     "CreateDocument": "หมิว ศรศิริภัส SG CB",
     "field_112": "หมิว ศรศิริภัส SG CB",
-    "AppCredit": "ปาล์ม ปิยวุฒิ CF HQ",
-    "field_115": "ปาล์ม ปิยวุฒิ CF HQ",
-    "AppAssCredit": "Piyawut.Son@dohome.co.th",
-    "field_117": "Piyawut.Son@dohome.co.th",
+    "AppCredit": "ฟิล์ม ปิยธิดา CF HQ",
+    "field_115": "ฟิล์ม ปิยธิดา CF HQ",
+    "AppAssCredit": "Piyatida.Mali@dohome.co.th",
+    "field_117": "Piyatida.Mali@dohome.co.th",
     "NumberCreateDocument": "1079703",
     "field_118": "1079703",
+    "1credittime": "12/11/2026 09:50:51",
+    "field_137": "12/11/2026 09:50:51",
     "linkPicture": "https://dohomegroup.sharepoint.com/sites/AC-Accounting/Lists/DemoApp/Attachments/1982/01_ภาพถ่ายกิจการ.pdf",
     "field_154": "https://dohomegroup.sharepoint.com/sites/AC-Accounting/Lists/DemoApp/Attachments/1982/01_ภาพถ่ายกิจการ.pdf",
     "LinkPictureCustomer": "https://dohomegroup.sharepoint.com/sites/AC-Accounting/Lists/DemoApp/Attachments/1982/01_ภาพถ่ายกิจการ-ภาพกิจการ.pdf",
@@ -188799,8 +188848,10 @@
     "field_165": "https://dohomegroup.sharepoint.com/sites/AC-Accounting/Lists/DemoApp/Attachments/1982/02_แผนที่ตั้งและภาพเข้าพบลูกค้า.pdf",
     "Approve Edit": "Sornsiriphat.Sap@dohome.co.th",
     "field_166": "Sornsiriphat.Sap@dohome.co.th",
-    "Approve History": "<div class=\"ExternalClass7A6946B841C740E2B059565EEC6DFDE5\">สถานะ&#58; ผ่านการพิจารณาเบื้องต้น · ผู้บันทึก&#58; ปาล์ม ปิยวุฒิ CF HQ (Piyawut.Son@dohome.co.th) · เวลา&#58; 2026-12-10T07&#58;33&#58;58.057Z · ความคิดเห็น&#58; -</div>",
-    "field_167": "<div class=\"ExternalClass7A6946B841C740E2B059565EEC6DFDE5\">สถานะ&#58; ผ่านการพิจารณาเบื้องต้น · ผู้บันทึก&#58; ปาล์ม ปิยวุฒิ CF HQ (Piyawut.Son@dohome.co.th) · เวลา&#58; 2026-12-10T07&#58;33&#58;58.057Z · ความคิดเห็น&#58; -</div>",
+    "Approve History": "<div class=\"ExternalClass7A6946B841C740E2B059565EEC6DFDE5\">สถานะ&#58; ผ่านการพิจารณาเบื้องต้น · ผู้บันทึก&#58; ปาล์ม ปิยวุฒิ CF HQ (Piyawut.Son@dohome.co.th) · เวลา&#58; 2026-12-10T07&#58;33&#58;58.057Z · ความคิดเห็น&#58; -</div>\nสถานะ&#58; อนุมัติ-KYC · ผู้บันทึก&#58; ฟิล์ม ปิยธิดา CF HQ (Piyatida.Mali@dohome.co.th) · เวลา&#58; 2026-12-11T09&#58;50&#58;51.821Z · ความคิดเห็น&#58; วงเงินที่อนุมัติ&#58; 200,000 บาท",
+    "field_167": "<div class=\"ExternalClass7A6946B841C740E2B059565EEC6DFDE5\">สถานะ&#58; ผ่านการพิจารณาเบื้องต้น · ผู้บันทึก&#58; ปาล์ม ปิยวุฒิ CF HQ (Piyawut.Son@dohome.co.th) · เวลา&#58; 2026-12-10T07&#58;33&#58;58.057Z · ความคิดเห็น&#58; -</div>\nสถานะ&#58; อนุมัติ-KYC · ผู้บันทึก&#58; ฟิล์ม ปิยธิดา CF HQ (Piyatida.Mali@dohome.co.th) · เวลา&#58; 2026-12-11T09&#58;50&#58;51.821Z · ความคิดเห็น&#58; วงเงินที่อนุมัติ&#58; 200,000 บาท",
+    "Comment_Approve": "วงเงินที่อนุมัติ: 200,000 บาท",
+    "field_169": "วงเงินที่อนุมัติ: 200,000 บาท",
     "Group": "ทีมขาย-D2-D3-สินเชื่อ",
     "field_170": "ทีมขาย-D2-D3-สินเชื่อ",
     "AdditionalNotes": "English name: THAI LOTTE CO., LTD.\nหมิว ศรศิริภัส SG CB | 2026-12-09T09:20:09.089Z\nOperator: หมิว ศรศิริภัส SG CB / Sornsiriphat.Sap@dohome.co.th / employee 1079703\nApproval route: ทีมขาย-D2-D3-สินเชื่อ / Store Operation / CBOO",
@@ -188813,13 +188864,13 @@
     "id": "1982",
     "ชนิดเนื้อหา": "Item",
     "ContentType": "Item",
-    "ปรับเปลี่ยนเมื่อ": "2026-12-10T07:33:59Z",
-    "Modified": "2026-12-10T07:33:59Z",
+    "ปรับเปลี่ยนเมื่อ": "2026-12-11T09:50:54Z",
+    "Modified": "2026-12-11T09:50:54Z",
     "Created": "2026-12-09T09:20:10Z",
     "AuthorLookupId": "4899",
-    "EditorLookupId": "4864",
-    "เวอร์ชัน": "22.0",
-    "_UIVersionString": "22.0",
+    "EditorLookupId": "2132",
+    "เวอร์ชัน": "23.0",
+    "_UIVersionString": "23.0",
     "สิ่งที่แนบมา": true,
     "Attachments": true,
     "ชื่อเรื่อง": "บริษัท จํากัด",
@@ -188832,7 +188883,7 @@
     "AppEditorLookupId": "40",
     "_ID": 1982
    },
-   "_search": "\"f6f1852c-4a46-4677-b97b-8e541b84f56c,22\" บริษัท จํากัด บริษัท จํากัด 101543773 101543773 existing existing store operation store operation บริษัท ไทยลอตเต้ จำกัด บริษัท ไทยลอตเต้ จำกัด cboo cboo 2026-12-09t09:21:52z 2026-12-09t09:21:52z ผ่านการพิจารณาเบื้องต้น ผ่านการพิจารณาเบื้องต้น คำขอเปิดวงเงินลูกค้าใหม่ คำขอเปิดวงเงินลูกค้าใหม่ 200000 200000 หมิว ศรศิริภัส sg cb หมิว ศรศิริภัส sg cb 10/27/1988 17:00:00 10/27/1988 17:00:00 0105531084896 0105531084896 หนองตำลึง หนองตำลึง พานทอง พานทอง ชลบุรี ชลบุรี kyc-001982 kyc-001982 0953968975 0953968975 บริษัท ไทยลอตเต้ จำกัด บริษัท ไทยลอตเต้ จำกัด อื่นๆ อื่นๆ คุณเอิงเอย คุณเอิงเอย จัดซื้อ จัดซื้อ 0953968975 0953968975 30 30 30 30 บริษัท จํากัด บริษัท จํากัด ประกอบธุรกิจ\t\nนำเข้า ส่งออก ผลิต จำหน่ายส่ง-ปลีกหมากฝรั่ง ลูกอม\nหมวดธุรกิจ : การผลิตหมากฝรั่ง\nทุนจดทะเบียน\n1,807,800,000.00 บาท\nรายชื่อกรรมการ\nนายฮิโรอากิ อิชิโกโร\nนายมาสาโยชิ มัสซึคุระ\nนายซาดาฟูมิ มัตซึชิตะ\nนายมาสะยะ อิชิดะ\nนางพิไลลักษณ์ บุญมา\nประเภทธุรกิจ การผลิตขนมปังกรอบและผลิตภัณฑ์ขนมอบกรอบอื่น ๆ\nวัตถุประสงค์ การผลิตขนมปังกรอบและผลิตภัณฑ์ขนมอบกรอบอื่นๆ (manufacture of biscuits and other dry bakery products) ประกอบธุรกิจ\t\nนำเข้า ส่งออก ผลิต จำหน่ายส่ง-ปลีกหมากฝรั่ง ลูกอม\nหมวดธุรกิจ : การผลิตหมากฝรั่ง\nทุนจดทะเบียน\n1,807,800,000.00 บาท\nรายชื่อกรรมการ\nนายฮิโรอากิ อิชิโกโร\nนายมาสาโยชิ มัสซึคุระ\nนายซาดาฟูมิ มัตซึชิตะ\nนายมาสะยะ อิชิดะ\nนางพิไลลักษณ์ บุญมา\nประเภทธุรกิจ การผลิตขนมปังกรอบและผลิตภัณฑ์ขนมอบกรอบอื่น ๆ\nวัตถุประสงค์ การผลิตขนมปังกรอบและผลิตภัณฑ์ขนมอบกรอบอื่นๆ (manufacture of biscuits and other dry bakery products) gm-cb@dohome.co.th gm-cb@dohome.co.th 12/10/2026 07:33:58 12/10/2026 07:33:58 2026-12-09t09:20:10z 12/09/2026 09:20:09 หมิว ศรศิริภัส sg cb หมิว ศรศิริภัส sg cb หมิว ศรศิริภัส sg cb หมิว ศรศิริภัส sg cb 700/830 หมู่ที่ 6 ตำบลหนองตำลึง อำเภอพานทอง จังหวัดชลบุรี 20160 700/830 หมู่ที่ 6 ตำบลหนองตำลึง อำเภอพานทอง จังหวัดชลบุรี 20160 20160 20160 หมิว ศรศิริภัส sg cb หมิว ศรศิริภัส sg cb ปาล์ม ปิยวุฒิ cf hq ปาล์ม ปิยวุฒิ cf hq piyawut.son@dohome.co.th piyawut.son@dohome.co.th 1079703 1079703 https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1982/01_ภาพถ่ายกิจการ.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1982/01_ภาพถ่ายกิจการ.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1982/01_ภาพถ่ายกิจการ-ภาพกิจการ.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1982/01_ภาพถ่ายกิจการ-ภาพกิจการ.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1982/02_แผนที่ตั้ง-2.แผนที่โรงงานอมตะ lotte และเข้าพบลูกค้า.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1982/02_แผนที่ตั้ง-2.แผนที่โรงงานอมตะ lotte และเข้าพบลูกค้า.pdf d3-cb@dohome.co.th d3-cb@dohome.co.th https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1982/04_เอกสารค่าวัสดุก่อสร้างสถานประกอบการ_2.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1982/04_เอกสารค่าวัสดุก่อสร้างสถานประกอบการ_2.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1982/02_แผนที่ตั้งและภาพเข้าพบลูกค้า.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1982/02_แผนที่ตั้งและภาพเข้าพบลูกค้า.pdf sornsiriphat.sap@dohome.co.th sornsiriphat.sap@dohome.co.th <div class=\"externalclass7a6946b841c740e2b059565eec6dfde5\">สถานะ&#58; ผ่านการพิจารณาเบื้องต้น · ผู้บันทึก&#58; ปาล์ม ปิยวุฒิ cf hq (piyawut.son@dohome.co.th) · เวลา&#58; 2026-12-10t07&#58;33&#58;58.057z · ความคิดเห็น&#58; -</div> <div class=\"externalclass7a6946b841c740e2b059565eec6dfde5\">สถานะ&#58; ผ่านการพิจารณาเบื้องต้น · ผู้บันทึก&#58; ปาล์ม ปิยวุฒิ cf hq (piyawut.son@dohome.co.th) · เวลา&#58; 2026-12-10t07&#58;33&#58;58.057z · ความคิดเห็น&#58; -</div> ทีมขาย-d2-d3-สินเชื่อ ทีมขาย-d2-d3-สินเชื่อ english name: thai lotte co., ltd.\nหมิว ศรศิริภัส sg cb | 2026-12-09t09:20:09.089z\noperator: หมิว ศรศิริภัส sg cb / sornsiriphat.sap@dohome.co.th / employee 1079703\napproval route: ทีมขาย-d2-d3-สินเชื่อ / store operation / cboo english name: thai lotte co., ltd.\nหมิว ศรศิริภัส sg cb | 2026-12-09t09:20:09.089z\noperator: หมิว ศรศิริภัส sg cb / sornsiriphat.sap@dohome.co.th / employee 1079703\napproval route: ทีมขาย-d2-d3-สินเชื่อ / store operation / cboo https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1982/04_เอกสารค่าวัสดุก่อสร้างสถานประกอบการ.pdf rattanaphan_ing-on@lotte.co.th การผลิตขนมปังกรอบและผลิตภัณฑ์ขนมอบกรอบอื่น ๆ 10712 การผลิตขนมปังกรอบและผลิตภัณฑ์ขนมอบกรอบอื่นๆ (manufacture of biscuits and other dry bakery products) 1982 item item 2026-12-10t07:33:59z 2026-12-10t07:33:59z 2026-12-09t09:20:10z 4899 4864 22.0 22.0 true true บริษัท จํากัด บริษัท จํากัด 0 0 0 0 40 40 1982"
+   "_search": "\"f6f1852c-4a46-4677-b97b-8e541b84f56c,23\" บริษัท จํากัด บริษัท จํากัด 101543773 101543773 existing existing store operation store operation บริษัท ไทยลอตเต้ จำกัด บริษัท ไทยลอตเต้ จำกัด cboo cboo 2026-12-09t09:21:52z 2026-12-09t09:21:52z อนุมัติ-kyc อนุมัติ-kyc คำขอเปิดวงเงินลูกค้าใหม่ คำขอเปิดวงเงินลูกค้าใหม่ 200000 200000 200000 200000 หมิว ศรศิริภัส sg cb หมิว ศรศิริภัส sg cb 10/27/1988 17:00:00 10/27/1988 17:00:00 0105531084896 0105531084896 หนองตำลึง หนองตำลึง พานทอง พานทอง ชลบุรี ชลบุรี kyc-001982 kyc-001982 0953968975 0953968975 บริษัท ไทยลอตเต้ จำกัด บริษัท ไทยลอตเต้ จำกัด อื่นๆ อื่นๆ คุณเอิงเอย คุณเอิงเอย จัดซื้อ จัดซื้อ 0953968975 0953968975 30 30 30 30 บริษัท จํากัด บริษัท จํากัด ประกอบธุรกิจ\t\nนำเข้า ส่งออก ผลิต จำหน่ายส่ง-ปลีกหมากฝรั่ง ลูกอม\nหมวดธุรกิจ : การผลิตหมากฝรั่ง\nทุนจดทะเบียน\n1,807,800,000.00 บาท\nรายชื่อกรรมการ\nนายฮิโรอากิ อิชิโกโร\nนายมาสาโยชิ มัสซึคุระ\nนายซาดาฟูมิ มัตซึชิตะ\nนายมาสะยะ อิชิดะ\nนางพิไลลักษณ์ บุญมา\nประเภทธุรกิจ การผลิตขนมปังกรอบและผลิตภัณฑ์ขนมอบกรอบอื่น ๆ\nวัตถุประสงค์ การผลิตขนมปังกรอบและผลิตภัณฑ์ขนมอบกรอบอื่นๆ (manufacture of biscuits and other dry bakery products) ประกอบธุรกิจ\t\nนำเข้า ส่งออก ผลิต จำหน่ายส่ง-ปลีกหมากฝรั่ง ลูกอม\nหมวดธุรกิจ : การผลิตหมากฝรั่ง\nทุนจดทะเบียน\n1,807,800,000.00 บาท\nรายชื่อกรรมการ\nนายฮิโรอากิ อิชิโกโร\nนายมาสาโยชิ มัสซึคุระ\nนายซาดาฟูมิ มัตซึชิตะ\nนายมาสะยะ อิชิดะ\nนางพิไลลักษณ์ บุญมา\nประเภทธุรกิจ การผลิตขนมปังกรอบและผลิตภัณฑ์ขนมอบกรอบอื่น ๆ\nวัตถุประสงค์ การผลิตขนมปังกรอบและผลิตภัณฑ์ขนมอบกรอบอื่นๆ (manufacture of biscuits and other dry bakery products) gm-cb@dohome.co.th gm-cb@dohome.co.th 12/11/2026 09:50:51 12/11/2026 09:50:51 2026-12-09t09:20:10z 12/09/2026 09:20:09 หมิว ศรศิริภัส sg cb หมิว ศรศิริภัส sg cb หมิว ศรศิริภัส sg cb หมิว ศรศิริภัส sg cb 700/830 หมู่ที่ 6 ตำบลหนองตำลึง อำเภอพานทอง จังหวัดชลบุรี 20160 700/830 หมู่ที่ 6 ตำบลหนองตำลึง อำเภอพานทอง จังหวัดชลบุรี 20160 20160 20160 หมิว ศรศิริภัส sg cb หมิว ศรศิริภัส sg cb ฟิล์ม ปิยธิดา cf hq ฟิล์ม ปิยธิดา cf hq piyatida.mali@dohome.co.th piyatida.mali@dohome.co.th 1079703 1079703 12/11/2026 09:50:51 12/11/2026 09:50:51 https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1982/01_ภาพถ่ายกิจการ.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1982/01_ภาพถ่ายกิจการ.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1982/01_ภาพถ่ายกิจการ-ภาพกิจการ.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1982/01_ภาพถ่ายกิจการ-ภาพกิจการ.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1982/02_แผนที่ตั้ง-2.แผนที่โรงงานอมตะ lotte และเข้าพบลูกค้า.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1982/02_แผนที่ตั้ง-2.แผนที่โรงงานอมตะ lotte และเข้าพบลูกค้า.pdf d3-cb@dohome.co.th d3-cb@dohome.co.th https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1982/04_เอกสารค่าวัสดุก่อสร้างสถานประกอบการ_2.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1982/04_เอกสารค่าวัสดุก่อสร้างสถานประกอบการ_2.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1982/02_แผนที่ตั้งและภาพเข้าพบลูกค้า.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1982/02_แผนที่ตั้งและภาพเข้าพบลูกค้า.pdf sornsiriphat.sap@dohome.co.th sornsiriphat.sap@dohome.co.th <div class=\"externalclass7a6946b841c740e2b059565eec6dfde5\">สถานะ&#58; ผ่านการพิจารณาเบื้องต้น · ผู้บันทึก&#58; ปาล์ม ปิยวุฒิ cf hq (piyawut.son@dohome.co.th) · เวลา&#58; 2026-12-10t07&#58;33&#58;58.057z · ความคิดเห็น&#58; -</div>\nสถานะ&#58; อนุมัติ-kyc · ผู้บันทึก&#58; ฟิล์ม ปิยธิดา cf hq (piyatida.mali@dohome.co.th) · เวลา&#58; 2026-12-11t09&#58;50&#58;51.821z · ความคิดเห็น&#58; วงเงินที่อนุมัติ&#58; 200,000 บาท <div class=\"externalclass7a6946b841c740e2b059565eec6dfde5\">สถานะ&#58; ผ่านการพิจารณาเบื้องต้น · ผู้บันทึก&#58; ปาล์ม ปิยวุฒิ cf hq (piyawut.son@dohome.co.th) · เวลา&#58; 2026-12-10t07&#58;33&#58;58.057z · ความคิดเห็น&#58; -</div>\nสถานะ&#58; อนุมัติ-kyc · ผู้บันทึก&#58; ฟิล์ม ปิยธิดา cf hq (piyatida.mali@dohome.co.th) · เวลา&#58; 2026-12-11t09&#58;50&#58;51.821z · ความคิดเห็น&#58; วงเงินที่อนุมัติ&#58; 200,000 บาท วงเงินที่อนุมัติ: 200,000 บาท วงเงินที่อนุมัติ: 200,000 บาท ทีมขาย-d2-d3-สินเชื่อ ทีมขาย-d2-d3-สินเชื่อ english name: thai lotte co., ltd.\nหมิว ศรศิริภัส sg cb | 2026-12-09t09:20:09.089z\noperator: หมิว ศรศิริภัส sg cb / sornsiriphat.sap@dohome.co.th / employee 1079703\napproval route: ทีมขาย-d2-d3-สินเชื่อ / store operation / cboo english name: thai lotte co., ltd.\nหมิว ศรศิริภัส sg cb | 2026-12-09t09:20:09.089z\noperator: หมิว ศรศิริภัส sg cb / sornsiriphat.sap@dohome.co.th / employee 1079703\napproval route: ทีมขาย-d2-d3-สินเชื่อ / store operation / cboo https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1982/04_เอกสารค่าวัสดุก่อสร้างสถานประกอบการ.pdf rattanaphan_ing-on@lotte.co.th การผลิตขนมปังกรอบและผลิตภัณฑ์ขนมอบกรอบอื่น ๆ 10712 การผลิตขนมปังกรอบและผลิตภัณฑ์ขนมอบกรอบอื่นๆ (manufacture of biscuits and other dry bakery products) 1982 item item 2026-12-11t09:50:54z 2026-12-11t09:50:54z 2026-12-09t09:20:10z 4899 2132 23.0 23.0 true true บริษัท จํากัด บริษัท จํากัด 0 0 0 0 40 40 1982"
   },
   {
    "id": 1983,
@@ -193974,6 +194025,173 @@
     "_ID": 2022
    },
    "_search": "\"4387149a-a101-4feb-9aa9-8c46d0086a78,2\" ห้างหุ้นส่วนจำกัด ห้างหุ้นส่วนจำกัด 111111111 111111111 lead lead store operation store operation ทดสอบ ทดสอบ bwoo bwoo 2026-12-10t11:13:24z 2026-12-10t11:13:24z draft draft คำขอเปิดวงเงินลูกค้าใหม่ คำขอเปิดวงเงินลูกค้าใหม่ 1111 1111 แจ๋ว สำเนียง cf hq แจ๋ว สำเนียง cf hq 12/09/2026 17:00:00 12/09/2026 17:00:00 1111111111111 1111111111111 ลำลูกกา ลำลูกกา ลำลูกกา ลำลูกกา ปทุมธานี ปทุมธานี kyc-002022 kyc-002022 1111111111 1111111111 ทดสอบ ทดสอบ อสังหาริมทรัพย์ อสังหาริมทรัพย์ 1111111111111 1111111111111 111111111 111111111 1111111111 1111111111 30 30 30 30 1 1 1 1 1 1 1111 1111 1 1 กำลังดำเนินการ กำลังดำเนินการ 1 1 ห้างหุ้นส่วนจำกัด ห้างหุ้นส่วนจำกัด 888 888 2026-12-10t11:13:25z 12/10/2026 11:13:24 แจ๋ว สำเนียง cf hq แจ๋ว สำเนียง cf hq แจ๋ว สำเนียง cf hq แจ๋ว สำเนียง cf hq \n1/848 หมู่ที่ 17 ต.คูคต อ.ลำลูกกา จ.ปทุมธานี \n1/848 หมู่ที่ 17 ต.คูคต อ.ลำลูกกา จ.ปทุมธานี 12150 12150 แจ๋ว สำเนียง cf hq แจ๋ว สำเนียง cf hq 1040100 1040100 samniang.jai@dohome.co.th samniang.jai@dohome.co.th ทีมขาย-d2-d3-สินเชื่อ ทีมขาย-d2-d3-สินเชื่อ english name: 11111\nแจ๋ว สำเนียง cf hq | 2026-12-10t11:13:24.112z\noperator: แจ๋ว สำเนียง cf hq / samniang.jai@dohome.co.th / employee 1040100\napproval route: ทีมขาย-d2-d3-สินเชื่อ / store operation / bwoo english name: 11111\nแจ๋ว สำเนียง cf hq | 2026-12-10t11:13:24.112z\noperator: แจ๋ว สำเนียง cf hq / samniang.jai@dohome.co.th / employee 1040100\napproval route: ทีมขาย-d2-d3-สินเชื่อ / store operation / bwoo samniang.jai@dohome.co.th 111 1111 111111 2022 item item 2026-12-10t11:13:25z 2026-12-10t11:13:25z 2026-12-10t11:13:25z 211 211 2.0 2.0 false false ห้างหุ้นส่วนจำกัด ห้างหุ้นส่วนจำกัด 0 0 0 0 40 40 2022"
+  },
+  {
+   "id": 2023,
+   "title": "บริษัท จํากัด",
+   "customerId": "101465803",
+   "customerName": "บริษัทพัทยาเอส.ซี.เอสจำกัด",
+   "type1": "Lead",
+   "team": "Store Operation",
+   "distribution": "ทีมขาย-D2-D3-สินเชื่อ",
+   "branch": "LBOO",
+   "ts": "2026-12-11T03:53:48Z",
+   "status": "รอการพิจารณาเบื้องต้น",
+   "typeRequest": "คำขอเปิดวงเงินลูกค้าใหม่",
+   "limitNum": 3000000.0,
+   "limitOther": 0,
+   "owner": "บิว เพ็ญพิศ SG LB",
+   "province": "ชลบุรี",
+   "district": "บางละมุง",
+   "businessType": "รับเหมาก่อสร้าง",
+   "income": null,
+   "credit1": "30",
+   "credit2": "30",
+   "land": null,
+   "contact": "นายชยุต ชัยตระกูลทอง",
+   "_raw": {
+    "@odata.etag": "\"0a06b5a2-d778-4477-87b6-b2b617928480,13\"",
+    "Title": "บริษัท จํากัด",
+    "LinkTitle": "บริษัท จํากัด",
+    "Customer_id": "101465803",
+    "field_0": "101465803",
+    "Type1": "Lead",
+    "field_2": "Lead",
+    "type_teams": "Store Operation",
+    "field_3": "Store Operation",
+    "Typr_Distribution": "ทีมขาย-D2-D3-สินเชื่อ",
+    "field_4": "ทีมขาย-D2-D3-สินเชื่อ",
+    "Customer Name": "บริษัทพัทยาเอส.ซี.เอสจำกัด",
+    "field_6": "บริษัทพัทยาเอส.ซี.เอสจำกัด",
+    "branch": "LBOO",
+    "field_7": "LBOO",
+    "Request TimeStamp": "2026-12-11T03:53:48Z",
+    "field_8": "2026-12-11T03:53:48Z",
+    "Status": "รอการพิจารณาเบื้องต้น",
+    "field_9": "รอการพิจารณาเบื้องต้น",
+    "Type_Request": "คำขอเปิดวงเงินลูกค้าใหม่",
+    "field_11": "คำขอเปิดวงเงินลูกค้าใหม่",
+    "limit": "3000000",
+    "field_12": "3000000",
+    "Owner": "บิว เพ็ญพิศ SG LB",
+    "field_16": "บิว เพ็ญพิศ SG LB",
+    "Data": "01/13/1991 10:00:00",
+    "field_17": "01/13/1991 10:00:00",
+    "registration_number": "0205534000234",
+    "field_18": "0205534000234",
+    "county": "หนองปรือ",
+    "field_20": "หนองปรือ",
+    "district": "บางละมุง",
+    "field_21": "บางละมุง",
+    "province": "ชลบุรี",
+    "field_22": "ชลบุรี",
+    "post_office": "KYC-002023",
+    "field_23": "KYC-002023",
+    "telephone": "038602695",
+    "field_24": "038602695",
+    "Registered_Name": "บริษัทพัทยาเอส.ซี.เอสจำกัด",
+    "field_25": "บริษัทพัทยาเอส.ซี.เอสจำกัด",
+    "business_type": "รับเหมาก่อสร้าง",
+    "field_26": "รับเหมาก่อสร้าง",
+    "contact_name": "นายชยุต ชัยตระกูลทอง",
+    "field_28": "นายชยุต ชัยตระกูลทอง",
+    "position": "เจ้าของบริษัท",
+    "field_29": "เจ้าของบริษัท",
+    "contact_number": "0818653827",
+    "field_30": "0818653827",
+    "credit_semester1": "30",
+    "field_32": "30",
+    "credit_semester2": "30",
+    "field_36": "30",
+    "Status_1": "ปลอดภาระ",
+    "field_48": "ปลอดภาระ",
+    "Status_2": "ปลอดภาระ",
+    "field_50": "ปลอดภาระ",
+    "past_project": "โรงเรียนชุมชนวัดสุวรรณรังสรรค์",
+    "field_55": "โรงเรียนชุมชนวัดสุวรรณรังสรรค์",
+    "employer": "อบจ.ระยอง",
+    "field_56": "อบจ.ระยอง",
+    "work_value1": "129900000",
+    "field_57": "129900000",
+    "delivery_deadline": "02/23/2021 10:00:00",
+    "field_59": "02/23/2021 10:00:00",
+    "project": " 41002 การก่อสร้างอาคารที่ไม่ใช่ที่พักอาศัย",
+    "field_61": " 41002 การก่อสร้างอาคารที่ไม่ใช่ที่พักอาศัย",
+    "work_value2": "26900000",
+    "field_62": "26900000",
+    "status2_2": "กำลังดำเนินการ",
+    "field_63": "กำลังดำเนินการ",
+    "project_location1": "44/11 ถ.ตากสินมหาราช ตำบลท่าประดู่ อำเภอเมืองระยอง ",
+    "field_64": "44/11 ถ.ตากสินมหาราช ตำบลท่าประดู่ อำเภอเมืองระยอง ",
+    "start_of_construction1": "2026-03-13T17:00:00Z",
+    "field_65": "2026-03-13T17:00:00Z",
+    "company_ordered": "บริษัท จํากัด",
+    "field_72": "บริษัท จํากัด",
+    "Executive_history": "ประเภทธุระกิจ : โครงการก่อสร้างที่พักอาศัย 5 ชั้น 30 ครอบครัว กก.สืบสวนระยอง ภ.จ.ว.ระยองพร้อมส่วนประกอบ จำนวน  1 หลัง\nลักษณะการซื้อ : จัดซื้อวัสดุก่อสร้างสำหรับโครงการก่อสร้างของตนเองไม่ใช่การซื้อหมุนเวียนต่อเนื่อง\nระยะเวลาดำเนินการ : 14 มีนาคม 2569 - 8 มีนาคม 2570\nผู้บริหารหลัก : นายชยุต ชัยตระกูลทอง\n\nลักษณะธุระกิจ : งานรับเหมาก่อสร้างอาคารและสิ่งก่อสร้างภาครัฐหรือศาสนสถาน\n\nมุมมองด้าน KYC (ของ Sale ) : ทางบริษัทมีกิจการก่อสร้างหรืองานอย่างนต่อเนื่อง\nลักษณะพฤติกรรมลูกค้า : การซื้อเป็นลักษณะครั้งคราวที่มีงานตามโครงการก่อสร้างที่มี",
+    "field_81": "ประเภทธุระกิจ : โครงการก่อสร้างที่พักอาศัย 5 ชั้น 30 ครอบครัว กก.สืบสวนระยอง ภ.จ.ว.ระยองพร้อมส่วนประกอบ จำนวน  1 หลัง\nลักษณะการซื้อ : จัดซื้อวัสดุก่อสร้างสำหรับโครงการก่อสร้างของตนเองไม่ใช่การซื้อหมุนเวียนต่อเนื่อง\nระยะเวลาดำเนินการ : 14 มีนาคม 2569 - 8 มีนาคม 2570\nผู้บริหารหลัก : นายชยุต ชัยตระกูลทอง\n\nลักษณะธุระกิจ : งานรับเหมาก่อสร้างอาคารและสิ่งก่อสร้างภาครัฐหรือศาสนสถาน\n\nมุมมองด้าน KYC (ของ Sale ) : ทางบริษัทมีกิจการก่อสร้างหรืองานอย่างนต่อเนื่อง\nลักษณะพฤติกรรมลูกค้า : การซื้อเป็นลักษณะครั้งคราวที่มีงานตามโครงการก่อสร้างที่มี",
+    "sale_representative": "smallb2b-LB@dohome.co.th",
+    "field_82": "smallb2b-LB@dohome.co.th",
+    "phone_number1": "0890941079",
+    "field_84": "0890941079",
+    "phone_number3": "0890941079",
+    "field_88": "0890941079",
+    "branch_manager": "GM-LB@dohome.co.th",
+    "field_89": "GM-LB@dohome.co.th",
+    "สร้างเมื่อ": "2026-12-11T03:49:20Z",
+    "field_98": "12/11/2026 03:49:18",
+    "ปรับเปลี่ยนโดย": "บิว เพ็ญพิศ SG LB",
+    "field_99": "บิว เพ็ญพิศ SG LB",
+    "สร้างโดย": "บิว เพ็ญพิศ SG LB",
+    "field_100": "บิว เพ็ญพิศ SG LB",
+    "Address": "565/14 หมู่ที่ 10 ต.หนองปรือ อ.บางละมุง จ.ชลบุรี ชลบุรี บางละมุง หนองปรือ 20150 ชลบุรี บางละมุง หนองปรือ 20150 ชลบุรี บางละมุง หนองปรือ 20150",
+    "field_103": "565/14 หมู่ที่ 10 ต.หนองปรือ อ.บางละมุง จ.ชลบุรี ชลบุรี บางละมุง หนองปรือ 20150 ชลบุรี บางละมุง หนองปรือ 20150 ชลบุรี บางละมุง หนองปรือ 20150",
+    "Postcode": "20150",
+    "field_106": "20150",
+    "CreateDocument": "บิว เพ็ญพิศ SG LB",
+    "field_112": "บิว เพ็ญพิศ SG LB",
+    "NumberCreateDocument": "1074768",
+    "field_118": "1074768",
+    "linkPicture": "https://dohomegroup.sharepoint.com/sites/AC-Accounting/Lists/DemoApp/Attachments/2023/01_สัญญางานระหว่างทำ-สัญญาจ้าง งานแฟลตตำรวจ.pdf",
+    "field_154": "https://dohomegroup.sharepoint.com/sites/AC-Accounting/Lists/DemoApp/Attachments/2023/01_สัญญางานระหว่างทำ-สัญญาจ้าง งานแฟลตตำรวจ.pdf",
+    "LinkPictureCustomer": "https://dohomegroup.sharepoint.com/sites/AC-Accounting/Lists/DemoApp/Attachments/2023/02_ภาพถ่ายหน้างานปัจจุบัน-ภาพเข้าพบหน้างาน.pdf",
+    "field_155": "https://dohomegroup.sharepoint.com/sites/AC-Accounting/Lists/DemoApp/Attachments/2023/02_ภาพถ่ายหน้างานปัจจุบัน-ภาพเข้าพบหน้างาน.pdf",
+    "Picture2": "https://dohomegroup.sharepoint.com/sites/AC-Accounting/Lists/DemoApp/Attachments/2023/03_ภพ0ปีก่อนหน้า-ภพ.30..pdf",
+    "field_156": "https://dohomegroup.sharepoint.com/sites/AC-Accounting/Lists/DemoApp/Attachments/2023/03_ภพ0ปีก่อนหน้า-ภพ.30..pdf",
+    "d3": "D3-LB@dohome.co.th",
+    "field_158": "D3-LB@dohome.co.th",
+    "int_id": "https://dohomegroup.sharepoint.com/sites/AC-Accounting/Lists/DemoApp/Attachments/2023/04_ภาพเข้าพบลูกค้า-ภาพเข้าพบลูกค้าที่ออฟฟิต.pdf",
+    "field_165": "https://dohomegroup.sharepoint.com/sites/AC-Accounting/Lists/DemoApp/Attachments/2023/04_ภาพเข้าพบลูกค้า-ภาพเข้าพบลูกค้าที่ออฟฟิต.pdf",
+    "Approve Edit": "Penpish.Sri@dohome.co.th",
+    "field_166": "Penpish.Sri@dohome.co.th",
+    "Group": "ทีมขาย-D2-D3-สินเชื่อ",
+    "field_170": "ทีมขาย-D2-D3-สินเชื่อ",
+    "AdditionalNotes": "Operator: บิว เพ็ญพิศ SG LB / Penpish.Sri@dohome.co.th / employee 1074768\nApproval route: ทีมขาย-D2-D3-สินเชื่อ / Store Operation / LBOO",
+    "field_171": "Operator: บิว เพ็ญพิศ SG LB / Penpish.Sri@dohome.co.th / employee 1074768\nApproval route: ทีมขาย-D2-D3-สินเชื่อ / Store Operation / LBOO",
+    "URL": "https://dohomegroup.sharepoint.com/sites/AC-Accounting/Lists/DemoApp/Attachments/2023/05_ผลตรวจคดี-ผลตรวจคดี.pdf",
+    "NotificationSent": "pattayascs@gmail.com",
+    "id": "2023",
+    "ชนิดเนื้อหา": "Item",
+    "ContentType": "Item",
+    "ปรับเปลี่ยนเมื่อ": "2026-12-11T03:53:54Z",
+    "Modified": "2026-12-11T03:53:54Z",
+    "Created": "2026-12-11T03:49:20Z",
+    "AuthorLookupId": "4537",
+    "EditorLookupId": "18",
+    "เวอร์ชัน": "13.0",
+    "_UIVersionString": "13.0",
+    "สิ่งที่แนบมา": true,
+    "Attachments": true,
+    "ชื่อเรื่อง": "บริษัท จํากัด",
+    "LinkTitleNoMenu": "บริษัท จํากัด",
+    "จำนวนรายการย่อย": "0",
+    "ItemChildCount": "0",
+    "จำนวนโฟลเดอร์ย่อย": "0",
+    "FolderChildCount": "0",
+    "AppAuthorLookupId": "40",
+    "AppEditorLookupId": "40",
+    "_ID": 2023
+   },
+   "_search": "\"0a06b5a2-d778-4477-87b6-b2b617928480,13\" บริษัท จํากัด บริษัท จํากัด 101465803 101465803 lead lead store operation store operation ทีมขาย-d2-d3-สินเชื่อ ทีมขาย-d2-d3-สินเชื่อ บริษัทพัทยาเอส.ซี.เอสจำกัด บริษัทพัทยาเอส.ซี.เอสจำกัด lboo lboo 2026-12-11t03:53:48z 2026-12-11t03:53:48z รอการพิจารณาเบื้องต้น รอการพิจารณาเบื้องต้น คำขอเปิดวงเงินลูกค้าใหม่ คำขอเปิดวงเงินลูกค้าใหม่ 3000000 3000000 บิว เพ็ญพิศ sg lb บิว เพ็ญพิศ sg lb 01/13/1991 10:00:00 01/13/1991 10:00:00 0205534000234 0205534000234 หนองปรือ หนองปรือ บางละมุง บางละมุง ชลบุรี ชลบุรี kyc-002023 kyc-002023 038602695 038602695 บริษัทพัทยาเอส.ซี.เอสจำกัด บริษัทพัทยาเอส.ซี.เอสจำกัด รับเหมาก่อสร้าง รับเหมาก่อสร้าง นายชยุต ชัยตระกูลทอง นายชยุต ชัยตระกูลทอง เจ้าของบริษัท เจ้าของบริษัท 0818653827 0818653827 30 30 30 30 ปลอดภาระ ปลอดภาระ ปลอดภาระ ปลอดภาระ โรงเรียนชุมชนวัดสุวรรณรังสรรค์ โรงเรียนชุมชนวัดสุวรรณรังสรรค์ อบจ.ระยอง อบจ.ระยอง 129900000 129900000 02/23/2021 10:00:00 02/23/2021 10:00:00  41002 การก่อสร้างอาคารที่ไม่ใช่ที่พักอาศัย  41002 การก่อสร้างอาคารที่ไม่ใช่ที่พักอาศัย 26900000 26900000 กำลังดำเนินการ กำลังดำเนินการ 44/11 ถ.ตากสินมหาราช ตำบลท่าประดู่ อำเภอเมืองระยอง  44/11 ถ.ตากสินมหาราช ตำบลท่าประดู่ อำเภอเมืองระยอง  2026-03-13t17:00:00z 2026-03-13t17:00:00z บริษัท จํากัด บริษัท จํากัด ประเภทธุระกิจ : โครงการก่อสร้างที่พักอาศัย 5 ชั้น 30 ครอบครัว กก.สืบสวนระยอง ภ.จ.ว.ระยองพร้อมส่วนประกอบ จำนวน  1 หลัง\nลักษณะการซื้อ : จัดซื้อวัสดุก่อสร้างสำหรับโครงการก่อสร้างของตนเองไม่ใช่การซื้อหมุนเวียนต่อเนื่อง\nระยะเวลาดำเนินการ : 14 มีนาคม 2569 - 8 มีนาคม 2570\nผู้บริหารหลัก : นายชยุต ชัยตระกูลทอง\n\nลักษณะธุระกิจ : งานรับเหมาก่อสร้างอาคารและสิ่งก่อสร้างภาครัฐหรือศาสนสถาน\n\nมุมมองด้าน kyc (ของ sale ) : ทางบริษัทมีกิจการก่อสร้างหรืองานอย่างนต่อเนื่อง\nลักษณะพฤติกรรมลูกค้า : การซื้อเป็นลักษณะครั้งคราวที่มีงานตามโครงการก่อสร้างที่มี ประเภทธุระกิจ : โครงการก่อสร้างที่พักอาศัย 5 ชั้น 30 ครอบครัว กก.สืบสวนระยอง ภ.จ.ว.ระยองพร้อมส่วนประกอบ จำนวน  1 หลัง\nลักษณะการซื้อ : จัดซื้อวัสดุก่อสร้างสำหรับโครงการก่อสร้างของตนเองไม่ใช่การซื้อหมุนเวียนต่อเนื่อง\nระยะเวลาดำเนินการ : 14 มีนาคม 2569 - 8 มีนาคม 2570\nผู้บริหารหลัก : นายชยุต ชัยตระกูลทอง\n\nลักษณะธุระกิจ : งานรับเหมาก่อสร้างอาคารและสิ่งก่อสร้างภาครัฐหรือศาสนสถาน\n\nมุมมองด้าน kyc (ของ sale ) : ทางบริษัทมีกิจการก่อสร้างหรืองานอย่างนต่อเนื่อง\nลักษณะพฤติกรรมลูกค้า : การซื้อเป็นลักษณะครั้งคราวที่มีงานตามโครงการก่อสร้างที่มี smallb2b-lb@dohome.co.th smallb2b-lb@dohome.co.th 0890941079 0890941079 0890941079 0890941079 gm-lb@dohome.co.th gm-lb@dohome.co.th 2026-12-11t03:49:20z 12/11/2026 03:49:18 บิว เพ็ญพิศ sg lb บิว เพ็ญพิศ sg lb บิว เพ็ญพิศ sg lb บิว เพ็ญพิศ sg lb 565/14 หมู่ที่ 10 ต.หนองปรือ อ.บางละมุง จ.ชลบุรี ชลบุรี บางละมุง หนองปรือ 20150 ชลบุรี บางละมุง หนองปรือ 20150 ชลบุรี บางละมุง หนองปรือ 20150 565/14 หมู่ที่ 10 ต.หนองปรือ อ.บางละมุง จ.ชลบุรี ชลบุรี บางละมุง หนองปรือ 20150 ชลบุรี บางละมุง หนองปรือ 20150 ชลบุรี บางละมุง หนองปรือ 20150 20150 20150 บิว เพ็ญพิศ sg lb บิว เพ็ญพิศ sg lb 1074768 1074768 https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/2023/01_สัญญางานระหว่างทำ-สัญญาจ้าง งานแฟลตตำรวจ.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/2023/01_สัญญางานระหว่างทำ-สัญญาจ้าง งานแฟลตตำรวจ.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/2023/02_ภาพถ่ายหน้างานปัจจุบัน-ภาพเข้าพบหน้างาน.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/2023/02_ภาพถ่ายหน้างานปัจจุบัน-ภาพเข้าพบหน้างาน.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/2023/03_ภพ0ปีก่อนหน้า-ภพ.30..pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/2023/03_ภพ0ปีก่อนหน้า-ภพ.30..pdf d3-lb@dohome.co.th d3-lb@dohome.co.th https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/2023/04_ภาพเข้าพบลูกค้า-ภาพเข้าพบลูกค้าที่ออฟฟิต.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/2023/04_ภาพเข้าพบลูกค้า-ภาพเข้าพบลูกค้าที่ออฟฟิต.pdf penpish.sri@dohome.co.th penpish.sri@dohome.co.th ทีมขาย-d2-d3-สินเชื่อ ทีมขาย-d2-d3-สินเชื่อ operator: บิว เพ็ญพิศ sg lb / penpish.sri@dohome.co.th / employee 1074768\napproval route: ทีมขาย-d2-d3-สินเชื่อ / store operation / lboo operator: บิว เพ็ญพิศ sg lb / penpish.sri@dohome.co.th / employee 1074768\napproval route: ทีมขาย-d2-d3-สินเชื่อ / store operation / lboo https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/2023/05_ผลตรวจคดี-ผลตรวจคดี.pdf pattayascs@gmail.com 2023 item item 2026-12-11t03:53:54z 2026-12-11t03:53:54z 2026-12-11t03:49:20z 4537 18 13.0 13.0 true true บริษัท จํากัด บริษัท จํากัด 0 0 0 0 40 40 2023"
   }
  ],
  "dictionary": [
@@ -193982,7 +194200,7 @@
    "type": "Text",
    "desc": "—",
    "sample": "\"11209d1c-4f9e-41b9-8f36-3205e1818bd2,13",
-   "unique": 1184,
+   "unique": 1185,
    "nullPct": 0.0
   },
   {
@@ -194086,7 +194304,7 @@
    "type": "DateTime",
    "desc": "วันเวลาที่ยื่นคำขอ (UTC) — แกนเวลาหลักของทุกกราฟ",
    "sample": "2026-08-26T04:55:22Z",
-   "unique": 1179,
+   "unique": 1180,
    "nullPct": 0.4
   },
   {
@@ -194094,7 +194312,7 @@
    "type": "DateTime",
    "desc": "—",
    "sample": "2026-08-26T04:55:22Z",
-   "unique": 1179,
+   "unique": 1180,
    "nullPct": 0.4
   },
   {
@@ -194167,7 +194385,7 @@
    "desc": "วันที่จดทะเบียนจัดตั้งกิจการ",
    "sample": "02/25/2015 17:00:00",
    "unique": 844,
-   "nullPct": 9.0
+   "nullPct": 8.9
   },
   {
    "name": "field_17",
@@ -194175,7 +194393,7 @@
    "desc": "—",
    "sample": "02/25/2015 17:00:00",
    "unique": 844,
-   "nullPct": 9.0
+   "nullPct": 8.9
   },
   {
    "name": "registration_number",
@@ -194391,7 +194609,7 @@
    "desc": "สถานะสำรอง (ปกติมีค่าเท่ากับ Status)",
    "sample": "ไม่ผ่านการพิจารณาเบื้องต้น",
    "unique": 10,
-   "nullPct": 82.0
+   "nullPct": 81.9
   },
   {
    "name": "field_48",
@@ -194399,7 +194617,7 @@
    "desc": "—",
    "sample": "ไม่ผ่านการพิจารณาเบื้องต้น",
    "unique": 10,
-   "nullPct": 82.0
+   "nullPct": 81.9
   },
   {
    "name": " other_property",
@@ -194503,7 +194721,7 @@
    "desc": "—",
    "sample": "5,100,000",
    "unique": 353,
-   "nullPct": 35.0
+   "nullPct": 34.9
   },
   {
    "name": "field_57",
@@ -194511,7 +194729,7 @@
    "desc": "—",
    "sample": "5,100,000",
    "unique": 353,
-   "nullPct": 35.0
+   "nullPct": 34.9
   },
   {
    "name": "transfer_of_ownership",
@@ -194535,7 +194753,7 @@
    "desc": "—",
    "sample": "42,000,000",
    "unique": 414,
-   "nullPct": 35.0
+   "nullPct": 34.9
   },
   {
    "name": "field_62",
@@ -194543,7 +194761,7 @@
    "desc": "—",
    "sample": "42,000,000",
    "unique": 414,
-   "nullPct": 35.0
+   "nullPct": 34.9
   },
   {
    "name": "project_location1",
@@ -194567,7 +194785,7 @@
    "desc": "—",
    "sample": "7-Eleven สาขา5287 บ้านโป่งแยง",
    "unique": 122,
-   "nullPct": 84.0
+   "nullPct": 84.1
   },
   {
    "name": "field_66",
@@ -194575,7 +194793,7 @@
    "desc": "—",
    "sample": "7-Eleven สาขา5287 บ้านโป่งแยง",
    "unique": 122,
-   "nullPct": 84.0
+   "nullPct": 84.1
   },
   {
    "name": "work_value3",
@@ -194679,7 +194897,7 @@
    "desc": "—",
    "sample": "Sahasan.Tee@dohome.co.th",
    "unique": 123,
-   "nullPct": 30.7
+   "nullPct": 30.6
   },
   {
    "name": "field_82",
@@ -194687,7 +194905,7 @@
    "desc": "—",
    "sample": "Sahasan.Tee@dohome.co.th",
    "unique": 123,
-   "nullPct": 30.7
+   "nullPct": 30.6
   },
   {
    "name": "phone_number1",
@@ -194695,7 +194913,7 @@
    "desc": "—",
    "sample": "0814693553",
    "unique": 149,
-   "nullPct": 33.9
+   "nullPct": 33.8
   },
   {
    "name": "field_84",
@@ -194703,7 +194921,7 @@
    "desc": "—",
    "sample": "0814693553",
    "unique": 149,
-   "nullPct": 33.9
+   "nullPct": 33.8
   },
   {
    "name": "sale_branch1",
@@ -194727,7 +194945,7 @@
    "desc": "—",
    "sample": "0814693553",
    "unique": 60,
-   "nullPct": 72.0
+   "nullPct": 72.1
   },
   {
    "name": "field_86",
@@ -194735,7 +194953,7 @@
    "desc": "—",
    "sample": "0814693553",
    "unique": 60,
-   "nullPct": 72.0
+   "nullPct": 72.1
   },
   {
    "name": "D31",
@@ -194759,7 +194977,7 @@
    "desc": "—",
    "sample": "0644782291",
    "unique": 71,
-   "nullPct": 72.4
+   "nullPct": 72.3
   },
   {
    "name": "field_88",
@@ -194767,7 +194985,7 @@
    "desc": "—",
    "sample": "0644782291",
    "unique": 71,
-   "nullPct": 72.4
+   "nullPct": 72.3
   },
   {
    "name": "timeStartcreate",
@@ -194790,23 +195008,23 @@
    "type": "Text",
    "desc": "—",
    "sample": "09/01/2026 08:26:40",
-   "unique": 694,
-   "nullPct": 41.4
+   "unique": 696,
+   "nullPct": 41.3
   },
   {
    "name": "field_95",
    "type": "Text",
    "desc": "—",
    "sample": "09/01/2026 08:26:40",
-   "unique": 694,
-   "nullPct": 41.4
+   "unique": 696,
+   "nullPct": 41.3
   },
   {
    "name": "สร้างเมื่อ",
    "type": "DateTime",
    "desc": "—",
    "sample": "2026-08-26T04:55:27Z",
-   "unique": 1184,
+   "unique": 1185,
    "nullPct": 0.0
   },
   {
@@ -194814,7 +195032,7 @@
    "type": "Text",
    "desc": "—",
    "sample": "26/08/2026 11:55",
-   "unique": 1122,
+   "unique": 1123,
    "nullPct": 4.9
   },
   {
@@ -194903,7 +195121,7 @@
    "desc": "—",
    "sample": "ฝ้าย ณัฐญา CF HQ",
    "unique": 16,
-   "nullPct": 42.1
+   "nullPct": 41.9
   },
   {
    "name": "field_115",
@@ -194911,7 +195129,7 @@
    "desc": "—",
    "sample": "ฝ้าย ณัฐญา CF HQ",
    "unique": 16,
-   "nullPct": 42.1
+   "nullPct": 41.9
   },
   {
    "name": "NumberRespresentative",
@@ -194934,7 +195152,7 @@
    "type": "Text",
    "desc": "—",
    "sample": "https://dohomegroup.sharepoint.com/sites",
-   "unique": 966,
+   "unique": 967,
    "nullPct": 18.4
   },
   {
@@ -194942,7 +195160,7 @@
    "type": "Text",
    "desc": "—",
    "sample": "https://dohomegroup.sharepoint.com/sites",
-   "unique": 966,
+   "unique": 967,
    "nullPct": 18.4
   },
   {
@@ -194950,7 +195168,7 @@
    "type": "Text",
    "desc": "—",
    "sample": "https://dohomegroup.sharepoint.com/sites",
-   "unique": 942,
+   "unique": 943,
    "nullPct": 20.4
   },
   {
@@ -194958,7 +195176,7 @@
    "type": "Text",
    "desc": "—",
    "sample": "https://dohomegroup.sharepoint.com/sites",
-   "unique": 942,
+   "unique": 943,
    "nullPct": 20.4
   },
   {
@@ -194966,7 +195184,7 @@
    "type": "Text",
    "desc": "—",
    "sample": "https://dohomegroup.sharepoint.com/sites",
-   "unique": 907,
+   "unique": 908,
    "nullPct": 23.4
   },
   {
@@ -194974,7 +195192,7 @@
    "type": "Text",
    "desc": "—",
    "sample": "https://dohomegroup.sharepoint.com/sites",
-   "unique": 907,
+   "unique": 908,
    "nullPct": 23.4
   },
   {
@@ -194982,7 +195200,7 @@
    "type": "Text",
    "desc": "—",
    "sample": "https://dohomegroup.sharepoint.com/sites",
-   "unique": 800,
+   "unique": 801,
    "nullPct": 32.4
   },
   {
@@ -194990,7 +195208,7 @@
    "type": "Text",
    "desc": "—",
    "sample": "https://dohomegroup.sharepoint.com/sites",
-   "unique": 800,
+   "unique": 801,
    "nullPct": 32.4
   },
   {
@@ -195014,16 +195232,16 @@
    "type": "Text",
    "desc": "—",
    "sample": "<div class=\"ExternalClass9683424E19E1438",
-   "unique": 880,
-   "nullPct": 25.7
+   "unique": 882,
+   "nullPct": 25.6
   },
   {
    "name": "field_167",
    "type": "Text",
    "desc": "—",
    "sample": "<div class=\"ExternalClass9683424E19E1438",
-   "unique": 880,
-   "nullPct": 25.7
+   "unique": 882,
+   "nullPct": 25.6
   },
   {
    "name": "Approve Up",
@@ -195046,16 +195264,16 @@
    "type": "Text",
    "desc": "—",
    "sample": "เอกสารประกอบการพิจารณาแนบมาไม่ครบค่ะ",
-   "unique": 567,
-   "nullPct": 36.6
+   "unique": 566,
+   "nullPct": 36.2
   },
   {
    "name": "field_169",
    "type": "Text",
    "desc": "—",
    "sample": "เอกสารประกอบการพิจารณาแนบมาไม่ครบค่ะ",
-   "unique": 567,
-   "nullPct": 36.6
+   "unique": 566,
+   "nullPct": 36.2
   },
   {
    "name": "Group",
@@ -195078,15 +195296,15 @@
    "type": "Text",
    "desc": "—",
    "sample": "https://dohomegroup.sharepoint.com/sites",
-   "unique": 541,
-   "nullPct": 54.3
+   "unique": 543,
+   "nullPct": 54.2
   },
   {
    "name": "id",
    "type": "Number",
    "desc": "—",
    "sample": "541",
-   "unique": 1184,
+   "unique": 1185,
    "nullPct": 0.0
   },
   {
@@ -195110,7 +195328,7 @@
    "type": "DateTime",
    "desc": "—",
    "sample": "2026-09-01T08:26:42Z",
-   "unique": 1177,
+   "unique": 1178,
    "nullPct": 0.0
   },
   {
@@ -195118,7 +195336,7 @@
    "type": "DateTime",
    "desc": "—",
    "sample": "2026-09-01T08:26:42Z",
-   "unique": 1177,
+   "unique": 1178,
    "nullPct": 0.0
   },
   {
@@ -195126,7 +195344,7 @@
    "type": "DateTime",
    "desc": "—",
    "sample": "2026-08-26T04:55:27Z",
-   "unique": 1184,
+   "unique": 1185,
    "nullPct": 0.0
   },
   {
@@ -195326,7 +195544,7 @@
    "type": "Number",
    "desc": "รหัสรายการภายในของ SharePoint (ใช้เปิด DispForm.aspx?ID=)",
    "sample": "541",
-   "unique": 1184,
+   "unique": 1185,
    "nullPct": 0.0
   },
   {
@@ -195335,7 +195553,7 @@
    "desc": "เขตขายของทีมค้าส่ง/โครงการ เช่น WS-NE 2, PS-BMA 1",
    "sample": "WS-NE 2",
    "unique": 24,
-   "nullPct": 54.4
+   "nullPct": 54.3
   },
   {
    "name": "field_4",
@@ -195343,7 +195561,7 @@
    "desc": "—",
    "sample": "WS-NE 2",
    "unique": 24,
-   "nullPct": 54.4
+   "nullPct": 54.3
   },
   {
    "name": "limit_other",
@@ -195399,7 +195617,7 @@
    "desc": "วงเงินที่อนุมัติในรอบที่ 1",
    "sample": "ไม่อนุมัติ",
    "unique": 27,
-   "nullPct": 66.0
+   "nullPct": 66.1
   },
   {
    "name": "field_15",
@@ -195407,7 +195625,7 @@
    "desc": "—",
    "sample": "ไม่อนุมัติ",
    "unique": 27,
-   "nullPct": 66.0
+   "nullPct": 66.1
   },
   {
    "name": "project",
@@ -195415,7 +195633,7 @@
    "desc": "—",
    "sample": "4597",
    "unique": 171,
-   "nullPct": 69.8
+   "nullPct": 69.7
   },
   {
    "name": "field_61",
@@ -195423,7 +195641,7 @@
    "desc": "—",
    "sample": "4597",
    "unique": 171,
-   "nullPct": 69.8
+   "nullPct": 69.7
   },
   {
    "name": "phone_number4",
@@ -195447,7 +195665,7 @@
    "desc": "วงเงินที่ได้รับอนุมัติจริง",
    "sample": "ไม่ผ่านการพิจารณาเบื้องต้น",
    "unique": 32,
-   "nullPct": 84.7
+   "nullPct": 84.2
   },
   {
    "name": "field_13",
@@ -195455,7 +195673,7 @@
    "desc": "—",
    "sample": "ไม่ผ่านการพิจารณาเบื้องต้น",
    "unique": 32,
-   "nullPct": 84.7
+   "nullPct": 84.2
   },
   {
    "name": "AppAssCredit",
@@ -195463,7 +195681,7 @@
    "desc": "—",
    "sample": "Patsachon.Put@dohome.co.th",
    "unique": 10,
-   "nullPct": 50.3
+   "nullPct": 50.1
   },
   {
    "name": "field_117",
@@ -195471,7 +195689,7 @@
    "desc": "—",
    "sample": "Patsachon.Put@dohome.co.th",
    "unique": 10,
-   "nullPct": 50.3
+   "nullPct": 50.1
   },
   {
    "name": "AdditionalNotes",
@@ -195527,7 +195745,7 @@
    "desc": "—",
    "sample": "ปั๊ม PT คลอง7",
    "unique": 432,
-   "nullPct": 40.9
+   "nullPct": 40.8
   },
   {
    "name": "field_55",
@@ -195535,7 +195753,7 @@
    "desc": "—",
    "sample": "ปั๊ม PT คลอง7",
    "unique": 432,
-   "nullPct": 40.9
+   "nullPct": 40.8
   },
   {
    "name": "start_of_construction1",
@@ -195543,7 +195761,7 @@
    "desc": "—",
    "sample": "2026-06-30T17:00:00Z",
    "unique": 232,
-   "nullPct": 45.3
+   "nullPct": 45.2
   },
   {
    "name": "field_65",
@@ -195551,23 +195769,23 @@
    "desc": "—",
    "sample": "2026-06-30T17:00:00Z",
    "unique": 232,
-   "nullPct": 45.3
+   "nullPct": 45.2
   },
   {
    "name": "1credittime",
    "type": "Text",
    "desc": "—",
    "sample": "09/23/2026 07:44:48",
-   "unique": 165,
-   "nullPct": 86.1
+   "unique": 171,
+   "nullPct": 85.6
   },
   {
    "name": "field_137",
    "type": "Text",
    "desc": "—",
    "sample": "09/23/2026 07:44:48",
-   "unique": 165,
-   "nullPct": 86.1
+   "unique": 171,
+   "nullPct": 85.6
   },
   {
    "name": "1CreateDocAdd",
@@ -195607,7 +195825,7 @@
    "desc": "—",
    "sample": "-",
    "unique": 85,
-   "nullPct": 86.1
+   "nullPct": 86.2
   },
   {
    "name": "field_145",
@@ -195615,7 +195833,7 @@
    "desc": "—",
    "sample": "-",
    "unique": 85,
-   "nullPct": 86.1
+   "nullPct": 86.2
   },
   {
    "name": "Typr_Retail",
@@ -195623,7 +195841,7 @@
    "desc": "เขตขายของทีมค้าปลีก",
    "sample": "อีสานเหนือ",
    "unique": 20,
-   "nullPct": 80.7
+   "nullPct": 80.8
   },
   {
    "name": "field_5",
@@ -195631,7 +195849,7 @@
    "desc": "—",
    "sample": "อีสานเหนือ",
    "unique": 20,
-   "nullPct": 80.7
+   "nullPct": 80.8
   },
   {
    "name": "Product type_checkbox",
@@ -195655,7 +195873,7 @@
    "desc": "—",
    "sample": "01/07/2026",
    "unique": 403,
-   "nullPct": 50.6
+   "nullPct": 50.5
   },
   {
    "name": "field_59",
@@ -195663,7 +195881,7 @@
    "desc": "—",
    "sample": "01/07/2026",
    "unique": 403,
-   "nullPct": 50.6
+   "nullPct": 50.5
   },
   {
    "name": "status2_2",
@@ -195775,7 +195993,7 @@
    "desc": "—",
    "sample": "ประกอบกิจการรับเหมาก่อสร้างสถานีบริการน้",
    "unique": 255,
-   "nullPct": 45.4
+   "nullPct": 45.5
   },
   {
    "name": "start_of_construction2",
@@ -195910,7 +196128,7 @@
    "type": "Text",
    "desc": "รหัสไปรษณีย์",
    "sample": "KYC-000768",
-   "unique": 949,
+   "unique": 950,
    "nullPct": 19.8
   },
   {
@@ -195918,7 +196136,7 @@
    "type": "Text",
    "desc": "—",
    "sample": "KYC-000768",
-   "unique": 949,
+   "unique": 950,
    "nullPct": 19.8
   },
   {
@@ -196184,20 +196402,20 @@
    87.5
   ],
   [
-   "1credittime",
-   86.1
-  ],
-  [
-   "field_137",
-   86.1
-  ],
-  [
    "Else",
-   86.1
+   86.2
   ],
   [
    "field_145",
-   86.1
+   86.2
+  ],
+  [
+   "1credittime",
+   85.6
+  ],
+  [
+   "field_137",
+   85.6
   ],
   [
    "number_employees",
@@ -196248,14 +196466,6 @@
    84.9
   ],
   [
-   "CraditApprove",
-   84.7
-  ],
-  [
-   "field_13",
-   84.7
-  ],
-  [
    "Status_2",
    84.6
   ],
@@ -196288,28 +196498,36 @@
    84.2
   ],
   [
+   "CraditApprove",
+   84.2
+  ],
+  [
+   "field_13",
+   84.2
+  ],
+  [
    "future_project",
-   84.0
+   84.1
   ],
   [
    "field_66",
-   84.0
+   84.1
   ],
   [
    "Status_1",
-   82.0
+   81.9
   ],
   [
    "field_48",
-   82.0
+   81.9
   ],
   [
    "Typr_Retail",
-   80.7
+   80.8
   ],
   [
    "field_5",
-   80.7
+   80.8
   ],
   [
    "gm",
@@ -196329,19 +196547,19 @@
   ],
   [
    "phone_number3",
-   72.4
+   72.3
   ],
   [
    "field_88",
-   72.4
+   72.3
   ],
   [
    "phone_number2",
-   72.0
+   72.1
   ],
   [
    "field_86",
-   72.0
+   72.1
   ],
   [
    "sale_branch1",
@@ -196353,19 +196571,19 @@
   ],
   [
    "project",
-   69.8
+   69.7
   ],
   [
    "field_61",
-   69.8
+   69.7
   ],
   [
    "1CreditApprove",
-   66.0
+   66.1
   ],
   [
    "field_15",
-   66.0
+   66.1
   ],
   [
    "transfer_of_ownership",
@@ -196377,15 +196595,15 @@
   ],
   [
    "Typr_Distribution",
-   54.4
+   54.3
   ],
   [
    "field_4",
-   54.4
+   54.3
   ],
   [
    "URL",
-   54.3
+   54.2
   ],
   [
    "TSIC",
@@ -196393,19 +196611,19 @@
   ],
   [
    "delivery_deadline",
-   50.6
+   50.5
   ],
   [
    "field_59",
-   50.6
+   50.5
   ],
   [
    "AppAssCredit",
-   50.3
+   50.1
   ],
   [
    "field_117",
-   50.3
+   50.1
   ],
   [
    "TISC_TYPE",
@@ -196413,23 +196631,23 @@
   ],
   [
    "TSIC_DBD",
-   45.4
+   45.5
   ],
   [
    "start_of_construction1",
-   45.3
+   45.2
   ],
   [
    "field_65",
-   45.3
+   45.2
   ],
   [
    "AppCredit",
-   42.1
+   41.9
   ],
   [
    "field_115",
-   42.1
+   41.9
   ],
   [
    "status2_2",
@@ -196441,19 +196659,19 @@
   ],
   [
    "Credit Action Timestamp",
-   41.4
+   41.3
   ],
   [
    "field_95",
-   41.4
+   41.3
   ],
   [
    "past_project ",
-   40.9
+   40.8
   ],
   [
    "field_55",
-   40.9
+   40.8
   ],
   [
    "d3",
@@ -196465,27 +196683,11 @@
   ],
   [
    "Comment_Approve",
-   36.6
+   36.2
   ],
   [
    "field_169",
-   36.6
-  ],
-  [
-   "work_value1",
-   35.0
-  ],
-  [
-   "field_57",
-   35.0
-  ],
-  [
-   "work_value2",
-   35.0
-  ],
-  [
-   "field_62",
-   35.0
+   36.2
   ],
   [
    "employer",
@@ -196493,6 +196695,22 @@
   ],
   [
    "field_56",
+   34.9
+  ],
+  [
+   "work_value1",
+   34.9
+  ],
+  [
+   "field_57",
+   34.9
+  ],
+  [
+   "work_value2",
+   34.9
+  ],
+  [
+   "field_62",
    34.9
   ],
   [
@@ -196513,11 +196731,11 @@
   ],
   [
    "phone_number1",
-   33.9
+   33.8
   ],
   [
    "field_84",
-   33.9
+   33.8
   ],
   [
    "int_id",
@@ -196529,19 +196747,19 @@
   ],
   [
    "sale_representative",
-   30.7
+   30.6
   ],
   [
    "field_82",
-   30.7
+   30.6
   ],
   [
    "Approve History",
-   25.7
+   25.6
   ],
   [
    "field_167",
-   25.7
+   25.6
   ],
   [
    "Picture2",
@@ -196597,11 +196815,11 @@
   ],
   [
    "Data",
-   9.0
+   8.9
   ],
   [
    "field_17",
-   9.0
+   8.9
   ],
   [
    "AdditionalNotes",
