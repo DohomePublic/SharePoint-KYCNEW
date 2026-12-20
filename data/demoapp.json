@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-19 10:07 น. (เวลาไทย)",
+ "generatedAt": "2026-12-20 09:52 น. (เวลาไทย)",
  "listUrl": "https://dohomegroup.sharepoint.com/sites/AC-Accounting/Lists/DemoApp",
- "rowCount": 1249,
+ "rowCount": 1251,
  "columns": [
   "@odata.etag",
   "Title",
@@ -159851,8 +159851,8 @@
    "team": "Key Account",
    "distribution": "Project Sales (PS)",
    "branch": "HQOO",
-   "ts": "2026-11-21T07:11:42Z",
-   "status": "ขอเอกสารประกอบกิจการพิจารณา",
+   "ts": "2026-12-19T04:14:33Z",
+   "status": "รอการพิจารณาเบื้องต้น",
    "typeRequest": "คำขอเพิ่มวงเงิน",
    "limitNum": 3000000.0,
    "limitOther": 5000000.0,
@@ -159866,7 +159866,7 @@
    "land": null,
    "contact": "นางวราพร หลักคำ",
    "_raw": {
-    "@odata.etag": "\"48c3746c-b46e-46c5-ae2c-bc22ac07eccf,14\"",
+    "@odata.etag": "\"48c3746c-b46e-46c5-ae2c-bc22ac07eccf,30\"",
     "Title": "บริษัท จํากัด",
     "LinkTitle": "บริษัท จํากัด",
     "Customer_id": "102115628",
@@ -159883,10 +159883,10 @@
     "field_6": "บริษัท เอสดับบลิว ดีไซน์ แอนด์ คอนสตรัคชั่น จำกัด",
     "branch": "HQOO",
     "field_7": "HQOO",
-    "Request TimeStamp": "2026-11-21T07:11:42Z",
-    "field_8": "2026-11-21T07:11:42Z",
-    "Status": "ขอเอกสารประกอบกิจการพิจารณา",
-    "field_9": "ขอเอกสารประกอบกิจการพิจารณา",
+    "Request TimeStamp": "2026-12-19T04:14:33Z",
+    "field_8": "2026-12-19T04:14:33Z",
+    "Status": "รอการพิจารณาเบื้องต้น",
+    "field_9": "รอการพิจารณาเบื้องต้น",
     "Type_Request": "คำขอเพิ่มวงเงิน",
     "field_11": "คำขอเพิ่มวงเงิน",
     "limit": "3000000",
@@ -159973,14 +159973,16 @@
     "field_140": 5000000.0,
     "linkPicture": "https://dohomegroup.sharepoint.com/sites/AC-Accounting/Lists/DemoApp/Attachments/1741/01_สัญญางานระหว่างทำ-สัญญางาน SW.pdf",
     "field_154": "https://dohomegroup.sharepoint.com/sites/AC-Accounting/Lists/DemoApp/Attachments/1741/01_สัญญางานระหว่างทำ-สัญญางาน SW.pdf",
-    "LinkPictureCustomer": "https://dohomegroup.sharepoint.com/sites/AC-Accounting/Lists/DemoApp/Attachments/1741/02_ภาพถ่ายหน้างานปัจจุบัน-หน้างานก่อสร้าง SW.pdf",
-    "field_155": "https://dohomegroup.sharepoint.com/sites/AC-Accounting/Lists/DemoApp/Attachments/1741/02_ภาพถ่ายหน้างานปัจจุบัน-หน้างานก่อสร้าง SW.pdf",
-    "Picture2": "https://dohomegroup.sharepoint.com/sites/AC-Accounting/Lists/DemoApp/Attachments/1741/03_ภพ 30 ปีก่อนหน้า-ภพ.30 ปี2569.pdf",
-    "field_156": "https://dohomegroup.sharepoint.com/sites/AC-Accounting/Lists/DemoApp/Attachments/1741/03_ภพ 30 ปีก่อนหน้า-ภพ.30 ปี2569.pdf",
+    "LinkPictureCustomer": "https://dohomegroup.sharepoint.com/sites/AC-Accounting/Lists/DemoApp/Attachments/1741/01_สัญญางานระหว่างทำ-สัญญางานก่อสร้างอาคารโรงงาน1หลัง คลอง8 บจก.pdf",
+    "field_155": "https://dohomegroup.sharepoint.com/sites/AC-Accounting/Lists/DemoApp/Attachments/1741/01_สัญญางานระหว่างทำ-สัญญางานก่อสร้างอาคารโรงงาน1หลัง คลอง8 บจก.pdf",
+    "Picture2": "https://dohomegroup.sharepoint.com/sites/AC-Accounting/Lists/DemoApp/Attachments/1741/02_ภาพถ่ายหน้างานปัจจุบัน-ภาพหน้างานปัจจุบัน หน้างานคลอง 8.pdf",
+    "field_156": "https://dohomegroup.sharepoint.com/sites/AC-Accounting/Lists/DemoApp/Attachments/1741/02_ภาพถ่ายหน้างานปัจจุบัน-ภาพหน้างานปัจจุบัน หน้างานคลอง 8.pdf",
     "gm": "kanchit.pre@dohome.co.th",
     "field_159": "kanchit.pre@dohome.co.th",
-    "int_id": "https://dohomegroup.sharepoint.com/sites/AC-Accounting/Lists/DemoApp/Attachments/1741/04_ภาพเข้าพบลูกค้า-รูปเข้าพบ SW.pdf",
-    "field_165": "https://dohomegroup.sharepoint.com/sites/AC-Accounting/Lists/DemoApp/Attachments/1741/04_ภาพเข้าพบลูกค้า-รูปเข้าพบ SW.pdf",
+    "site1": "https://dohomegroup.sharepoint.com/sites/AC-Accounting/Lists/DemoApp/Attachments/1741/04_ภาพเข้าพบลูกค้า-รูปเข้าพบ SW.pdf",
+    "field_160": "https://dohomegroup.sharepoint.com/sites/AC-Accounting/Lists/DemoApp/Attachments/1741/04_ภาพเข้าพบลูกค้า-รูปเข้าพบ SW.pdf",
+    "int_id": "https://dohomegroup.sharepoint.com/sites/AC-Accounting/Lists/DemoApp/Attachments/1741/02_ภาพถ่ายหน้างานปัจจุบัน-หน้างานก่อสร้าง SW.pdf",
+    "field_165": "https://dohomegroup.sharepoint.com/sites/AC-Accounting/Lists/DemoApp/Attachments/1741/02_ภาพถ่ายหน้างานปัจจุบัน-หน้างานก่อสร้าง SW.pdf",
     "Approve Edit": "Rattanakan.Sni@dohome.co.th",
     "field_166": "Rattanakan.Sni@dohome.co.th",
     "Approve History": "<div class=\"ExternalClassEEAF4AB66FC1410286FF289B72AA9D10\">สถานะ&#58; ขอเอกสารประกอบกิจการพิจารณา · ผู้บันทึก&#58; พลอย ศิริยา CF HQ (Siriya.Jan@dohome.co.th) · เวลา&#58; 2026-12-15T03&#58;10&#58;36.667Z · ความคิดเห็น&#58; ขาดเอกสารประกอบการพิจารณา ดังนี้\n1.ภพ.30เดือน 10/69\n2.ภาพถ่ายหน้าศาล\n3.ผลคัดคดี ที่กรอกข้อมูล และ ทีมขายลงนามเรียบร้อยทั้งหมด\n4.ภาพถ่ายหน้างาน (ขอภาพถ่ายหน้างานที่สอดคล้องกับสัญญางาน และระบุชื่อโครงการของแต่ละงานในภาพถ่าย)</div>",
@@ -159991,20 +159993,20 @@
     "field_170": "Project Sales (PS)",
     "AdditionalNotes": "แอน รัตนกาญจน์ SG AY | 2026-11-21T06:07:16.076Z\nOperator: แอน รัตนกาญจน์ SG AY / Rattanakan.Sni@dohome.co.th / employee 1074571\nApproval route: ทีมขาย-D2-D3-สินเชื่อ / Key Account / HQOO",
     "field_171": "แอน รัตนกาญจน์ SG AY | 2026-11-21T06:07:16.076Z\nOperator: แอน รัตนกาญจน์ SG AY / Rattanakan.Sni@dohome.co.th / employee 1074571\nApproval route: ทีมขาย-D2-D3-สินเชื่อ / Key Account / HQOO",
-    "URL": "https://dohomegroup.sharepoint.com/sites/AC-Accounting/Lists/DemoApp/Attachments/1741/05_ผลตรวจคดี-แบบฟอร์มตรวจสอบข้อมูลคดี-ค้าส่ง.pdf",
+    "URL": "https://dohomegroup.sharepoint.com/sites/AC-Accounting/Lists/DemoApp/Attachments/1741/03_ภพ 30 ปีก่อนหน้า-ภพ.30 ปี2569.pdf",
     "NotificationSent": "swd.t2512@gmail.com",
     "TISC_TYPE": " การก่อสร้างอาคารที่ไม่ใช่ที่พักอาศัย",
     "TSIC_DBD": "\nการก่อสร้างอาคาร",
     "id": "1741",
     "ชนิดเนื้อหา": "Item",
     "ContentType": "Item",
-    "ปรับเปลี่ยนเมื่อ": "2026-12-15T03:10:43Z",
-    "Modified": "2026-12-15T03:10:43Z",
+    "ปรับเปลี่ยนเมื่อ": "2026-12-19T04:14:43Z",
+    "Modified": "2026-12-19T04:14:43Z",
     "Created": "2026-11-21T06:07:02Z",
     "AuthorLookupId": "2944",
-    "EditorLookupId": "928",
-    "เวอร์ชัน": "14.0",
-    "_UIVersionString": "14.0",
+    "EditorLookupId": "18",
+    "เวอร์ชัน": "30.0",
+    "_UIVersionString": "30.0",
     "สิ่งที่แนบมา": true,
     "Attachments": true,
     "ชื่อเรื่อง": "บริษัท จํากัด",
@@ -160017,7 +160019,7 @@
     "AppEditorLookupId": "40",
     "_ID": 1741
    },
-   "_search": "\"48c3746c-b46e-46c5-ae2c-bc22ac07eccf,14\" บริษัท จํากัด บริษัท จํากัด 102115628 102115628 existing existing key account key account project sales (ps) project sales (ps) ps bma 3 ps bma 3 บริษัท เอสดับบลิว ดีไซน์ แอนด์ คอนสตรัคชั่น จำกัด บริษัท เอสดับบลิว ดีไซน์ แอนด์ คอนสตรัคชั่น จำกัด hqoo hqoo 2026-11-21t07:11:42z 2026-11-21t07:11:42z ขอเอกสารประกอบกิจการพิจารณา ขอเอกสารประกอบกิจการพิจารณา คำขอเพิ่มวงเงิน คำขอเพิ่มวงเงิน 3000000 3000000 2000000 2000000 แอน รัตนกาญจน์ sg ay แอน รัตนกาญจน์ sg ay 08/30/2011 17:00:00 08/30/2011 17:00:00 0105554115372 0105554115372 คลองสอง คลองสอง คลองหลวง คลองหลวง ปทุมธานี ปทุมธานี kyc-001741 kyc-001741 021534933 021534933 บริษัท เอสดับบลิว ดีไซน์ แอนด์ คอนสตรัคชั่น จำกัด บริษัท เอสดับบลิว ดีไซน์ แอนด์ คอนสตรัคชั่น จำกัด รับเหมาก่อสร้าง(เพิ่ม) รับเหมาก่อสร้าง(เพิ่ม) นางวราพร หลักคำ นางวราพร หลักคำ กรรมการ กรรมการ 021534933 021534933 30 30 5000000 5000000 60 60 อาคารโรงงานคลอง8 อาคารโรงงานคลอง8 บริษัท ไทยเทอร์โม ไดนามิกส์ จำกัด บริษัท ไทยเทอร์โม ไดนามิกส์ จำกัด 11200000 11200000 02/27/2027 17:00:00 02/27/2027 17:00:00 ไม่มี ไม่มี 38800000 38800000 กำลังดำเนินการ กำลังดำเนินการ 24 ม.3 ต.ลำลูกกา อ.ลำลูกกา จ.ปทุมธานี 24 ม.3 ต.ลำลูกกา อ.ลำลูกกา จ.ปทุมธานี 2027-06-29t17:00:00z 2027-06-29t17:00:00z บริษัท จํากัด บริษัท จํากัด ประเภทธุรกิจ: การก่อสร้างอาคารที่ไม่ใช่ที่พักอาศัย\nลักษณะการซื้อ: เหล็ก ปู และวัสดุอื่นๆทั้วไป\nระยะเวลาดำเนินธุระกิจ: ประมาณ 15 ปี\nผู้บริหารหลัก: นางวราพร หลักคำ\nลักษณะธุระกิจ: ประกอบกิจการรับเหมาก่อสร้าง อาคารพาณิชย์ โรงงาน โกดัง\nลักษณะพฤติกรรมลูกค้า: มีการสั่งซื้อสินค้าอย่างต่อเนื่อง ประเภทธุรกิจ: การก่อสร้างอาคารที่ไม่ใช่ที่พักอาศัย\nลักษณะการซื้อ: เหล็ก ปู และวัสดุอื่นๆทั้วไป\nระยะเวลาดำเนินธุระกิจ: ประมาณ 15 ปี\nผู้บริหารหลัก: นางวราพร หลักคำ\nลักษณะธุระกิจ: ประกอบกิจการรับเหมาก่อสร้าง อาคารพาณิชย์ โรงงาน โกดัง\nลักษณะพฤติกรรมลูกค้า: มีการสั่งซื้อสินค้าอย่างต่อเนื่อง kanchit.pre@dohome.co.th kanchit.pre@dohome.co.th 12/15/2026 03:10:36 12/15/2026 03:10:36 2026-11-21t06:07:02z 11/21/2026 06:07:16 แอน รัตนกาญจน์ sg ay แอน รัตนกาญจน์ sg ay แอน รัตนกาญจน์ sg ay แอน รัตนกาญจน์ sg ay 49/358 หมู่ 7  49/358 หมู่ 7  12120 12120 แอน รัตนกาญจน์ sg ay แอน รัตนกาญจน์ sg ay พลอย ศิริยา cf hq พลอย ศิริยา cf hq siriya.jan@dohome.co.th siriya.jan@dohome.co.th 1074571 1074571 5000000.0 5000000.0 https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1741/01_สัญญางานระหว่างทำ-สัญญางาน sw.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1741/01_สัญญางานระหว่างทำ-สัญญางาน sw.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1741/02_ภาพถ่ายหน้างานปัจจุบัน-หน้างานก่อสร้าง sw.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1741/02_ภาพถ่ายหน้างานปัจจุบัน-หน้างานก่อสร้าง sw.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1741/03_ภพ 30 ปีก่อนหน้า-ภพ.30 ปี2569.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1741/03_ภพ 30 ปีก่อนหน้า-ภพ.30 ปี2569.pdf kanchit.pre@dohome.co.th kanchit.pre@dohome.co.th https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1741/04_ภาพเข้าพบลูกค้า-รูปเข้าพบ sw.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1741/04_ภาพเข้าพบลูกค้า-รูปเข้าพบ sw.pdf rattanakan.sni@dohome.co.th rattanakan.sni@dohome.co.th <div class=\"externalclasseeaf4ab66fc1410286ff289b72aa9d10\">สถานะ&#58; ขอเอกสารประกอบกิจการพิจารณา · ผู้บันทึก&#58; พลอย ศิริยา cf hq (siriya.jan@dohome.co.th) · เวลา&#58; 2026-12-15t03&#58;10&#58;36.667z · ความคิดเห็น&#58; ขาดเอกสารประกอบการพิจารณา ดังนี้\n1.ภพ.30เดือน 10/69\n2.ภาพถ่ายหน้าศาล\n3.ผลคัดคดี ที่กรอกข้อมูล และ ทีมขายลงนามเรียบร้อยทั้งหมด\n4.ภาพถ่ายหน้างาน (ขอภาพถ่ายหน้างานที่สอดคล้องกับสัญญางาน และระบุชื่อโครงการของแต่ละงานในภาพถ่าย)</div> <div class=\"externalclasseeaf4ab66fc1410286ff289b72aa9d10\">สถานะ&#58; ขอเอกสารประกอบกิจการพิจารณา · ผู้บันทึก&#58; พลอย ศิริยา cf hq (siriya.jan@dohome.co.th) · เวลา&#58; 2026-12-15t03&#58;10&#58;36.667z · ความคิดเห็น&#58; ขาดเอกสารประกอบการพิจารณา ดังนี้\n1.ภพ.30เดือน 10/69\n2.ภาพถ่ายหน้าศาล\n3.ผลคัดคดี ที่กรอกข้อมูล และ ทีมขายลงนามเรียบร้อยทั้งหมด\n4.ภาพถ่ายหน้างาน (ขอภาพถ่ายหน้างานที่สอดคล้องกับสัญญางาน และระบุชื่อโครงการของแต่ละงานในภาพถ่าย)</div> ขาดเอกสารประกอบการพิจารณา ดังนี้\n1.ภพ.30เดือน 10/69\n2.ภาพถ่ายหน้าศาล\n3.ผลคัดคดี ที่กรอกข้อมูล และ ทีมขายลงนามเรียบร้อยทั้งหมด\n4.ภาพถ่ายหน้างาน (ขอภาพถ่ายหน้างานที่สอดคล้องกับสัญญางาน และระบุชื่อโครงการของแต่ละงานในภาพถ่าย) ขาดเอกสารประกอบการพิจารณา ดังนี้\n1.ภพ.30เดือน 10/69\n2.ภาพถ่ายหน้าศาล\n3.ผลคัดคดี ที่กรอกข้อมูล และ ทีมขายลงนามเรียบร้อยทั้งหมด\n4.ภาพถ่ายหน้างาน (ขอภาพถ่ายหน้างานที่สอดคล้องกับสัญญางาน และระบุชื่อโครงการของแต่ละงานในภาพถ่าย) project sales (ps) project sales (ps) แอน รัตนกาญจน์ sg ay | 2026-11-21t06:07:16.076z\noperator: แอน รัตนกาญจน์ sg ay / rattanakan.sni@dohome.co.th / employee 1074571\napproval route: ทีมขาย-d2-d3-สินเชื่อ / key account / hqoo แอน รัตนกาญจน์ sg ay | 2026-11-21t06:07:16.076z\noperator: แอน รัตนกาญจน์ sg ay / rattanakan.sni@dohome.co.th / employee 1074571\napproval route: ทีมขาย-d2-d3-สินเชื่อ / key account / hqoo https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1741/05_ผลตรวจคดี-แบบฟอร์มตรวจสอบข้อมูลคดี-ค้าส่ง.pdf swd.t2512@gmail.com  การก่อสร้างอาคารที่ไม่ใช่ที่พักอาศัย \nการก่อสร้างอาคาร 1741 item item 2026-12-15t03:10:43z 2026-12-15t03:10:43z 2026-11-21t06:07:02z 2944 928 14.0 14.0 true true บริษัท จํากัด บริษัท จํากัด 0 0 0 0 40 40 1741"
+   "_search": "\"48c3746c-b46e-46c5-ae2c-bc22ac07eccf,30\" บริษัท จํากัด บริษัท จํากัด 102115628 102115628 existing existing key account key account project sales (ps) project sales (ps) ps bma 3 ps bma 3 บริษัท เอสดับบลิว ดีไซน์ แอนด์ คอนสตรัคชั่น จำกัด บริษัท เอสดับบลิว ดีไซน์ แอนด์ คอนสตรัคชั่น จำกัด hqoo hqoo 2026-12-19t04:14:33z 2026-12-19t04:14:33z รอการพิจารณาเบื้องต้น รอการพิจารณาเบื้องต้น คำขอเพิ่มวงเงิน คำขอเพิ่มวงเงิน 3000000 3000000 2000000 2000000 แอน รัตนกาญจน์ sg ay แอน รัตนกาญจน์ sg ay 08/30/2011 17:00:00 08/30/2011 17:00:00 0105554115372 0105554115372 คลองสอง คลองสอง คลองหลวง คลองหลวง ปทุมธานี ปทุมธานี kyc-001741 kyc-001741 021534933 021534933 บริษัท เอสดับบลิว ดีไซน์ แอนด์ คอนสตรัคชั่น จำกัด บริษัท เอสดับบลิว ดีไซน์ แอนด์ คอนสตรัคชั่น จำกัด รับเหมาก่อสร้าง(เพิ่ม) รับเหมาก่อสร้าง(เพิ่ม) นางวราพร หลักคำ นางวราพร หลักคำ กรรมการ กรรมการ 021534933 021534933 30 30 5000000 5000000 60 60 อาคารโรงงานคลอง8 อาคารโรงงานคลอง8 บริษัท ไทยเทอร์โม ไดนามิกส์ จำกัด บริษัท ไทยเทอร์โม ไดนามิกส์ จำกัด 11200000 11200000 02/27/2027 17:00:00 02/27/2027 17:00:00 ไม่มี ไม่มี 38800000 38800000 กำลังดำเนินการ กำลังดำเนินการ 24 ม.3 ต.ลำลูกกา อ.ลำลูกกา จ.ปทุมธานี 24 ม.3 ต.ลำลูกกา อ.ลำลูกกา จ.ปทุมธานี 2027-06-29t17:00:00z 2027-06-29t17:00:00z บริษัท จํากัด บริษัท จํากัด ประเภทธุรกิจ: การก่อสร้างอาคารที่ไม่ใช่ที่พักอาศัย\nลักษณะการซื้อ: เหล็ก ปู และวัสดุอื่นๆทั้วไป\nระยะเวลาดำเนินธุระกิจ: ประมาณ 15 ปี\nผู้บริหารหลัก: นางวราพร หลักคำ\nลักษณะธุระกิจ: ประกอบกิจการรับเหมาก่อสร้าง อาคารพาณิชย์ โรงงาน โกดัง\nลักษณะพฤติกรรมลูกค้า: มีการสั่งซื้อสินค้าอย่างต่อเนื่อง ประเภทธุรกิจ: การก่อสร้างอาคารที่ไม่ใช่ที่พักอาศัย\nลักษณะการซื้อ: เหล็ก ปู และวัสดุอื่นๆทั้วไป\nระยะเวลาดำเนินธุระกิจ: ประมาณ 15 ปี\nผู้บริหารหลัก: นางวราพร หลักคำ\nลักษณะธุระกิจ: ประกอบกิจการรับเหมาก่อสร้าง อาคารพาณิชย์ โรงงาน โกดัง\nลักษณะพฤติกรรมลูกค้า: มีการสั่งซื้อสินค้าอย่างต่อเนื่อง kanchit.pre@dohome.co.th kanchit.pre@dohome.co.th 12/15/2026 03:10:36 12/15/2026 03:10:36 2026-11-21t06:07:02z 11/21/2026 06:07:16 แอน รัตนกาญจน์ sg ay แอน รัตนกาญจน์ sg ay แอน รัตนกาญจน์ sg ay แอน รัตนกาญจน์ sg ay 49/358 หมู่ 7  49/358 หมู่ 7  12120 12120 แอน รัตนกาญจน์ sg ay แอน รัตนกาญจน์ sg ay พลอย ศิริยา cf hq พลอย ศิริยา cf hq siriya.jan@dohome.co.th siriya.jan@dohome.co.th 1074571 1074571 5000000.0 5000000.0 https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1741/01_สัญญางานระหว่างทำ-สัญญางาน sw.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1741/01_สัญญางานระหว่างทำ-สัญญางาน sw.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1741/01_สัญญางานระหว่างทำ-สัญญางานก่อสร้างอาคารโรงงาน1หลัง คลอง8 บจก.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1741/01_สัญญางานระหว่างทำ-สัญญางานก่อสร้างอาคารโรงงาน1หลัง คลอง8 บจก.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1741/02_ภาพถ่ายหน้างานปัจจุบัน-ภาพหน้างานปัจจุบัน หน้างานคลอง 8.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1741/02_ภาพถ่ายหน้างานปัจจุบัน-ภาพหน้างานปัจจุบัน หน้างานคลอง 8.pdf kanchit.pre@dohome.co.th kanchit.pre@dohome.co.th https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1741/04_ภาพเข้าพบลูกค้า-รูปเข้าพบ sw.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1741/04_ภาพเข้าพบลูกค้า-รูปเข้าพบ sw.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1741/02_ภาพถ่ายหน้างานปัจจุบัน-หน้างานก่อสร้าง sw.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1741/02_ภาพถ่ายหน้างานปัจจุบัน-หน้างานก่อสร้าง sw.pdf rattanakan.sni@dohome.co.th rattanakan.sni@dohome.co.th <div class=\"externalclasseeaf4ab66fc1410286ff289b72aa9d10\">สถานะ&#58; ขอเอกสารประกอบกิจการพิจารณา · ผู้บันทึก&#58; พลอย ศิริยา cf hq (siriya.jan@dohome.co.th) · เวลา&#58; 2026-12-15t03&#58;10&#58;36.667z · ความคิดเห็น&#58; ขาดเอกสารประกอบการพิจารณา ดังนี้\n1.ภพ.30เดือน 10/69\n2.ภาพถ่ายหน้าศาล\n3.ผลคัดคดี ที่กรอกข้อมูล และ ทีมขายลงนามเรียบร้อยทั้งหมด\n4.ภาพถ่ายหน้างาน (ขอภาพถ่ายหน้างานที่สอดคล้องกับสัญญางาน และระบุชื่อโครงการของแต่ละงานในภาพถ่าย)</div> <div class=\"externalclasseeaf4ab66fc1410286ff289b72aa9d10\">สถานะ&#58; ขอเอกสารประกอบกิจการพิจารณา · ผู้บันทึก&#58; พลอย ศิริยา cf hq (siriya.jan@dohome.co.th) · เวลา&#58; 2026-12-15t03&#58;10&#58;36.667z · ความคิดเห็น&#58; ขาดเอกสารประกอบการพิจารณา ดังนี้\n1.ภพ.30เดือน 10/69\n2.ภาพถ่ายหน้าศาล\n3.ผลคัดคดี ที่กรอกข้อมูล และ ทีมขายลงนามเรียบร้อยทั้งหมด\n4.ภาพถ่ายหน้างาน (ขอภาพถ่ายหน้างานที่สอดคล้องกับสัญญางาน และระบุชื่อโครงการของแต่ละงานในภาพถ่าย)</div> ขาดเอกสารประกอบการพิจารณา ดังนี้\n1.ภพ.30เดือน 10/69\n2.ภาพถ่ายหน้าศาล\n3.ผลคัดคดี ที่กรอกข้อมูล และ ทีมขายลงนามเรียบร้อยทั้งหมด\n4.ภาพถ่ายหน้างาน (ขอภาพถ่ายหน้างานที่สอดคล้องกับสัญญางาน และระบุชื่อโครงการของแต่ละงานในภาพถ่าย) ขาดเอกสารประกอบการพิจารณา ดังนี้\n1.ภพ.30เดือน 10/69\n2.ภาพถ่ายหน้าศาล\n3.ผลคัดคดี ที่กรอกข้อมูล และ ทีมขายลงนามเรียบร้อยทั้งหมด\n4.ภาพถ่ายหน้างาน (ขอภาพถ่ายหน้างานที่สอดคล้องกับสัญญางาน และระบุชื่อโครงการของแต่ละงานในภาพถ่าย) project sales (ps) project sales (ps) แอน รัตนกาญจน์ sg ay | 2026-11-21t06:07:16.076z\noperator: แอน รัตนกาญจน์ sg ay / rattanakan.sni@dohome.co.th / employee 1074571\napproval route: ทีมขาย-d2-d3-สินเชื่อ / key account / hqoo แอน รัตนกาญจน์ sg ay | 2026-11-21t06:07:16.076z\noperator: แอน รัตนกาญจน์ sg ay / rattanakan.sni@dohome.co.th / employee 1074571\napproval route: ทีมขาย-d2-d3-สินเชื่อ / key account / hqoo https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1741/03_ภพ 30 ปีก่อนหน้า-ภพ.30 ปี2569.pdf swd.t2512@gmail.com  การก่อสร้างอาคารที่ไม่ใช่ที่พักอาศัย \nการก่อสร้างอาคาร 1741 item item 2026-12-19t04:14:43z 2026-12-19t04:14:43z 2026-11-21t06:07:02z 2944 18 30.0 30.0 true true บริษัท จํากัด บริษัท จํากัด 0 0 0 0 40 40 1741"
   },
   {
    "id": 1743,
@@ -179384,8 +179386,8 @@
    "team": "Key Account",
    "distribution": "Wholesales (WS)",
    "branch": "HQOO",
-   "ts": "2026-12-03T03:47:21Z",
-   "status": "ขอเอกสารประกอบกิจการพิจารณา",
+   "ts": "2026-12-19T13:21:47Z",
+   "status": "รอการพิจารณาเบื้องต้น",
    "typeRequest": "คำขอเปิดวงเงินลูกค้าใหม่",
    "limitNum": 1000000.0,
    "limitOther": 0,
@@ -179399,7 +179401,7 @@
    "land": null,
    "contact": "คุณแพรวพรรณ ฟู่เจริญ",
    "_raw": {
-    "@odata.etag": "\"bd7b1ce6-1b3f-4f55-8c6e-a963be637195,12\"",
+    "@odata.etag": "\"bd7b1ce6-1b3f-4f55-8c6e-a963be637195,25\"",
     "Title": "ห้างหุ้นส่วนจำกัด",
     "LinkTitle": "ห้างหุ้นส่วนจำกัด",
     "Customer_id": "104810880",
@@ -179416,10 +179418,10 @@
     "field_6": "ห้างหุ้นส่วนจำกัด เส้นวัสดุ",
     "branch": "HQOO",
     "field_7": "HQOO",
-    "Request TimeStamp": "2026-12-03T03:47:21Z",
-    "field_8": "2026-12-03T03:47:21Z",
-    "Status": "ขอเอกสารประกอบกิจการพิจารณา",
-    "field_9": "ขอเอกสารประกอบกิจการพิจารณา",
+    "Request TimeStamp": "2026-12-19T13:21:47Z",
+    "field_8": "2026-12-19T13:21:47Z",
+    "Status": "รอการพิจารณาเบื้องต้น",
+    "field_9": "รอการพิจารณาเบื้องต้น",
     "Type_Request": "คำขอเปิดวงเงินลูกค้าใหม่",
     "field_11": "คำขอเปิดวงเงินลูกค้าใหม่",
     "limit": "1000000",
@@ -179500,17 +179502,18 @@
     "field_170": "Wholesales (WS)",
     "AdditionalNotes": "เบลล์ วรัญญา SG HQ | 2026-12-03T03:41:37.741Z\nOperator: เบลล์ วรัญญา SG HQ / Waranya.Khe@dohome.co.th / employee 1078481\nApproval route: Wholesales (WS) / Key Account / HQOO",
     "field_171": "เบลล์ วรัญญา SG HQ | 2026-12-03T03:41:37.741Z\nOperator: เบลล์ วรัญญา SG HQ / Waranya.Khe@dohome.co.th / employee 1078481\nApproval route: Wholesales (WS) / Key Account / HQOO",
+    "URL": "https://dohomegroup.sharepoint.com/sites/AC-Accounting/Lists/DemoApp/Attachments/1902/04_กรณีร้านค้าไม่มีงบการเงิน-เอกสารแก้ไขเส้นวัสดุ.pdf",
     "NotificationSent": "senwatsadu@gmail.com",
     "id": "1902",
     "ชนิดเนื้อหา": "Item",
     "ContentType": "Item",
-    "ปรับเปลี่ยนเมื่อ": "2026-12-04T08:31:39Z",
-    "Modified": "2026-12-04T08:31:39Z",
+    "ปรับเปลี่ยนเมื่อ": "2026-12-19T13:21:54Z",
+    "Modified": "2026-12-19T13:21:54Z",
     "Created": "2026-12-03T03:41:38Z",
     "AuthorLookupId": "4339",
-    "EditorLookupId": "4578",
-    "เวอร์ชัน": "12.0",
-    "_UIVersionString": "12.0",
+    "EditorLookupId": "18",
+    "เวอร์ชัน": "25.0",
+    "_UIVersionString": "25.0",
     "สิ่งที่แนบมา": true,
     "Attachments": true,
     "ชื่อเรื่อง": "ห้างหุ้นส่วนจำกัด",
@@ -179523,7 +179526,7 @@
     "AppEditorLookupId": "40",
     "_ID": 1902
    },
-   "_search": "\"bd7b1ce6-1b3f-4f55-8c6e-a963be637195,12\" ห้างหุ้นส่วนจำกัด ห้างหุ้นส่วนจำกัด 104810880 104810880 lead lead key account key account wholesales (ws) wholesales (ws) ws-north ws-north ห้างหุ้นส่วนจำกัด เส้นวัสดุ ห้างหุ้นส่วนจำกัด เส้นวัสดุ hqoo hqoo 2026-12-03t03:47:21z 2026-12-03t03:47:21z ขอเอกสารประกอบกิจการพิจารณา ขอเอกสารประกอบกิจการพิจารณา คำขอเปิดวงเงินลูกค้าใหม่ คำขอเปิดวงเงินลูกค้าใหม่ 1000000 1000000 เบลล์ วรัญญา sg hq เบลล์ วรัญญา sg hq 0503563002202 0503563002202 ป่าแดด ป่าแดด เมืองเชียงใหม่ เมืองเชียงใหม่ เชียงใหม่ เชียงใหม่ kyc-001902 kyc-001902 0864275413 0864275413 ห้างหุ้นส่วนจำกัด เส้นวัสดุ ห้างหุ้นส่วนจำกัด เส้นวัสดุ ร้านค้าช่วง ร้านค้าช่วง คุณแพรวพรรณ ฟู่เจริญ คุณแพรวพรรณ ฟู่เจริญ เจ้าของกิจการ เจ้าของกิจการ 0864275413 0864275413 30 30 30 30 ห้างหุ้นส่วนจำกัด ห้างหุ้นส่วนจำกัด ทำการผลิต อิฐบล็อค ท่อคอนกรีตเสริมเหล็ก เสาคอนกรีตเสริมเหล็ก ลูกค้ามีสามารถทำการสั่งซื้อ เหล็ก วายเมท ปูนผง  แบบเต็มรถเทเลอร์ได้  เครื่องมือช่าง ฮาร์ดแวร์  เพื่อให้มีสภาพคล่องทางการเงินนธุรกิจ และ สามารถ สั่งซื้อสินค้ากับทางดูโฮมเชียงราย ได้เพิ่มมากขึ้น ทำการผลิต อิฐบล็อค ท่อคอนกรีตเสริมเหล็ก เสาคอนกรีตเสริมเหล็ก ลูกค้ามีสามารถทำการสั่งซื้อ เหล็ก วายเมท ปูนผง  แบบเต็มรถเทเลอร์ได้  เครื่องมือช่าง ฮาร์ดแวร์  เพื่อให้มีสภาพคล่องทางการเงินนธุรกิจ และ สามารถ สั่งซื้อสินค้ากับทางดูโฮมเชียงราย ได้เพิ่มมากขึ้น 0996782862 0996782862 pawan.pua@dohome.co.th pawan.pua@dohome.co.th 12/04/2026 08:31:39 12/04/2026 08:31:39 2026-12-03t03:41:38z 12/03/2026 03:41:37 เบลล์ วรัญญา sg hq เบลล์ วรัญญา sg hq เบลล์ วรัญญา sg hq เบลล์ วรัญญา sg hq 125/13 หมู่ที่ 2 ต.ป่าแดด อ.เมืองเชียงใหม่ จ.เชียงใหม่ 125/13 หมู่ที่ 2 ต.ป่าแดด อ.เมืองเชียงใหม่ จ.เชียงใหม่ 50100 50100 เบลล์ วรัญญา sg hq เบลล์ วรัญญา sg hq อ้อน นภิศชนัญญ์ cf hq อ้อน นภิศชนัญญ์ cf hq naphitchanan.su@dohome.co.th naphitchanan.su@dohome.co.th 1078481 1078481 https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1902/01_ภาพถ่ายกิจการ-ภาพถ่ายกิจการ.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1902/01_ภาพถ่ายกิจการ-ภาพถ่ายกิจการ.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1902/02_แผนที่ตั้งภาพเข้าพบลูกค้า-แผนที่ตั้งภาพเข้าพบลูกค้า.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1902/02_แผนที่ตั้งภาพเข้าพบลูกค้า-แผนที่ตั้งภาพเข้าพบลูกค้า.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1902/03_ผลตรวจคดี-ตรวจคดี.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1902/03_ผลตรวจคดี-ตรวจคดี.pdf pawan.pua@dohome.co.th pawan.pua@dohome.co.th https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1902/04_กรณีร้านค้าไม่มีงบการเงิน-เอกสารเส้นวัสดุ.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1902/04_กรณีร้านค้าไม่มีงบการเงิน-เอกสารเส้นวัสดุ.pdf waranya.khe@dohome.co.th waranya.khe@dohome.co.th <div class=\"externalclass7e88a5da95f7482992aca9ef3e060223\">สถานะ&#58; ขอเอกสารประกอบกิจการพิจารณา · ผู้บันทึก&#58; อ้อน นภิศชนัญญ์ cf hq (naphitchanan.su@dohome.co.th) · เวลา&#58; 2026-12-04t08&#58;31&#58;39.054z · ความคิดเห็น&#58; เอกสารแนบมาไม่ชัด ขอเอกสารใหม่\n1.ขอ ภพ.30 ปี69 เดือน ม.ค.-ต.ค.</div> <div class=\"externalclass7e88a5da95f7482992aca9ef3e060223\">สถานะ&#58; ขอเอกสารประกอบกิจการพิจารณา · ผู้บันทึก&#58; อ้อน นภิศชนัญญ์ cf hq (naphitchanan.su@dohome.co.th) · เวลา&#58; 2026-12-04t08&#58;31&#58;39.054z · ความคิดเห็น&#58; เอกสารแนบมาไม่ชัด ขอเอกสารใหม่\n1.ขอ ภพ.30 ปี69 เดือน ม.ค.-ต.ค.</div> เอกสารแนบมาไม่ชัด ขอเอกสารใหม่\n1.ขอ ภพ.30 ปี69 เดือน ม.ค.-ต.ค. เอกสารแนบมาไม่ชัด ขอเอกสารใหม่\n1.ขอ ภพ.30 ปี69 เดือน ม.ค.-ต.ค. wholesales (ws) wholesales (ws) เบลล์ วรัญญา sg hq | 2026-12-03t03:41:37.741z\noperator: เบลล์ วรัญญา sg hq / waranya.khe@dohome.co.th / employee 1078481\napproval route: wholesales (ws) / key account / hqoo เบลล์ วรัญญา sg hq | 2026-12-03t03:41:37.741z\noperator: เบลล์ วรัญญา sg hq / waranya.khe@dohome.co.th / employee 1078481\napproval route: wholesales (ws) / key account / hqoo senwatsadu@gmail.com 1902 item item 2026-12-04t08:31:39z 2026-12-04t08:31:39z 2026-12-03t03:41:38z 4339 4578 12.0 12.0 true true ห้างหุ้นส่วนจำกัด ห้างหุ้นส่วนจำกัด 0 0 0 0 40 40 1902"
+   "_search": "\"bd7b1ce6-1b3f-4f55-8c6e-a963be637195,25\" ห้างหุ้นส่วนจำกัด ห้างหุ้นส่วนจำกัด 104810880 104810880 lead lead key account key account wholesales (ws) wholesales (ws) ws-north ws-north ห้างหุ้นส่วนจำกัด เส้นวัสดุ ห้างหุ้นส่วนจำกัด เส้นวัสดุ hqoo hqoo 2026-12-19t13:21:47z 2026-12-19t13:21:47z รอการพิจารณาเบื้องต้น รอการพิจารณาเบื้องต้น คำขอเปิดวงเงินลูกค้าใหม่ คำขอเปิดวงเงินลูกค้าใหม่ 1000000 1000000 เบลล์ วรัญญา sg hq เบลล์ วรัญญา sg hq 0503563002202 0503563002202 ป่าแดด ป่าแดด เมืองเชียงใหม่ เมืองเชียงใหม่ เชียงใหม่ เชียงใหม่ kyc-001902 kyc-001902 0864275413 0864275413 ห้างหุ้นส่วนจำกัด เส้นวัสดุ ห้างหุ้นส่วนจำกัด เส้นวัสดุ ร้านค้าช่วง ร้านค้าช่วง คุณแพรวพรรณ ฟู่เจริญ คุณแพรวพรรณ ฟู่เจริญ เจ้าของกิจการ เจ้าของกิจการ 0864275413 0864275413 30 30 30 30 ห้างหุ้นส่วนจำกัด ห้างหุ้นส่วนจำกัด ทำการผลิต อิฐบล็อค ท่อคอนกรีตเสริมเหล็ก เสาคอนกรีตเสริมเหล็ก ลูกค้ามีสามารถทำการสั่งซื้อ เหล็ก วายเมท ปูนผง  แบบเต็มรถเทเลอร์ได้  เครื่องมือช่าง ฮาร์ดแวร์  เพื่อให้มีสภาพคล่องทางการเงินนธุรกิจ และ สามารถ สั่งซื้อสินค้ากับทางดูโฮมเชียงราย ได้เพิ่มมากขึ้น ทำการผลิต อิฐบล็อค ท่อคอนกรีตเสริมเหล็ก เสาคอนกรีตเสริมเหล็ก ลูกค้ามีสามารถทำการสั่งซื้อ เหล็ก วายเมท ปูนผง  แบบเต็มรถเทเลอร์ได้  เครื่องมือช่าง ฮาร์ดแวร์  เพื่อให้มีสภาพคล่องทางการเงินนธุรกิจ และ สามารถ สั่งซื้อสินค้ากับทางดูโฮมเชียงราย ได้เพิ่มมากขึ้น 0996782862 0996782862 pawan.pua@dohome.co.th pawan.pua@dohome.co.th 12/04/2026 08:31:39 12/04/2026 08:31:39 2026-12-03t03:41:38z 12/03/2026 03:41:37 เบลล์ วรัญญา sg hq เบลล์ วรัญญา sg hq เบลล์ วรัญญา sg hq เบลล์ วรัญญา sg hq 125/13 หมู่ที่ 2 ต.ป่าแดด อ.เมืองเชียงใหม่ จ.เชียงใหม่ 125/13 หมู่ที่ 2 ต.ป่าแดด อ.เมืองเชียงใหม่ จ.เชียงใหม่ 50100 50100 เบลล์ วรัญญา sg hq เบลล์ วรัญญา sg hq อ้อน นภิศชนัญญ์ cf hq อ้อน นภิศชนัญญ์ cf hq naphitchanan.su@dohome.co.th naphitchanan.su@dohome.co.th 1078481 1078481 https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1902/01_ภาพถ่ายกิจการ-ภาพถ่ายกิจการ.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1902/01_ภาพถ่ายกิจการ-ภาพถ่ายกิจการ.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1902/02_แผนที่ตั้งภาพเข้าพบลูกค้า-แผนที่ตั้งภาพเข้าพบลูกค้า.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1902/02_แผนที่ตั้งภาพเข้าพบลูกค้า-แผนที่ตั้งภาพเข้าพบลูกค้า.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1902/03_ผลตรวจคดี-ตรวจคดี.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1902/03_ผลตรวจคดี-ตรวจคดี.pdf pawan.pua@dohome.co.th pawan.pua@dohome.co.th https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1902/04_กรณีร้านค้าไม่มีงบการเงิน-เอกสารเส้นวัสดุ.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1902/04_กรณีร้านค้าไม่มีงบการเงิน-เอกสารเส้นวัสดุ.pdf waranya.khe@dohome.co.th waranya.khe@dohome.co.th <div class=\"externalclass7e88a5da95f7482992aca9ef3e060223\">สถานะ&#58; ขอเอกสารประกอบกิจการพิจารณา · ผู้บันทึก&#58; อ้อน นภิศชนัญญ์ cf hq (naphitchanan.su@dohome.co.th) · เวลา&#58; 2026-12-04t08&#58;31&#58;39.054z · ความคิดเห็น&#58; เอกสารแนบมาไม่ชัด ขอเอกสารใหม่\n1.ขอ ภพ.30 ปี69 เดือน ม.ค.-ต.ค.</div> <div class=\"externalclass7e88a5da95f7482992aca9ef3e060223\">สถานะ&#58; ขอเอกสารประกอบกิจการพิจารณา · ผู้บันทึก&#58; อ้อน นภิศชนัญญ์ cf hq (naphitchanan.su@dohome.co.th) · เวลา&#58; 2026-12-04t08&#58;31&#58;39.054z · ความคิดเห็น&#58; เอกสารแนบมาไม่ชัด ขอเอกสารใหม่\n1.ขอ ภพ.30 ปี69 เดือน ม.ค.-ต.ค.</div> เอกสารแนบมาไม่ชัด ขอเอกสารใหม่\n1.ขอ ภพ.30 ปี69 เดือน ม.ค.-ต.ค. เอกสารแนบมาไม่ชัด ขอเอกสารใหม่\n1.ขอ ภพ.30 ปี69 เดือน ม.ค.-ต.ค. wholesales (ws) wholesales (ws) เบลล์ วรัญญา sg hq | 2026-12-03t03:41:37.741z\noperator: เบลล์ วรัญญา sg hq / waranya.khe@dohome.co.th / employee 1078481\napproval route: wholesales (ws) / key account / hqoo เบลล์ วรัญญา sg hq | 2026-12-03t03:41:37.741z\noperator: เบลล์ วรัญญา sg hq / waranya.khe@dohome.co.th / employee 1078481\napproval route: wholesales (ws) / key account / hqoo https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/1902/04_กรณีร้านค้าไม่มีงบการเงิน-เอกสารแก้ไขเส้นวัสดุ.pdf senwatsadu@gmail.com 1902 item item 2026-12-19t13:21:54z 2026-12-19t13:21:54z 2026-12-03t03:41:38z 4339 18 25.0 25.0 true true ห้างหุ้นส่วนจำกัด ห้างหุ้นส่วนจำกัด 0 0 0 0 40 40 1902"
   },
   {
    "id": 1903,
@@ -201206,8 +201209,8 @@
    "team": "Key Account",
    "distribution": "Project Sales (PS)",
    "branch": "HQOO",
-   "ts": "2026-12-16T08:30:26Z",
-   "status": "ขอเอกสารประกอบกิจการพิจารณา",
+   "ts": "2026-12-19T03:54:50Z",
+   "status": "รอการพิจารณาเบื้องต้น",
    "typeRequest": "คำขอเพิ่มวงเงิน",
    "limitNum": 3000000.0,
    "limitOther": 5000000.0,
@@ -201221,7 +201224,7 @@
    "land": null,
    "contact": "รัชดาพร ศาลงาม",
    "_raw": {
-    "@odata.etag": "\"74fdca01-fe8d-4edf-a383-ebf9a389ac1c,14\"",
+    "@odata.etag": "\"74fdca01-fe8d-4edf-a383-ebf9a389ac1c,30\"",
     "Title": "ห้างหุ้นส่วนจำกัด",
     "LinkTitle": "ห้างหุ้นส่วนจำกัด",
     "Customer_id": "102625686",
@@ -201238,10 +201241,10 @@
     "field_6": "ห้างหุ้นส่วนจำกัด อลงกรณ์การโยธา",
     "branch": "HQOO",
     "field_7": "HQOO",
-    "Request TimeStamp": "2026-12-16T08:30:26Z",
-    "field_8": "2026-12-16T08:30:26Z",
-    "Status": "ขอเอกสารประกอบกิจการพิจารณา",
-    "field_9": "ขอเอกสารประกอบกิจการพิจารณา",
+    "Request TimeStamp": "2026-12-19T03:54:50Z",
+    "field_8": "2026-12-19T03:54:50Z",
+    "Status": "รอการพิจารณาเบื้องต้น",
+    "field_9": "รอการพิจารณาเบื้องต้น",
     "Type_Request": "คำขอเพิ่มวงเงิน",
     "field_11": "คำขอเพิ่มวงเงิน",
     "limit": "3000000",
@@ -201328,14 +201331,16 @@
     "field_140": 6000000.0,
     "linkPicture": "https://dohomegroup.sharepoint.com/sites/AC-Accounting/Lists/DemoApp/Attachments/2077/01_สัญญางานระหว่างทำ-ก่อสร้างสถานีสูบน้ำพร้อมระบบส่งน้ำและอา.pdf",
     "field_154": "https://dohomegroup.sharepoint.com/sites/AC-Accounting/Lists/DemoApp/Attachments/2077/01_สัญญางานระหว่างทำ-ก่อสร้างสถานีสูบน้ำพร้อมระบบส่งน้ำและอา.pdf",
-    "LinkPictureCustomer": "https://dohomegroup.sharepoint.com/sites/AC-Accounting/Lists/DemoApp/Attachments/2077/02_ภาพถ่ายหน้างานปัจจุบัน-ภาพถ่ายหน้างานสถานีสูบน้ำลำปลายมาศ-อ่างเ.pdf",
-    "field_155": "https://dohomegroup.sharepoint.com/sites/AC-Accounting/Lists/DemoApp/Attachments/2077/02_ภาพถ่ายหน้างานปัจจุบัน-ภาพถ่ายหน้างานสถานีสูบน้ำลำปลายมาศ-อ่างเ.pdf",
-    "Picture2": "https://dohomegroup.sharepoint.com/sites/AC-Accounting/Lists/DemoApp/Attachments/2077/03_ภพ 30 ปีก่อนหน้า-ภพ.30 อลงกรณ์รวมไฟล์.pdf",
-    "field_156": "https://dohomegroup.sharepoint.com/sites/AC-Accounting/Lists/DemoApp/Attachments/2077/03_ภพ 30 ปีก่อนหน้า-ภพ.30 อลงกรณ์รวมไฟล์.pdf",
+    "LinkPictureCustomer": "https://dohomegroup.sharepoint.com/sites/AC-Accounting/Lists/DemoApp/Attachments/2077/01_สัญญางานระหว่างทำ-สัญญาจ้าง 001-2569 งานสถานีสูบน้ำพร้อมระบบส่งน.pdf",
+    "field_155": "https://dohomegroup.sharepoint.com/sites/AC-Accounting/Lists/DemoApp/Attachments/2077/01_สัญญางานระหว่างทำ-สัญญาจ้าง 001-2569 งานสถานีสูบน้ำพร้อมระบบส่งน.pdf",
+    "Picture2": "https://dohomegroup.sharepoint.com/sites/AC-Accounting/Lists/DemoApp/Attachments/2077/02_ภาพถ่ายหน้างานปัจจุบัน-งานัจจุบัน อลงกรณ์.pdf",
+    "field_156": "https://dohomegroup.sharepoint.com/sites/AC-Accounting/Lists/DemoApp/Attachments/2077/02_ภาพถ่ายหน้างานปัจจุบัน-งานัจจุบัน อลงกรณ์.pdf",
     "gm": "kanchit.pre@dohome.co.th",
     "field_159": "kanchit.pre@dohome.co.th",
-    "int_id": "https://dohomegroup.sharepoint.com/sites/AC-Accounting/Lists/DemoApp/Attachments/2077/04_ภาพเข้าพบลูกค้า-รูปเข้าพลลูกค้า.pdf",
-    "field_165": "https://dohomegroup.sharepoint.com/sites/AC-Accounting/Lists/DemoApp/Attachments/2077/04_ภาพเข้าพบลูกค้า-รูปเข้าพลลูกค้า.pdf",
+    "site1": "https://dohomegroup.sharepoint.com/sites/AC-Accounting/Lists/DemoApp/Attachments/2077/04_ภาพเข้าพบลูกค้า-รูปเข้าพลลูกค้า อลงกรณ์.pdf",
+    "field_160": "https://dohomegroup.sharepoint.com/sites/AC-Accounting/Lists/DemoApp/Attachments/2077/04_ภาพเข้าพบลูกค้า-รูปเข้าพลลูกค้า อลงกรณ์.pdf",
+    "int_id": "https://dohomegroup.sharepoint.com/sites/AC-Accounting/Lists/DemoApp/Attachments/2077/02_ภาพถ่ายหน้างานปัจจุบัน-ภาพถ่ายหน้างานสถานีสูบน้ำลำปลายมาศ-อ่างเ.pdf",
+    "field_165": "https://dohomegroup.sharepoint.com/sites/AC-Accounting/Lists/DemoApp/Attachments/2077/02_ภาพถ่ายหน้างานปัจจุบัน-ภาพถ่ายหน้างานสถานีสูบน้ำลำปลายมาศ-อ่างเ.pdf",
     "Approve Edit": "Rattanakan.Sni@dohome.co.th",
     "field_166": "Rattanakan.Sni@dohome.co.th",
     "Approve History": "<div class=\"ExternalClassC11D83759C684ACEB4342BDC686BC0B0\">สถานะ&#58; ขอเอกสารประกอบกิจการพิจารณา · ผู้บันทึก&#58; พลอย ศิริยา CF HQ (Siriya.Jan@dohome.co.th) · เวลา&#58; 2026-12-18T09&#58;18&#58;50.948Z · ความคิดเห็น&#58; ขาดเอกสารประกอบการพิจารณา\n1.สัญญางานระหว่างทำปัจจุบัน</div>",
@@ -201346,7 +201351,7 @@
     "field_170": "Project Sales (PS)",
     "AdditionalNotes": "แอน รัตนกาญจน์ SG AY | 2026-12-16T08:26:20.757Z\nOperator: แอน รัตนกาญจน์ SG AY / Rattanakan.Sni@dohome.co.th / employee 1074571\nApproval route: Project Sales (PS) / Key Account / HQOO",
     "field_171": "แอน รัตนกาญจน์ SG AY | 2026-12-16T08:26:20.757Z\nOperator: แอน รัตนกาญจน์ SG AY / Rattanakan.Sni@dohome.co.th / employee 1074571\nApproval route: Project Sales (PS) / Key Account / HQOO",
-    "URL": "https://dohomegroup.sharepoint.com/sites/AC-Accounting/Lists/DemoApp/Attachments/2077/05_ผลตรวจคดี-แบบฟอร์มตรวจสอบข้อมูลคดี-ค้าส่ง อลงกรณ์กา.pdf",
+    "URL": "https://dohomegroup.sharepoint.com/sites/AC-Accounting/Lists/DemoApp/Attachments/2077/03_ภพ 30 ปีก่อนหน้า-ภพ.30 อลงกรณ์รวมไฟล์.pdf",
     "NotificationSent": "alongkorn3731@gmail.com",
     "TISC_TYPE": "41002 การก่อสร้างอาคารที่ไม่ใช่ที่พักอาศัย",
     "TSIC": "41002",
@@ -201354,13 +201359,13 @@
     "id": "2077",
     "ชนิดเนื้อหา": "Item",
     "ContentType": "Item",
-    "ปรับเปลี่ยนเมื่อ": "2026-12-18T09:19:00Z",
-    "Modified": "2026-12-18T09:19:00Z",
+    "ปรับเปลี่ยนเมื่อ": "2026-12-19T03:55:00Z",
+    "Modified": "2026-12-19T03:55:00Z",
     "Created": "2026-12-16T08:26:13Z",
     "AuthorLookupId": "2944",
-    "EditorLookupId": "928",
-    "เวอร์ชัน": "14.0",
-    "_UIVersionString": "14.0",
+    "EditorLookupId": "18",
+    "เวอร์ชัน": "30.0",
+    "_UIVersionString": "30.0",
     "สิ่งที่แนบมา": true,
     "Attachments": true,
     "ชื่อเรื่อง": "ห้างหุ้นส่วนจำกัด",
@@ -201373,7 +201378,7 @@
     "AppEditorLookupId": "40",
     "_ID": 2077
    },
-   "_search": "\"74fdca01-fe8d-4edf-a383-ebf9a389ac1c,14\" ห้างหุ้นส่วนจำกัด ห้างหุ้นส่วนจำกัด 102625686 102625686 existing existing key account key account project sales (ps) project sales (ps) ps bma 3 ps bma 3 ห้างหุ้นส่วนจำกัด อลงกรณ์การโยธา ห้างหุ้นส่วนจำกัด อลงกรณ์การโยธา hqoo hqoo 2026-12-16t08:30:26z 2026-12-16t08:30:26z ขอเอกสารประกอบกิจการพิจารณา ขอเอกสารประกอบกิจการพิจารณา คำขอเพิ่มวงเงิน คำขอเพิ่มวงเงิน 3000000 3000000 3000000 3000000 แอน รัตนกาญจน์ sg ay แอน รัตนกาญจน์ sg ay 11/05/1995 10:00:00 11/05/1995 10:00:00 0303538003731 0303538003731 สระพระ สระพระ พระทองคำ พระทองคำ นครราชสีมา นครราชสีมา kyc-002077 kyc-002077 0865167664 0865167664 ห้างหุ้นส่วนจำกัด อลงกรณ์การโยธา ห้างหุ้นส่วนจำกัด อลงกรณ์การโยธา รับเหมาก่อสร้าง(เพิ่ม) รับเหมาก่อสร้าง(เพิ่ม) รัชดาพร ศาลงาม รัชดาพร ศาลงาม จัดซื้อ จัดซื้อ 0826609615 0826609615 30 30 5000000 5000000 60 60 ก่อสร้างสถานีสูบนําพร้อมระบบส่งนํ้ำและอาคารประกอบ คก. ผันนําลําชีน้อย อ่างเก็บนําห้วยเสวาย ก่อสร้างสถานีสูบนําพร้อมระบบส่งนํ้ำและอาคารประกอบ คก. ผันนําลําชีน้อย อ่างเก็บนําห้วยเสวาย บริษัท บุรีรัมย์พนาสิทธิ์ จำกัด บริษัท บุรีรัมย์พนาสิทธิ์ จำกัด 627412500 627412500 07/08/2028 10:00:00 07/08/2028 10:00:00 627412500 627412500 กำลังดำเนินการ กำลังดำเนินการ จังหวัดบุรีรัมย์ จังหวัดบุรีรัมย์ 2026-03-27t17:00:00z 2026-03-27t17:00:00z ห้างหุ้นส่วนจำกัด ห้างหุ้นส่วนจำกัด ประเภทธุรกิจ: การก่อสร้างถนนสะพานและอุโมงค์\nลักษณะการซื้อ: คอนกรีต ปูนถุง เหล็กเส้น และวัสดุอื่นๆทั้วไป\nระยะเวลาดำเนินธุระกิจ: ประมาณ 31 ปี\nผู้บริหารหลัก:นายคมกฤษณ์ รุ่งอลงกรณ์\nลักษณะธุระกิจ: ประกอบกิจการรับเหมาก่อสร้างอาคาร อาคารพาณิชย์ อาคารที่พักอาศัย สถานที่ทำการ ถนน สะพาน เขื่อน อุโมงค์ และงานก่อสร้างอย่างอื่นทุกชนิด รวมทั้งรับทำงานโยธาทุกประเภท\nลักษณะพฤติกรรมลูกค้า: มีการสั่งซื้อสินค้าอย่างต่อเนื่อง ประเภทธุรกิจ: การก่อสร้างถนนสะพานและอุโมงค์\nลักษณะการซื้อ: คอนกรีต ปูนถุง เหล็กเส้น และวัสดุอื่นๆทั้วไป\nระยะเวลาดำเนินธุระกิจ: ประมาณ 31 ปี\nผู้บริหารหลัก:นายคมกฤษณ์ รุ่งอลงกรณ์\nลักษณะธุระกิจ: ประกอบกิจการรับเหมาก่อสร้างอาคาร อาคารพาณิชย์ อาคารที่พักอาศัย สถานที่ทำการ ถนน สะพาน เขื่อน อุโมงค์ และงานก่อสร้างอย่างอื่นทุกชนิด รวมทั้งรับทำงานโยธาทุกประเภท\nลักษณะพฤติกรรมลูกค้า: มีการสั่งซื้อสินค้าอย่างต่อเนื่อง 0910509559 0910509559 kanchit.pre@dohome.co.th kanchit.pre@dohome.co.th 12/18/2026 09:18:50 12/18/2026 09:18:50 2026-12-16t08:26:13z 12/16/2026 08:26:20 แอน รัตนกาญจน์ sg ay แอน รัตนกาญจน์ sg ay แอน รัตนกาญจน์ sg ay แอน รัตนกาญจน์ sg ay 550 หมู่ที่ 1  550 หมู่ที่ 1  30220 30220 แอน รัตนกาญจน์ sg ay แอน รัตนกาญจน์ sg ay พลอย ศิริยา cf hq พลอย ศิริยา cf hq siriya.jan@dohome.co.th siriya.jan@dohome.co.th 1074571 1074571 6000000.0 6000000.0 https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/2077/01_สัญญางานระหว่างทำ-ก่อสร้างสถานีสูบน้ำพร้อมระบบส่งน้ำและอา.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/2077/01_สัญญางานระหว่างทำ-ก่อสร้างสถานีสูบน้ำพร้อมระบบส่งน้ำและอา.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/2077/02_ภาพถ่ายหน้างานปัจจุบัน-ภาพถ่ายหน้างานสถานีสูบน้ำลำปลายมาศ-อ่างเ.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/2077/02_ภาพถ่ายหน้างานปัจจุบัน-ภาพถ่ายหน้างานสถานีสูบน้ำลำปลายมาศ-อ่างเ.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/2077/03_ภพ 30 ปีก่อนหน้า-ภพ.30 อลงกรณ์รวมไฟล์.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/2077/03_ภพ 30 ปีก่อนหน้า-ภพ.30 อลงกรณ์รวมไฟล์.pdf kanchit.pre@dohome.co.th kanchit.pre@dohome.co.th https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/2077/04_ภาพเข้าพบลูกค้า-รูปเข้าพลลูกค้า.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/2077/04_ภาพเข้าพบลูกค้า-รูปเข้าพลลูกค้า.pdf rattanakan.sni@dohome.co.th rattanakan.sni@dohome.co.th <div class=\"externalclassc11d83759c684aceb4342bdc686bc0b0\">สถานะ&#58; ขอเอกสารประกอบกิจการพิจารณา · ผู้บันทึก&#58; พลอย ศิริยา cf hq (siriya.jan@dohome.co.th) · เวลา&#58; 2026-12-18t09&#58;18&#58;50.948z · ความคิดเห็น&#58; ขาดเอกสารประกอบการพิจารณา\n1.สัญญางานระหว่างทำปัจจุบัน</div> <div class=\"externalclassc11d83759c684aceb4342bdc686bc0b0\">สถานะ&#58; ขอเอกสารประกอบกิจการพิจารณา · ผู้บันทึก&#58; พลอย ศิริยา cf hq (siriya.jan@dohome.co.th) · เวลา&#58; 2026-12-18t09&#58;18&#58;50.948z · ความคิดเห็น&#58; ขาดเอกสารประกอบการพิจารณา\n1.สัญญางานระหว่างทำปัจจุบัน</div> ขาดเอกสารประกอบการพิจารณา\n1.สัญญางานระหว่างทำปัจจุบัน ขาดเอกสารประกอบการพิจารณา\n1.สัญญางานระหว่างทำปัจจุบัน project sales (ps) project sales (ps) แอน รัตนกาญจน์ sg ay | 2026-12-16t08:26:20.757z\noperator: แอน รัตนกาญจน์ sg ay / rattanakan.sni@dohome.co.th / employee 1074571\napproval route: project sales (ps) / key account / hqoo แอน รัตนกาญจน์ sg ay | 2026-12-16t08:26:20.757z\noperator: แอน รัตนกาญจน์ sg ay / rattanakan.sni@dohome.co.th / employee 1074571\napproval route: project sales (ps) / key account / hqoo https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/2077/05_ผลตรวจคดี-แบบฟอร์มตรวจสอบข้อมูลคดี-ค้าส่ง อลงกรณ์กา.pdf alongkorn3731@gmail.com 41002 การก่อสร้างอาคารที่ไม่ใช่ที่พักอาศัย 41002 ประกอบกิจการรับเหมาก่อสร้างอาคาร อาคารพาณิชย์ อาคารที่พักอาศัย สถานที่ทำการ ถนน สะพาน เขื่อน อุโมงค์ และงานก่อสร้างอย่างอื่นทุกชนิด รวมทั้งรับทำงานโยธาทุกประเภท 2077 item item 2026-12-18t09:19:00z 2026-12-18t09:19:00z 2026-12-16t08:26:13z 2944 928 14.0 14.0 true true ห้างหุ้นส่วนจำกัด ห้างหุ้นส่วนจำกัด 0 0 0 0 40 40 2077"
+   "_search": "\"74fdca01-fe8d-4edf-a383-ebf9a389ac1c,30\" ห้างหุ้นส่วนจำกัด ห้างหุ้นส่วนจำกัด 102625686 102625686 existing existing key account key account project sales (ps) project sales (ps) ps bma 3 ps bma 3 ห้างหุ้นส่วนจำกัด อลงกรณ์การโยธา ห้างหุ้นส่วนจำกัด อลงกรณ์การโยธา hqoo hqoo 2026-12-19t03:54:50z 2026-12-19t03:54:50z รอการพิจารณาเบื้องต้น รอการพิจารณาเบื้องต้น คำขอเพิ่มวงเงิน คำขอเพิ่มวงเงิน 3000000 3000000 3000000 3000000 แอน รัตนกาญจน์ sg ay แอน รัตนกาญจน์ sg ay 11/05/1995 10:00:00 11/05/1995 10:00:00 0303538003731 0303538003731 สระพระ สระพระ พระทองคำ พระทองคำ นครราชสีมา นครราชสีมา kyc-002077 kyc-002077 0865167664 0865167664 ห้างหุ้นส่วนจำกัด อลงกรณ์การโยธา ห้างหุ้นส่วนจำกัด อลงกรณ์การโยธา รับเหมาก่อสร้าง(เพิ่ม) รับเหมาก่อสร้าง(เพิ่ม) รัชดาพร ศาลงาม รัชดาพร ศาลงาม จัดซื้อ จัดซื้อ 0826609615 0826609615 30 30 5000000 5000000 60 60 ก่อสร้างสถานีสูบนําพร้อมระบบส่งนํ้ำและอาคารประกอบ คก. ผันนําลําชีน้อย อ่างเก็บนําห้วยเสวาย ก่อสร้างสถานีสูบนําพร้อมระบบส่งนํ้ำและอาคารประกอบ คก. ผันนําลําชีน้อย อ่างเก็บนําห้วยเสวาย บริษัท บุรีรัมย์พนาสิทธิ์ จำกัด บริษัท บุรีรัมย์พนาสิทธิ์ จำกัด 627412500 627412500 07/08/2028 10:00:00 07/08/2028 10:00:00 627412500 627412500 กำลังดำเนินการ กำลังดำเนินการ จังหวัดบุรีรัมย์ จังหวัดบุรีรัมย์ 2026-03-27t17:00:00z 2026-03-27t17:00:00z ห้างหุ้นส่วนจำกัด ห้างหุ้นส่วนจำกัด ประเภทธุรกิจ: การก่อสร้างถนนสะพานและอุโมงค์\nลักษณะการซื้อ: คอนกรีต ปูนถุง เหล็กเส้น และวัสดุอื่นๆทั้วไป\nระยะเวลาดำเนินธุระกิจ: ประมาณ 31 ปี\nผู้บริหารหลัก:นายคมกฤษณ์ รุ่งอลงกรณ์\nลักษณะธุระกิจ: ประกอบกิจการรับเหมาก่อสร้างอาคาร อาคารพาณิชย์ อาคารที่พักอาศัย สถานที่ทำการ ถนน สะพาน เขื่อน อุโมงค์ และงานก่อสร้างอย่างอื่นทุกชนิด รวมทั้งรับทำงานโยธาทุกประเภท\nลักษณะพฤติกรรมลูกค้า: มีการสั่งซื้อสินค้าอย่างต่อเนื่อง ประเภทธุรกิจ: การก่อสร้างถนนสะพานและอุโมงค์\nลักษณะการซื้อ: คอนกรีต ปูนถุง เหล็กเส้น และวัสดุอื่นๆทั้วไป\nระยะเวลาดำเนินธุระกิจ: ประมาณ 31 ปี\nผู้บริหารหลัก:นายคมกฤษณ์ รุ่งอลงกรณ์\nลักษณะธุระกิจ: ประกอบกิจการรับเหมาก่อสร้างอาคาร อาคารพาณิชย์ อาคารที่พักอาศัย สถานที่ทำการ ถนน สะพาน เขื่อน อุโมงค์ และงานก่อสร้างอย่างอื่นทุกชนิด รวมทั้งรับทำงานโยธาทุกประเภท\nลักษณะพฤติกรรมลูกค้า: มีการสั่งซื้อสินค้าอย่างต่อเนื่อง 0910509559 0910509559 kanchit.pre@dohome.co.th kanchit.pre@dohome.co.th 12/18/2026 09:18:50 12/18/2026 09:18:50 2026-12-16t08:26:13z 12/16/2026 08:26:20 แอน รัตนกาญจน์ sg ay แอน รัตนกาญจน์ sg ay แอน รัตนกาญจน์ sg ay แอน รัตนกาญจน์ sg ay 550 หมู่ที่ 1  550 หมู่ที่ 1  30220 30220 แอน รัตนกาญจน์ sg ay แอน รัตนกาญจน์ sg ay พลอย ศิริยา cf hq พลอย ศิริยา cf hq siriya.jan@dohome.co.th siriya.jan@dohome.co.th 1074571 1074571 6000000.0 6000000.0 https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/2077/01_สัญญางานระหว่างทำ-ก่อสร้างสถานีสูบน้ำพร้อมระบบส่งน้ำและอา.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/2077/01_สัญญางานระหว่างทำ-ก่อสร้างสถานีสูบน้ำพร้อมระบบส่งน้ำและอา.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/2077/01_สัญญางานระหว่างทำ-สัญญาจ้าง 001-2569 งานสถานีสูบน้ำพร้อมระบบส่งน.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/2077/01_สัญญางานระหว่างทำ-สัญญาจ้าง 001-2569 งานสถานีสูบน้ำพร้อมระบบส่งน.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/2077/02_ภาพถ่ายหน้างานปัจจุบัน-งานัจจุบัน อลงกรณ์.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/2077/02_ภาพถ่ายหน้างานปัจจุบัน-งานัจจุบัน อลงกรณ์.pdf kanchit.pre@dohome.co.th kanchit.pre@dohome.co.th https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/2077/04_ภาพเข้าพบลูกค้า-รูปเข้าพลลูกค้า อลงกรณ์.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/2077/04_ภาพเข้าพบลูกค้า-รูปเข้าพลลูกค้า อลงกรณ์.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/2077/02_ภาพถ่ายหน้างานปัจจุบัน-ภาพถ่ายหน้างานสถานีสูบน้ำลำปลายมาศ-อ่างเ.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/2077/02_ภาพถ่ายหน้างานปัจจุบัน-ภาพถ่ายหน้างานสถานีสูบน้ำลำปลายมาศ-อ่างเ.pdf rattanakan.sni@dohome.co.th rattanakan.sni@dohome.co.th <div class=\"externalclassc11d83759c684aceb4342bdc686bc0b0\">สถานะ&#58; ขอเอกสารประกอบกิจการพิจารณา · ผู้บันทึก&#58; พลอย ศิริยา cf hq (siriya.jan@dohome.co.th) · เวลา&#58; 2026-12-18t09&#58;18&#58;50.948z · ความคิดเห็น&#58; ขาดเอกสารประกอบการพิจารณา\n1.สัญญางานระหว่างทำปัจจุบัน</div> <div class=\"externalclassc11d83759c684aceb4342bdc686bc0b0\">สถานะ&#58; ขอเอกสารประกอบกิจการพิจารณา · ผู้บันทึก&#58; พลอย ศิริยา cf hq (siriya.jan@dohome.co.th) · เวลา&#58; 2026-12-18t09&#58;18&#58;50.948z · ความคิดเห็น&#58; ขาดเอกสารประกอบการพิจารณา\n1.สัญญางานระหว่างทำปัจจุบัน</div> ขาดเอกสารประกอบการพิจารณา\n1.สัญญางานระหว่างทำปัจจุบัน ขาดเอกสารประกอบการพิจารณา\n1.สัญญางานระหว่างทำปัจจุบัน project sales (ps) project sales (ps) แอน รัตนกาญจน์ sg ay | 2026-12-16t08:26:20.757z\noperator: แอน รัตนกาญจน์ sg ay / rattanakan.sni@dohome.co.th / employee 1074571\napproval route: project sales (ps) / key account / hqoo แอน รัตนกาญจน์ sg ay | 2026-12-16t08:26:20.757z\noperator: แอน รัตนกาญจน์ sg ay / rattanakan.sni@dohome.co.th / employee 1074571\napproval route: project sales (ps) / key account / hqoo https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/2077/03_ภพ 30 ปีก่อนหน้า-ภพ.30 อลงกรณ์รวมไฟล์.pdf alongkorn3731@gmail.com 41002 การก่อสร้างอาคารที่ไม่ใช่ที่พักอาศัย 41002 ประกอบกิจการรับเหมาก่อสร้างอาคาร อาคารพาณิชย์ อาคารที่พักอาศัย สถานที่ทำการ ถนน สะพาน เขื่อน อุโมงค์ และงานก่อสร้างอย่างอื่นทุกชนิด รวมทั้งรับทำงานโยธาทุกประเภท 2077 item item 2026-12-19t03:55:00z 2026-12-19t03:55:00z 2026-12-16t08:26:13z 2944 18 30.0 30.0 true true ห้างหุ้นส่วนจำกัด ห้างหุ้นส่วนจำกัด 0 0 0 0 40 40 2077"
   },
   {
    "id": 2079,
@@ -204558,6 +204563,352 @@
     "_ID": 2101
    },
    "_search": "\"25f3d7fd-c917-4423-8ba4-8c1cd58ba7c5,9\" หน่วยงานราชการ หน่วยงานราชการ 100942083 100942083 lead lead store operation store operation โรงเรียนวัดสันทราย โรงเรียนวัดสันทราย cmoo cmoo 2026-12-19t01:46:46z 2026-12-19t01:46:46z รอการพิจารณาเบื้องต้น รอการพิจารณาเบื้องต้น คำขอเปิดวงเงินลูกค้าใหม่ คำขอเปิดวงเงินลูกค้าใหม่ 100000 100000 แจ๊ค จีรศักดิ์ d2 cm แจ๊ค จีรศักดิ์ d2 cm 0994000459068 0994000459068 บ้านธิ บ้านธิ บ้านธิ บ้านธิ ลำพูน ลำพูน kyc-002101 kyc-002101 053501139 053501139 โรงเรียนวัดสันทราย โรงเรียนวัดสันทราย หน่วยงานราชการ หน่วยงานราชการ นางเจนจิรา  วงค์วัฒนานุกุล นางเจนจิรา  วงค์วัฒนานุกุล ผู้อำนวยการโรงเรียน ผู้อำนวยการโรงเรียน 0918570773 0918570773 30 30 30 30 หน่วยงานราชการ หน่วยงานราชการ โรงเรียนวัดสันทราย อ.บ้านธิ จ.ลำพูน (สังกัด สพป.ลำพูน เขต 1) ข้อมูลประวัติที่สืบค้นได้มีจุดเริ่มต้นเชื่อมโยงกับการแยกหน่วยสอนจากโรงเรียนวัดบ้านธิ ขณะที่ในพื้นที่ อ.สันทราย จ.เชียงใหม่ มักเรียกกันว่า โรงเรียนวัดสันทรายมูล (มงคลวิทยา) ก่อตั้งเมื่อวันที่ 19 พฤษภาคม พ.ศ. 2454 โดยพระครูมงคลคุณาทร เปิดสอนตั้งแต่ระดับอนุบาลถึงประถมศึกษาปีที่ 6  โรงเรียนวัดสันทราย อ.บ้านธิ จ.ลำพูน (สังกัด สพป.ลำพูน เขต 1) ข้อมูลประวัติที่สืบค้นได้มีจุดเริ่มต้นเชื่อมโยงกับการแยกหน่วยสอนจากโรงเรียนวัดบ้านธิ ขณะที่ในพื้นที่ อ.สันทราย จ.เชียงใหม่ มักเรียกกันว่า โรงเรียนวัดสันทรายมูล (มงคลวิทยา) ก่อตั้งเมื่อวันที่ 19 พฤษภาคม พ.ศ. 2454 โดยพระครูมงคลคุณาทร เปิดสอนตั้งแต่ระดับอนุบาลถึงประถมศึกษาปีที่ 6  gm-cm@dohome.co.th gm-cm@dohome.co.th 0910729831 0910729831 gm-cm@dohome.co.th gm-cm@dohome.co.th 2026-12-19t01:25:46z 12/19/2026 01:25:33 แจ๊ค จีรศักดิ์ d2 cm แจ๊ค จีรศักดิ์ d2 cm แจ๊ค จีรศักดิ์ d2 cm แจ๊ค จีรศักดิ์ d2 cm 102หมู่5 102หมู่5 51180 51180 แจ๊ค จีรศักดิ์ d2 cm แจ๊ค จีรศักดิ์ d2 cm 1037636 1037636 https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/2101/01_สำเนาชุดเปิดเครดิต-โรงเรียนวัดสันทราย.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/2101/01_สำเนาชุดเปิดเครดิต-โรงเรียนวัดสันทราย.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/2101/02_หนังสือแจ้งขอเปิดวงเงิน-โรงเรียนวัดสันทราย.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/2101/02_หนังสือแจ้งขอเปิดวงเงิน-โรงเรียนวัดสันทราย.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/2101/03_แผนที่ตั้ง-แผนที่โรงเรียนวัดสันทราย.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/2101/03_แผนที่ตั้ง-แผนที่โรงเรียนวัดสันทราย.pdf gm-cm@dohome.co.th gm-cm@dohome.co.th d2-cm@dohome.co.th d2-cm@dohome.co.th ทีมขาย-d2-d3-สินเชื่อ ทีมขาย-d2-d3-สินเชื่อ english name: -\nแจ๊ค จีรศักดิ์ d2 cm | 2026-12-19t01:25:33.426z\noperator: แจ๊ค จีรศักดิ์ d2 cm / d2-cm@dohome.co.th / employee 1037636\napproval route: ทีมขาย-d2-d3-สินเชื่อ / store operation / cmoo english name: -\nแจ๊ค จีรศักดิ์ d2 cm | 2026-12-19t01:25:33.426z\noperator: แจ๊ค จีรศักดิ์ d2 cm / d2-cm@dohome.co.th / employee 1037636\napproval route: ทีมขาย-d2-d3-สินเชื่อ / store operation / cmoo watsansaischool@gmail.com 2101 item item 2026-12-19t01:46:50z 2026-12-19t01:46:50z 2026-12-19t01:25:46z 295 18 9.0 9.0 true true หน่วยงานราชการ หน่วยงานราชการ 0 0 0 0 40 40 2101"
+  },
+  {
+   "id": 2102,
+   "title": "บริษัท จํากัด",
+   "customerId": "103001435",
+   "customerName": "บริษัท วีเซอร์คิท เอ็นจิเนียริ่ง  จำกัด",
+   "type1": "Existing",
+   "team": "Store Operation",
+   "distribution": null,
+   "branch": "BPOO",
+   "ts": "2026-12-19T05:13:01Z",
+   "status": "รอการพิจารณาเบื้องต้น",
+   "typeRequest": "คำขอเพิ่มวงเงิน",
+   "limitNum": 5000000.0,
+   "limitOther": 0,
+   "owner": "แอน นภัสนันท์ SG BP",
+   "province": "กรุงเทพมหานคร",
+   "district": "สายไหม",
+   "businessType": "รับเหมาก่อสร้าง(เพิ่ม)",
+   "income": null,
+   "credit1": "30",
+   "credit2": "30",
+   "land": null,
+   "contact": "คุณวิลาวรรณ",
+   "_raw": {
+    "@odata.etag": "\"a9acea9a-cf3a-47e5-8369-d4e941709270,13\"",
+    "Title": "บริษัท จํากัด",
+    "LinkTitle": "บริษัท จํากัด",
+    "Customer_id": "103001435",
+    "field_0": "103001435",
+    "Type1": "Existing",
+    "field_2": "Existing",
+    "type_teams": "Store Operation",
+    "field_3": "Store Operation",
+    "Customer Name": "บริษัท วีเซอร์คิท เอ็นจิเนียริ่ง  จำกัด",
+    "field_6": "บริษัท วีเซอร์คิท เอ็นจิเนียริ่ง  จำกัด",
+    "branch": "BPOO",
+    "field_7": "BPOO",
+    "Request TimeStamp": "2026-12-19T05:13:01Z",
+    "field_8": "2026-12-19T05:13:01Z",
+    "Status": "รอการพิจารณาเบื้องต้น",
+    "field_9": "รอการพิจารณาเบื้องต้น",
+    "Type_Request": "คำขอเพิ่มวงเงิน",
+    "field_11": "คำขอเพิ่มวงเงิน",
+    "limit": "5000000",
+    "field_12": "5000000",
+    "1CreditApprove": "1500000",
+    "field_15": "1500000",
+    "Owner": "แอน นภัสนันท์ SG BP",
+    "field_16": "แอน นภัสนันท์ SG BP",
+    "Data": "08/04/2016 17:00:00",
+    "field_17": "08/04/2016 17:00:00",
+    "registration_number": "0105559121699",
+    "field_18": "0105559121699",
+    "county": "สายไหม",
+    "field_20": "สายไหม",
+    "district": "สายไหม",
+    "field_21": "สายไหม",
+    "province": "กรุงเทพมหานคร",
+    "field_22": "กรุงเทพมหานคร",
+    "post_office": "KYC-002102",
+    "field_23": "KYC-002102",
+    "telephone": "0873436441",
+    "field_24": "0873436441",
+    "Registered_Name": "บริษัท วีเซอร์คิท เอ็นจิเนียริ่ง  จำกัด",
+    "field_25": "บริษัท วีเซอร์คิท เอ็นจิเนียริ่ง  จำกัด",
+    "business_type": "รับเหมาก่อสร้าง(เพิ่ม)",
+    "field_26": "รับเหมาก่อสร้าง(เพิ่ม)",
+    "contact_name": "คุณวิลาวรรณ",
+    "field_28": "คุณวิลาวรรณ",
+    "position": "ผู้บริหาร",
+    "field_29": "ผู้บริหาร",
+    "contact_number": "0873436441",
+    "field_30": "0873436441",
+    "credit_semester1": "30",
+    "field_32": "30",
+    "credit_semester2": "30",
+    "field_36": "30",
+    "past_project": "งระบบระบายน้ำสนามฟุตบอลชลบุรีสเตเดียม / โครงการก่อสร้างลานฝึกคอโครงการปรับปรุนกรีตและถนนคอนกรีตพร้อมไฟส่องสว่างและระบบระบายน้ำ",
+    "field_55": "งระบบระบายน้ำสนามฟุตบอลชลบุรีสเตเดียม / โครงการก่อสร้างลานฝึกคอโครงการปรับปรุนกรีตและถนนคอนกรีตพร้อมไฟส่องสว่างและระบบระบายน้ำ",
+    "employer": "องค์การบริหารส่วนจังหวัดชลบุรี / กองบัญชาการตำรวจนครบาล",
+    "field_56": "องค์การบริหารส่วนจังหวัดชลบุรี / กองบัญชาการตำรวจนครบาล",
+    "work_value1": "37294000",
+    "field_57": "37294000",
+    "delivery_deadline": "01/01/2027 17:00:00",
+    "field_59": "01/01/2027 17:00:00",
+    "transfer_of_ownership": "ไม่มี",
+    "field_60": "ไม่มี",
+    "work_value2": "34040000",
+    "field_62": "34040000",
+    "status2_2": "กำลังดำเนินการ",
+    "field_63": "กำลังดำเนินการ",
+    "project_location1": "องค์การบริหารส่วนจังหวัดชลบุรี ",
+    "field_64": "องค์การบริหารส่วนจังหวัดชลบุรี ",
+    "start_of_construction1": "2026-08-05T17:00:00Z",
+    "field_65": "2026-08-05T17:00:00Z",
+    "future_project": "โครงการก่อสร้างอาคารอเนกประสงค์ศูนย์สุขภาพชุมชน",
+    "field_66": "โครงการก่อสร้างอาคารอเนกประสงค์ศูนย์สุขภาพชุมชน",
+    "status3_3": "กำลังดำเนินการ",
+    "field_68": "กำลังดำเนินการ",
+    "company_ordered": "บริษัท จํากัด",
+    "field_72": "บริษัท จํากัด",
+    "Executive_history": "ชื่อนิติบุคคล : บริษัท วีเซอร์คิท เอ็นจิเนียริ่ง จำกัด\nเลขทะเบียนนิติบุคคล : 0105559121699\nข้อมูลนิติบุคคล ประเภทนิติบุคคล\nวันที่จดทะเบียนจัดตั้ง 5 ส.ค. 2559\nทุนจดทะเบียน3,000,000.00 บาท\nเลขทะเบียนเดิม\nที่ตั้งสำนักงานแห่งใหญ่\n188/57 ถนนสายไหม แขวงสายไหม เขตสายไหม กรุงเทพมหานคร\n    จากประสบการณ์ในการทำงานด้านวิศวกรรมเป็นระยะเวลากว่า 7 ปี จนได้พัฒนามาเป็น  บริษัท วีเซอร์คิท เอ็นจิเนียริ่ง จำกัด โดยก่อตั้งขึ้น เมื่อวันที่ 5 สิงหาคม 2559  ด้วยทุนจดทะเบียน 3 ล้านบาท ซึ่งมีวัตถุประสงค์ ในการดำเนินธุรกิจเกี่ยวกับงานติดตั้งระบบไฟฟ้า สื่อสาร เครื่องปรับอากาศ และงานระบบสุขาภิบาล ให้กับโรงงาน อาคารสำนักงาน คอนโดที่พักอาศัย ตลอดจนสถานีรถไฟฟ้า และโครงการก่อสร้างขนาดใหญ่  รวมไปถึงงานการก่อสร้างอาคารที่ไม่ใช่ที่พักอาศัย\n    ต่อมา บริษัท วีเซอร์คิท เอ็นจิเนียริ่ง จำกัด ได้ตระหนักถึงความสำคัญ ในการพัฒนาธุรกิจ จึงมีการขยายขอบเขตการดำเนินธุรกิจ โดยในปี 2561 ได้มีการก่อตั้งแผนกก่อสร้าง เพื่อให้บริษัทสามารถรับงานในส่วนของงานโยธา เช่น งานก่อสร้างอาคาร งานก่อสร้างบ่อพักสายไฟ(Manhole) และงานขุด เจาะวางท่อใต้ดิน(Horizontal Directional Drilling : HDD)\n    ตลอดระยะเวลาที่ผ่านมา บริษัทดำเนินธุรกิจด้วยความมุ่งมั่นใน การจัดหาสินค้าที่มีคุณภาพและให้บริการที่ดีที่สุด เพื่อให้ลูกค้าได้รับความ พึงพอใจ ทางบริษัทจึงได้มีการพัฒนาอย่างต่อเนื่อง เพื่อสรรหาเทคโนโลยี ใหม่ๆ มาประยุกต์ใช้ในการทำงานให้สามารถตอบสนองความต้องการของ ลูกค้าให้ทันต่อสภาวะการเปลี่ยนแปลงอยู่ตลอดเวลา นอกจากนั้น บริษัทฯ ยังให้ความสำคัญกับบุคลากรของบริษัท โดยมีการทำงานเป็นทีม มีกระบวนการเรียนรู้ที่ให้พนักงานทุกระดับมีส่วนร่วม ซึ่งสามารถนำความรู้มาพัฒนา และปรับปรุงประสิทธิภาพการทำงานให้มากยิ่งขึ้น\n",
+    "field_81": "ชื่อนิติบุคคล : บริษัท วีเซอร์คิท เอ็นจิเนียริ่ง จำกัด\nเลขทะเบียนนิติบุคคล : 0105559121699\nข้อมูลนิติบุคคล ประเภทนิติบุคคล\nวันที่จดทะเบียนจัดตั้ง 5 ส.ค. 2559\nทุนจดทะเบียน3,000,000.00 บาท\nเลขทะเบียนเดิม\nที่ตั้งสำนักงานแห่งใหญ่\n188/57 ถนนสายไหม แขวงสายไหม เขตสายไหม กรุงเทพมหานคร\n    จากประสบการณ์ในการทำงานด้านวิศวกรรมเป็นระยะเวลากว่า 7 ปี จนได้พัฒนามาเป็น  บริษัท วีเซอร์คิท เอ็นจิเนียริ่ง จำกัด โดยก่อตั้งขึ้น เมื่อวันที่ 5 สิงหาคม 2559  ด้วยทุนจดทะเบียน 3 ล้านบาท ซึ่งมีวัตถุประสงค์ ในการดำเนินธุรกิจเกี่ยวกับงานติดตั้งระบบไฟฟ้า สื่อสาร เครื่องปรับอากาศ และงานระบบสุขาภิบาล ให้กับโรงงาน อาคารสำนักงาน คอนโดที่พักอาศัย ตลอดจนสถานีรถไฟฟ้า และโครงการก่อสร้างขนาดใหญ่  รวมไปถึงงานการก่อสร้างอาคารที่ไม่ใช่ที่พักอาศัย\n    ต่อมา บริษัท วีเซอร์คิท เอ็นจิเนียริ่ง จำกัด ได้ตระหนักถึงความสำคัญ ในการพัฒนาธุรกิจ จึงมีการขยายขอบเขตการดำเนินธุรกิจ โดยในปี 2561 ได้มีการก่อตั้งแผนกก่อสร้าง เพื่อให้บริษัทสามารถรับงานในส่วนของงานโยธา เช่น งานก่อสร้างอาคาร งานก่อสร้างบ่อพักสายไฟ(Manhole) และงานขุด เจาะวางท่อใต้ดิน(Horizontal Directional Drilling : HDD)\n    ตลอดระยะเวลาที่ผ่านมา บริษัทดำเนินธุรกิจด้วยความมุ่งมั่นใน การจัดหาสินค้าที่มีคุณภาพและให้บริการที่ดีที่สุด เพื่อให้ลูกค้าได้รับความ พึงพอใจ ทางบริษัทจึงได้มีการพัฒนาอย่างต่อเนื่อง เพื่อสรรหาเทคโนโลยี ใหม่ๆ มาประยุกต์ใช้ในการทำงานให้สามารถตอบสนองความต้องการของ ลูกค้าให้ทันต่อสภาวะการเปลี่ยนแปลงอยู่ตลอดเวลา นอกจากนั้น บริษัทฯ ยังให้ความสำคัญกับบุคลากรของบริษัท โดยมีการทำงานเป็นทีม มีกระบวนการเรียนรู้ที่ให้พนักงานทุกระดับมีส่วนร่วม ซึ่งสามารถนำความรู้มาพัฒนา และปรับปรุงประสิทธิภาพการทำงานให้มากยิ่งขึ้น\n",
+    "sale_representative": "Napasnan.Par@dohome.co.th",
+    "field_82": "Napasnan.Par@dohome.co.th",
+    "branch_manager": "GM-BP@dohome.co.th",
+    "field_89": "GM-BP@dohome.co.th",
+    "สร้างเมื่อ": "2026-12-19T05:10:05Z",
+    "field_98": "12/19/2026 05:09:51",
+    "ปรับเปลี่ยนโดย": "แอน นภัสนันท์ SG BP",
+    "field_99": "แอน นภัสนันท์ SG BP",
+    "สร้างโดย": "แอน นภัสนันท์ SG BP",
+    "field_100": "แอน นภัสนันท์ SG BP",
+    "Address": "188/57 ถนนสายไหม แขวงสายไหม เขตสายไหม กรุงเทพมหานคร",
+    "field_103": "188/57 ถนนสายไหม แขวงสายไหม เขตสายไหม กรุงเทพมหานคร",
+    "Postcode": "10220",
+    "field_106": "10220",
+    "CreateDocument": "แอน นภัสนันท์ SG BP",
+    "field_112": "แอน นภัสนันท์ SG BP",
+    "NumberCreateDocument": "1078352",
+    "field_118": "1078352",
+    "1presentaddmonney": 6500000.0,
+    "field_140": 6500000.0,
+    "linkPicture": "https://dohomegroup.sharepoint.com/sites/AC-Accounting/Lists/DemoApp/Attachments/2102/01_สัญญางานระหว่างทำ-สัญญาจ้างโครงการปรับปรุงระบบระบายน้ำสนา.pdf",
+    "field_154": "https://dohomegroup.sharepoint.com/sites/AC-Accounting/Lists/DemoApp/Attachments/2102/01_สัญญางานระหว่างทำ-สัญญาจ้างโครงการปรับปรุงระบบระบายน้ำสนา.pdf",
+    "LinkPictureCustomer": "https://dohomegroup.sharepoint.com/sites/AC-Accounting/Lists/DemoApp/Attachments/2102/02_ภาพถ่ายหน้างานปัจจุบัน-รูปภาพโครงการปรับปรุงระบบระบายน้ำสนามฟุตบอลชลบุรีสเตเดียม.pdf",
+    "field_155": "https://dohomegroup.sharepoint.com/sites/AC-Accounting/Lists/DemoApp/Attachments/2102/02_ภาพถ่ายหน้างานปัจจุบัน-รูปภาพโครงการปรับปรุงระบบระบายน้ำสนามฟุตบอลชลบุรีสเตเดียม.pdf",
+    "Picture2": "https://dohomegroup.sharepoint.com/sites/AC-Accounting/Lists/DemoApp/Attachments/2102/03_ภพ 30 ปีก่อนหน้า-ภพ30.pdf",
+    "field_156": "https://dohomegroup.sharepoint.com/sites/AC-Accounting/Lists/DemoApp/Attachments/2102/03_ภพ 30 ปีก่อนหน้า-ภพ30.pdf",
+    "d3": "d3-bp@dohome.co.th",
+    "field_158": "d3-bp@dohome.co.th",
+    "int_id": "https://dohomegroup.sharepoint.com/sites/AC-Accounting/Lists/DemoApp/Attachments/2102/04_ภาพเข้าพบลูกค้า-แผนที่และรูปถ่ายกับลูกค้าบริษัท วีเซอร์คิท เอ็นจิเนียริ่ง จำกัด.pdf",
+    "field_165": "https://dohomegroup.sharepoint.com/sites/AC-Accounting/Lists/DemoApp/Attachments/2102/04_ภาพเข้าพบลูกค้า-แผนที่และรูปถ่ายกับลูกค้าบริษัท วีเซอร์คิท เอ็นจิเนียริ่ง จำกัด.pdf",
+    "Approve Edit": "Napasnan.Par@dohome.co.th",
+    "field_166": "Napasnan.Par@dohome.co.th",
+    "Group": "ทีมขาย-D2-D3-สินเชื่อ",
+    "field_170": "ทีมขาย-D2-D3-สินเชื่อ",
+    "AdditionalNotes": "English name: WE CIRCUIT ENGINEERING COMPANY LIMITED\nFuture project status: กำลังดำเนินการ\nแอน นภัสนันท์ SG BP | 2026-12-19T05:09:51.576Z\nOperator: แอน นภัสนันท์ SG BP / Napasnan.Par@dohome.co.th / employee 1078352\nApproval route: ทีมขาย-D2-D3-สินเชื่อ / Store Operation / BPOO",
+    "field_171": "English name: WE CIRCUIT ENGINEERING COMPANY LIMITED\nFuture project status: กำลังดำเนินการ\nแอน นภัสนันท์ SG BP | 2026-12-19T05:09:51.576Z\nOperator: แอน นภัสนันท์ SG BP / Napasnan.Par@dohome.co.th / employee 1078352\nApproval route: ทีมขาย-D2-D3-สินเชื่อ / Store Operation / BPOO",
+    "URL": "https://dohomegroup.sharepoint.com/sites/AC-Accounting/Lists/DemoApp/Attachments/2102/05_ผลตรวจคดี-ผลตรวจเช็คคดี_บจก วีเซอร์คิท.pdf",
+    "NotificationSent": "wecircuit@gmail.com",
+    "TISC_TYPE": "การก่อสร้างอาคารที่ไม่ใช่ที่พักอาศัย",
+    "TSIC": "41002",
+    "TSIC_DBD": "การก่อสร้างอาคารที่ไม่ใช่ที่พักอาศัย",
+    "id": "2102",
+    "ชนิดเนื้อหา": "Item",
+    "ContentType": "Item",
+    "ปรับเปลี่ยนเมื่อ": "2026-12-19T05:13:09Z",
+    "Modified": "2026-12-19T05:13:09Z",
+    "Created": "2026-12-19T05:10:05Z",
+    "AuthorLookupId": "4332",
+    "EditorLookupId": "18",
+    "เวอร์ชัน": "13.0",
+    "_UIVersionString": "13.0",
+    "สิ่งที่แนบมา": true,
+    "Attachments": true,
+    "ชื่อเรื่อง": "บริษัท จํากัด",
+    "LinkTitleNoMenu": "บริษัท จํากัด",
+    "จำนวนรายการย่อย": "0",
+    "ItemChildCount": "0",
+    "จำนวนโฟลเดอร์ย่อย": "0",
+    "FolderChildCount": "0",
+    "AppAuthorLookupId": "40",
+    "AppEditorLookupId": "40",
+    "_ID": 2102
+   },
+   "_search": "\"a9acea9a-cf3a-47e5-8369-d4e941709270,13\" บริษัท จํากัด บริษัท จํากัด 103001435 103001435 existing existing store operation store operation บริษัท วีเซอร์คิท เอ็นจิเนียริ่ง  จำกัด บริษัท วีเซอร์คิท เอ็นจิเนียริ่ง  จำกัด bpoo bpoo 2026-12-19t05:13:01z 2026-12-19t05:13:01z รอการพิจารณาเบื้องต้น รอการพิจารณาเบื้องต้น คำขอเพิ่มวงเงิน คำขอเพิ่มวงเงิน 5000000 5000000 1500000 1500000 แอน นภัสนันท์ sg bp แอน นภัสนันท์ sg bp 08/04/2016 17:00:00 08/04/2016 17:00:00 0105559121699 0105559121699 สายไหม สายไหม สายไหม สายไหม กรุงเทพมหานคร กรุงเทพมหานคร kyc-002102 kyc-002102 0873436441 0873436441 บริษัท วีเซอร์คิท เอ็นจิเนียริ่ง  จำกัด บริษัท วีเซอร์คิท เอ็นจิเนียริ่ง  จำกัด รับเหมาก่อสร้าง(เพิ่ม) รับเหมาก่อสร้าง(เพิ่ม) คุณวิลาวรรณ คุณวิลาวรรณ ผู้บริหาร ผู้บริหาร 0873436441 0873436441 30 30 30 30 งระบบระบายน้ำสนามฟุตบอลชลบุรีสเตเดียม / โครงการก่อสร้างลานฝึกคอโครงการปรับปรุนกรีตและถนนคอนกรีตพร้อมไฟส่องสว่างและระบบระบายน้ำ งระบบระบายน้ำสนามฟุตบอลชลบุรีสเตเดียม / โครงการก่อสร้างลานฝึกคอโครงการปรับปรุนกรีตและถนนคอนกรีตพร้อมไฟส่องสว่างและระบบระบายน้ำ องค์การบริหารส่วนจังหวัดชลบุรี / กองบัญชาการตำรวจนครบาล องค์การบริหารส่วนจังหวัดชลบุรี / กองบัญชาการตำรวจนครบาล 37294000 37294000 01/01/2027 17:00:00 01/01/2027 17:00:00 ไม่มี ไม่มี 34040000 34040000 กำลังดำเนินการ กำลังดำเนินการ องค์การบริหารส่วนจังหวัดชลบุรี  องค์การบริหารส่วนจังหวัดชลบุรี  2026-08-05t17:00:00z 2026-08-05t17:00:00z โครงการก่อสร้างอาคารอเนกประสงค์ศูนย์สุขภาพชุมชน โครงการก่อสร้างอาคารอเนกประสงค์ศูนย์สุขภาพชุมชน กำลังดำเนินการ กำลังดำเนินการ บริษัท จํากัด บริษัท จํากัด ชื่อนิติบุคคล : บริษัท วีเซอร์คิท เอ็นจิเนียริ่ง จำกัด\nเลขทะเบียนนิติบุคคล : 0105559121699\nข้อมูลนิติบุคคล ประเภทนิติบุคคล\nวันที่จดทะเบียนจัดตั้ง 5 ส.ค. 2559\nทุนจดทะเบียน3,000,000.00 บาท\nเลขทะเบียนเดิม\nที่ตั้งสำนักงานแห่งใหญ่\n188/57 ถนนสายไหม แขวงสายไหม เขตสายไหม กรุงเทพมหานคร\n    จากประสบการณ์ในการทำงานด้านวิศวกรรมเป็นระยะเวลากว่า 7 ปี จนได้พัฒนามาเป็น  บริษัท วีเซอร์คิท เอ็นจิเนียริ่ง จำกัด โดยก่อตั้งขึ้น เมื่อวันที่ 5 สิงหาคม 2559  ด้วยทุนจดทะเบียน 3 ล้านบาท ซึ่งมีวัตถุประสงค์ ในการดำเนินธุรกิจเกี่ยวกับงานติดตั้งระบบไฟฟ้า สื่อสาร เครื่องปรับอากาศ และงานระบบสุขาภิบาล ให้กับโรงงาน อาคารสำนักงาน คอนโดที่พักอาศัย ตลอดจนสถานีรถไฟฟ้า และโครงการก่อสร้างขนาดใหญ่  รวมไปถึงงานการก่อสร้างอาคารที่ไม่ใช่ที่พักอาศัย\n    ต่อมา บริษัท วีเซอร์คิท เอ็นจิเนียริ่ง จำกัด ได้ตระหนักถึงความสำคัญ ในการพัฒนาธุรกิจ จึงมีการขยายขอบเขตการดำเนินธุรกิจ โดยในปี 2561 ได้มีการก่อตั้งแผนกก่อสร้าง เพื่อให้บริษัทสามารถรับงานในส่วนของงานโยธา เช่น งานก่อสร้างอาคาร งานก่อสร้างบ่อพักสายไฟ(manhole) และงานขุด เจาะวางท่อใต้ดิน(horizontal directional drilling : hdd)\n    ตลอดระยะเวลาที่ผ่านมา บริษัทดำเนินธุรกิจด้วยความมุ่งมั่นใน การจัดหาสินค้าที่มีคุณภาพและให้บริการที่ดีที่สุด เพื่อให้ลูกค้าได้รับความ พึงพอใจ ทางบริษัทจึงได้มีการพัฒนาอย่างต่อเนื่อง เพื่อสรรหาเทคโนโลยี ใหม่ๆ มาประยุกต์ใช้ในการทำงานให้สามารถตอบสนองความต้องการของ ลูกค้าให้ทันต่อสภาวะการเปลี่ยนแปลงอยู่ตลอดเวลา นอกจากนั้น บริษัทฯ ยังให้ความสำคัญกับบุคลากรของบริษัท โดยมีการทำงานเป็นทีม มีกระบวนการเรียนรู้ที่ให้พนักงานทุกระดับมีส่วนร่วม ซึ่งสามารถนำความรู้มาพัฒนา และปรับปรุงประสิทธิภาพการทำงานให้มากยิ่งขึ้น\n ชื่อนิติบุคคล : บริษัท วีเซอร์คิท เอ็นจิเนียริ่ง จำกัด\nเลขทะเบียนนิติบุคคล : 0105559121699\nข้อมูลนิติบุคคล ประเภทนิติบุคคล\nวันที่จดทะเบียนจัดตั้ง 5 ส.ค. 2559\nทุนจดทะเบียน3,000,000.00 บาท\nเลขทะเบียนเดิม\nที่ตั้งสำนักงานแห่งใหญ่\n188/57 ถนนสายไหม แขวงสายไหม เขตสายไหม กรุงเทพมหานคร\n    จากประสบการณ์ในการทำงานด้านวิศวกรรมเป็นระยะเวลากว่า 7 ปี จนได้พัฒนามาเป็น  บริษัท วีเซอร์คิท เอ็นจิเนียริ่ง จำกัด โดยก่อตั้งขึ้น เมื่อวันที่ 5 สิงหาคม 2559  ด้วยทุนจดทะเบียน 3 ล้านบาท ซึ่งมีวัตถุประสงค์ ในการดำเนินธุรกิจเกี่ยวกับงานติดตั้งระบบไฟฟ้า สื่อสาร เครื่องปรับอากาศ และงานระบบสุขาภิบาล ให้กับโรงงาน อาคารสำนักงาน คอนโดที่พักอาศัย ตลอดจนสถานีรถไฟฟ้า และโครงการก่อสร้างขนาดใหญ่  รวมไปถึงงานการก่อสร้างอาคารที่ไม่ใช่ที่พักอาศัย\n    ต่อมา บริษัท วีเซอร์คิท เอ็นจิเนียริ่ง จำกัด ได้ตระหนักถึงความสำคัญ ในการพัฒนาธุรกิจ จึงมีการขยายขอบเขตการดำเนินธุรกิจ โดยในปี 2561 ได้มีการก่อตั้งแผนกก่อสร้าง เพื่อให้บริษัทสามารถรับงานในส่วนของงานโยธา เช่น งานก่อสร้างอาคาร งานก่อสร้างบ่อพักสายไฟ(manhole) และงานขุด เจาะวางท่อใต้ดิน(horizontal directional drilling : hdd)\n    ตลอดระยะเวลาที่ผ่านมา บริษัทดำเนินธุรกิจด้วยความมุ่งมั่นใน การจัดหาสินค้าที่มีคุณภาพและให้บริการที่ดีที่สุด เพื่อให้ลูกค้าได้รับความ พึงพอใจ ทางบริษัทจึงได้มีการพัฒนาอย่างต่อเนื่อง เพื่อสรรหาเทคโนโลยี ใหม่ๆ มาประยุกต์ใช้ในการทำงานให้สามารถตอบสนองความต้องการของ ลูกค้าให้ทันต่อสภาวะการเปลี่ยนแปลงอยู่ตลอดเวลา นอกจากนั้น บริษัทฯ ยังให้ความสำคัญกับบุคลากรของบริษัท โดยมีการทำงานเป็นทีม มีกระบวนการเรียนรู้ที่ให้พนักงานทุกระดับมีส่วนร่วม ซึ่งสามารถนำความรู้มาพัฒนา และปรับปรุงประสิทธิภาพการทำงานให้มากยิ่งขึ้น\n napasnan.par@dohome.co.th napasnan.par@dohome.co.th gm-bp@dohome.co.th gm-bp@dohome.co.th 2026-12-19t05:10:05z 12/19/2026 05:09:51 แอน นภัสนันท์ sg bp แอน นภัสนันท์ sg bp แอน นภัสนันท์ sg bp แอน นภัสนันท์ sg bp 188/57 ถนนสายไหม แขวงสายไหม เขตสายไหม กรุงเทพมหานคร 188/57 ถนนสายไหม แขวงสายไหม เขตสายไหม กรุงเทพมหานคร 10220 10220 แอน นภัสนันท์ sg bp แอน นภัสนันท์ sg bp 1078352 1078352 6500000.0 6500000.0 https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/2102/01_สัญญางานระหว่างทำ-สัญญาจ้างโครงการปรับปรุงระบบระบายน้ำสนา.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/2102/01_สัญญางานระหว่างทำ-สัญญาจ้างโครงการปรับปรุงระบบระบายน้ำสนา.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/2102/02_ภาพถ่ายหน้างานปัจจุบัน-รูปภาพโครงการปรับปรุงระบบระบายน้ำสนามฟุตบอลชลบุรีสเตเดียม.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/2102/02_ภาพถ่ายหน้างานปัจจุบัน-รูปภาพโครงการปรับปรุงระบบระบายน้ำสนามฟุตบอลชลบุรีสเตเดียม.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/2102/03_ภพ 30 ปีก่อนหน้า-ภพ30.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/2102/03_ภพ 30 ปีก่อนหน้า-ภพ30.pdf d3-bp@dohome.co.th d3-bp@dohome.co.th https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/2102/04_ภาพเข้าพบลูกค้า-แผนที่และรูปถ่ายกับลูกค้าบริษัท วีเซอร์คิท เอ็นจิเนียริ่ง จำกัด.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/2102/04_ภาพเข้าพบลูกค้า-แผนที่และรูปถ่ายกับลูกค้าบริษัท วีเซอร์คิท เอ็นจิเนียริ่ง จำกัด.pdf napasnan.par@dohome.co.th napasnan.par@dohome.co.th ทีมขาย-d2-d3-สินเชื่อ ทีมขาย-d2-d3-สินเชื่อ english name: we circuit engineering company limited\nfuture project status: กำลังดำเนินการ\nแอน นภัสนันท์ sg bp | 2026-12-19t05:09:51.576z\noperator: แอน นภัสนันท์ sg bp / napasnan.par@dohome.co.th / employee 1078352\napproval route: ทีมขาย-d2-d3-สินเชื่อ / store operation / bpoo english name: we circuit engineering company limited\nfuture project status: กำลังดำเนินการ\nแอน นภัสนันท์ sg bp | 2026-12-19t05:09:51.576z\noperator: แอน นภัสนันท์ sg bp / napasnan.par@dohome.co.th / employee 1078352\napproval route: ทีมขาย-d2-d3-สินเชื่อ / store operation / bpoo https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/2102/05_ผลตรวจคดี-ผลตรวจเช็คคดี_บจก วีเซอร์คิท.pdf wecircuit@gmail.com การก่อสร้างอาคารที่ไม่ใช่ที่พักอาศัย 41002 การก่อสร้างอาคารที่ไม่ใช่ที่พักอาศัย 2102 item item 2026-12-19t05:13:09z 2026-12-19t05:13:09z 2026-12-19t05:10:05z 4332 18 13.0 13.0 true true บริษัท จํากัด บริษัท จํากัด 0 0 0 0 40 40 2102"
+  },
+  {
+   "id": 2103,
+   "title": "ห้างหุ้นส่วนจำกัด",
+   "customerId": "100005917",
+   "customerName": "ห้างหุ้นส่วนจำกัด ท. อินเตอร์ทีมคอนสตรัคชั่น",
+   "type1": "Existing",
+   "team": "Store Operation",
+   "distribution": null,
+   "branch": "UBOO",
+   "ts": "2026-12-19T10:14:25Z",
+   "status": "รอการพิจารณาเบื้องต้น",
+   "typeRequest": "คำขอเปิดวงเงินลูกค้าใหม่",
+   "limitNum": 5000000.0,
+   "limitOther": 0,
+   "owner": "ท๊อป สายสินธิ์ SG UB",
+   "province": "อุบลราชธานี",
+   "district": "เมืองอุบลราชธานี",
+   "businessType": "รับเหมาก่อสร้าง",
+   "income": null,
+   "credit1": "30",
+   "credit2": "30",
+   "land": null,
+   "contact": "นางสาวอาภากร ศรีสันต์",
+   "_raw": {
+    "@odata.etag": "\"394efb56-05f6-43cf-9d97-c6f9c4f1ba7e,13\"",
+    "Title": "ห้างหุ้นส่วนจำกัด",
+    "LinkTitle": "ห้างหุ้นส่วนจำกัด",
+    "Customer_id": "100005917",
+    "field_0": "100005917",
+    "Type1": "Existing",
+    "field_2": "Existing",
+    "type_teams": "Store Operation",
+    "field_3": "Store Operation",
+    "Customer Name": "ห้างหุ้นส่วนจำกัด ท. อินเตอร์ทีมคอนสตรัคชั่น",
+    "field_6": "ห้างหุ้นส่วนจำกัด ท. อินเตอร์ทีมคอนสตรัคชั่น",
+    "branch": "UBOO",
+    "field_7": "UBOO",
+    "Request TimeStamp": "2026-12-19T10:14:25Z",
+    "field_8": "2026-12-19T10:14:25Z",
+    "Status": "รอการพิจารณาเบื้องต้น",
+    "field_9": "รอการพิจารณาเบื้องต้น",
+    "Type_Request": "คำขอเปิดวงเงินลูกค้าใหม่",
+    "field_11": "คำขอเปิดวงเงินลูกค้าใหม่",
+    "limit": "5000000",
+    "field_12": "5000000",
+    "Owner": "ท๊อป สายสินธิ์ SG UB",
+    "field_16": "ท๊อป สายสินธิ์ SG UB",
+    "Data": "06/21/2001 17:00:00",
+    "field_17": "06/21/2001 17:00:00",
+    "registration_number": "0343544000749",
+    "field_18": "0343544000749",
+    "county": "ไร่น้อย",
+    "field_20": "ไร่น้อย",
+    "district": "เมืองอุบลราชธานี",
+    "field_21": "เมืองอุบลราชธานี",
+    "province": "อุบลราชธานี",
+    "field_22": "อุบลราชธานี",
+    "post_office": "KYC-002103",
+    "field_23": "KYC-002103",
+    "telephone": "0803515991",
+    "field_24": "0803515991",
+    "Registered_Name": "ห้างหุ้นส่วนจำกัด ท. อินเตอร์ทีมคอนสตรัคชั่น",
+    "field_25": "ห้างหุ้นส่วนจำกัด ท. อินเตอร์ทีมคอนสตรัคชั่น",
+    "business_type": "รับเหมาก่อสร้าง",
+    "field_26": "รับเหมาก่อสร้าง",
+    "contact_name": "นางสาวอาภากร ศรีสันต์",
+    "field_28": "นางสาวอาภากร ศรีสันต์",
+    "position": "ผู้จัดการ",
+    "field_29": "ผู้จัดการ",
+    "contact_number": "0803515991",
+    "field_30": "0803515991",
+    "credit_semester1": "30",
+    "field_32": "30",
+    "credit_semester2": "30",
+    "field_36": "30",
+    "past_project": "ก่อสร้างอาคารสำนักงานพร้อมศูนย์บริการลูกค้าโรงเก็บมิเตอร์พร้อมสำนักงานอาคารอยู่เวรแก้กระแสไฟฟ้าขัดข้องเสาธงรั้วประตูป้ายชื่อถนนลานรางระบายน้ำบ่พัก",
+    "field_55": "ก่อสร้างอาคารสำนักงานพร้อมศูนย์บริการลูกค้าโรงเก็บมิเตอร์พร้อมสำนักงานอาคารอยู่เวรแก้กระแสไฟฟ้าขัดข้องเสาธงรั้วประตูป้ายชื่อถนนลานรางระบายน้ำบ่พัก",
+    "employer": "การไฟฟ้าส่วนภูมิภาค",
+    "field_56": "การไฟฟ้าส่วนภูมิภาค",
+    "work_value1": "36200000",
+    "field_57": "36200000",
+    "delivery_deadline": "12/10/2026 17:00:00",
+    "field_59": "12/10/2026 17:00:00",
+    "project": " 92001 กิจกรรมการขายสลากกินแบ่ง",
+    "field_61": " 92001 กิจกรรมการขายสลากกินแบ่ง",
+    "work_value2": "68400000",
+    "field_62": "68400000",
+    "status2_2": "กำลังดำเนินการ",
+    "field_63": "กำลังดำเนินการ",
+    "project_location1": "อำเถอปักธงชัยจังหวัดนครราชศรีมา,อำเภอกันทรวิชัยจังหวัดมหาสารคาม",
+    "field_64": "อำเถอปักธงชัยจังหวัดนครราชศรีมา,อำเภอกันทรวิชัยจังหวัดมหาสารคาม",
+    "start_of_construction1": "2025-11-03T17:00:00Z",
+    "field_65": "2025-11-03T17:00:00Z",
+    "future_project": "ก่อสร้างอาคารสำนักงานพร้อมศูนย์บริการลูกค้าเสาธงรั้วประตูป้ายชื่อถนนลานรางระบายน้ำบ่อพักและรื้อถอนสิ่งก่อสร้างเดิม นครราชสีมา,ก่อสร้างอาคารสำนักงานพร้อมศูนย์บริการลูกค้าเสาธงรั้วประตูป้ายชื่อถนนลานรางระบายน้ำบ่อพักและรื้อถอนสิ่งก่อสร้างเดิม มหาสารคาม",
+    "field_66": "ก่อสร้างอาคารสำนักงานพร้อมศูนย์บริการลูกค้าเสาธงรั้วประตูป้ายชื่อถนนลานรางระบายน้ำบ่อพักและรื้อถอนสิ่งก่อสร้างเดิม นครราชสีมา,ก่อสร้างอาคารสำนักงานพร้อมศูนย์บริการลูกค้าเสาธงรั้วประตูป้ายชื่อถนนลานรางระบายน้ำบ่อพักและรื้อถอนสิ่งก่อสร้างเดิม มหาสารคาม",
+    "work_value3": "6840000",
+    "field_67": "6840000",
+    "status3_3": "กำลังดำเนินการ",
+    "field_68": "กำลังดำเนินการ",
+    "project_location2": "มหาสารคาม นครราชสีมา",
+    "field_69": "มหาสารคาม นครราชสีมา",
+    "start_of_construction2": "2025-11-03T17:00:00Z",
+    "field_70": "2025-11-03T17:00:00Z",
+    "company_ordered": "ห้างหุ้นส่วนจำกัด",
+    "field_72": "ห้างหุ้นส่วนจำกัด",
+    "Executive_history": "ประเภทธุรกิจ :ผู้รับเหมารายลูกค้าเก่าแก่ในจังหวัดอุบลราชธานีซึ่งปัจจุบันผู้รับเหมารายนี้ได้ขยับขยายในการับงานในวงกว้างเพิ่มมากขึ้นจากแต่ก่อนรับงานเฉพาะในจังหวัดอุบลราชธานีแต่ในปัจจุบันรับงานในทุกพื้นที่อิสานกลางใต้ตะวันออก มูลค่างานเพิ่มขึ้นเยอะจึงอยากขอวงเงินเครดิตกับทางดูโฮมเพื่อสั่งสินค้าเข้าแต่ละหน้างานให้เพียงพอในการสั่งซื้อสินค้า",
+    "field_81": "ประเภทธุรกิจ :ผู้รับเหมารายลูกค้าเก่าแก่ในจังหวัดอุบลราชธานีซึ่งปัจจุบันผู้รับเหมารายนี้ได้ขยับขยายในการับงานในวงกว้างเพิ่มมากขึ้นจากแต่ก่อนรับงานเฉพาะในจังหวัดอุบลราชธานีแต่ในปัจจุบันรับงานในทุกพื้นที่อิสานกลางใต้ตะวันออก มูลค่างานเพิ่มขึ้นเยอะจึงอยากขอวงเงินเครดิตกับทางดูโฮมเพื่อสั่งสินค้าเข้าแต่ละหน้างานให้เพียงพอในการสั่งซื้อสินค้า",
+    "sale_representative": "Saysin.Kae@dohome.co.th",
+    "field_82": "Saysin.Kae@dohome.co.th",
+    "phone_number1": "0936039539",
+    "field_84": "0936039539",
+    "phone_number2": "0809693022",
+    "field_86": "0809693022",
+    "phone_number3": "0936039539",
+    "field_88": "0936039539",
+    "branch_manager": "gm-ub@dohome.co.th",
+    "field_89": "gm-ub@dohome.co.th",
+    "phone_number4": "0903657075",
+    "field_90": "0903657075",
+    "สร้างเมื่อ": "2026-12-19T10:05:25Z",
+    "field_98": "12/19/2026 10:05:08",
+    "ปรับเปลี่ยนโดย": "ท๊อป สายสินธิ์ SG UB",
+    "field_99": "ท๊อป สายสินธิ์ SG UB",
+    "สร้างโดย": "ท๊อป สายสินธิ์ SG UB",
+    "field_100": "ท๊อป สายสินธิ์ SG UB",
+    "Address": "603 หมู่ที่ 15 ",
+    "field_103": "603 หมู่ที่ 15 ",
+    "Postcode": "34000",
+    "field_106": "34000",
+    "CreateDocument": "ท๊อป สายสินธิ์ SG UB",
+    "field_112": "ท๊อป สายสินธิ์ SG UB",
+    "NumberCreateDocument": "1037557",
+    "field_118": "1037557",
+    "linkPicture": "https://dohomegroup.sharepoint.com/sites/AC-Accounting/Lists/DemoApp/Attachments/2103/01_สัญญางานระหว่างทำ-สัญญางาน ท.อิเตอร์ทีมคอนสตรัคชั่น.pdf",
+    "field_154": "https://dohomegroup.sharepoint.com/sites/AC-Accounting/Lists/DemoApp/Attachments/2103/01_สัญญางานระหว่างทำ-สัญญางาน ท.อิเตอร์ทีมคอนสตรัคชั่น.pdf",
+    "LinkPictureCustomer": "https://dohomegroup.sharepoint.com/sites/AC-Accounting/Lists/DemoApp/Attachments/2103/02_ภาพถ่ายหน้างานปัจจุบัน-ภาพถ่ายหน้างาน.pdf",
+    "field_155": "https://dohomegroup.sharepoint.com/sites/AC-Accounting/Lists/DemoApp/Attachments/2103/02_ภาพถ่ายหน้างานปัจจุบัน-ภาพถ่ายหน้างาน.pdf",
+    "Picture2": "https://dohomegroup.sharepoint.com/sites/AC-Accounting/Lists/DemoApp/Attachments/2103/03_ภพ0ปีก่อนหน้า-สเตทเม้นปี69.pdf",
+    "field_156": "https://dohomegroup.sharepoint.com/sites/AC-Accounting/Lists/DemoApp/Attachments/2103/03_ภพ0ปีก่อนหน้า-สเตทเม้นปี69.pdf",
+    "d3": "D3-UB@dohome.co.th",
+    "field_158": "D3-UB@dohome.co.th",
+    "int_id": "https://dohomegroup.sharepoint.com/sites/AC-Accounting/Lists/DemoApp/Attachments/2103/04_ภาพเข้าพบลูกค้า-ภาพพบลูกค้า+หนังสือรับรองห้าง+ภพ.20.pdf",
+    "field_165": "https://dohomegroup.sharepoint.com/sites/AC-Accounting/Lists/DemoApp/Attachments/2103/04_ภาพเข้าพบลูกค้า-ภาพพบลูกค้า+หนังสือรับรองห้าง+ภพ.20.pdf",
+    "Approve Edit": "Saysin.Kae@dohome.co.th",
+    "field_166": "Saysin.Kae@dohome.co.th",
+    "Group": "ทีมขาย-D2-D3-สินเชื่อ",
+    "field_170": "ทีมขาย-D2-D3-สินเชื่อ",
+    "AdditionalNotes": "English name: -\nFuture project status: กำลังดำเนินการ\nท๊อป สายสินธิ์ SG UB | 2026-12-19T10:05:08.693Z\nOperator: ท๊อป สายสินธิ์ SG UB / Saysin.Kae@dohome.co.th / employee 1037557\nApproval route: ทีมขาย-D2-D3-สินเชื่อ / Store Operation / UBOO",
+    "field_171": "English name: -\nFuture project status: กำลังดำเนินการ\nท๊อป สายสินธิ์ SG UB | 2026-12-19T10:05:08.693Z\nOperator: ท๊อป สายสินธิ์ SG UB / Saysin.Kae@dohome.co.th / employee 1037557\nApproval route: ทีมขาย-D2-D3-สินเชื่อ / Store Operation / UBOO",
+    "URL": "https://dohomegroup.sharepoint.com/sites/AC-Accounting/Lists/DemoApp/Attachments/2103/05_ผลตรวจคดี-ตรวจคดีหจก.ท.อินเตอร์ทีมคอนสตรัคชั่น.pdf",
+    "NotificationSent": "srisan.nok172523@gmail.com",
+    "TISC_TYPE": "41002 การก่อสร้างอาคารที่ไม่ใช่ที่พักอาศัย",
+    "TSIC": "92001",
+    "TSIC_DBD": "ประกอบกิจการ รับเหมาก่อสร้าง",
+    "id": "2103",
+    "ชนิดเนื้อหา": "Item",
+    "ContentType": "Item",
+    "ปรับเปลี่ยนเมื่อ": "2026-12-19T10:14:33Z",
+    "Modified": "2026-12-19T10:14:33Z",
+    "Created": "2026-12-19T10:05:25Z",
+    "AuthorLookupId": "2948",
+    "EditorLookupId": "18",
+    "เวอร์ชัน": "13.0",
+    "_UIVersionString": "13.0",
+    "สิ่งที่แนบมา": true,
+    "Attachments": true,
+    "ชื่อเรื่อง": "ห้างหุ้นส่วนจำกัด",
+    "LinkTitleNoMenu": "ห้างหุ้นส่วนจำกัด",
+    "จำนวนรายการย่อย": "0",
+    "ItemChildCount": "0",
+    "จำนวนโฟลเดอร์ย่อย": "0",
+    "FolderChildCount": "0",
+    "AppAuthorLookupId": "40",
+    "AppEditorLookupId": "40",
+    "_ID": 2103
+   },
+   "_search": "\"394efb56-05f6-43cf-9d97-c6f9c4f1ba7e,13\" ห้างหุ้นส่วนจำกัด ห้างหุ้นส่วนจำกัด 100005917 100005917 existing existing store operation store operation ห้างหุ้นส่วนจำกัด ท. อินเตอร์ทีมคอนสตรัคชั่น ห้างหุ้นส่วนจำกัด ท. อินเตอร์ทีมคอนสตรัคชั่น uboo uboo 2026-12-19t10:14:25z 2026-12-19t10:14:25z รอการพิจารณาเบื้องต้น รอการพิจารณาเบื้องต้น คำขอเปิดวงเงินลูกค้าใหม่ คำขอเปิดวงเงินลูกค้าใหม่ 5000000 5000000 ท๊อป สายสินธิ์ sg ub ท๊อป สายสินธิ์ sg ub 06/21/2001 17:00:00 06/21/2001 17:00:00 0343544000749 0343544000749 ไร่น้อย ไร่น้อย เมืองอุบลราชธานี เมืองอุบลราชธานี อุบลราชธานี อุบลราชธานี kyc-002103 kyc-002103 0803515991 0803515991 ห้างหุ้นส่วนจำกัด ท. อินเตอร์ทีมคอนสตรัคชั่น ห้างหุ้นส่วนจำกัด ท. อินเตอร์ทีมคอนสตรัคชั่น รับเหมาก่อสร้าง รับเหมาก่อสร้าง นางสาวอาภากร ศรีสันต์ นางสาวอาภากร ศรีสันต์ ผู้จัดการ ผู้จัดการ 0803515991 0803515991 30 30 30 30 ก่อสร้างอาคารสำนักงานพร้อมศูนย์บริการลูกค้าโรงเก็บมิเตอร์พร้อมสำนักงานอาคารอยู่เวรแก้กระแสไฟฟ้าขัดข้องเสาธงรั้วประตูป้ายชื่อถนนลานรางระบายน้ำบ่พัก ก่อสร้างอาคารสำนักงานพร้อมศูนย์บริการลูกค้าโรงเก็บมิเตอร์พร้อมสำนักงานอาคารอยู่เวรแก้กระแสไฟฟ้าขัดข้องเสาธงรั้วประตูป้ายชื่อถนนลานรางระบายน้ำบ่พัก การไฟฟ้าส่วนภูมิภาค การไฟฟ้าส่วนภูมิภาค 36200000 36200000 12/10/2026 17:00:00 12/10/2026 17:00:00  92001 กิจกรรมการขายสลากกินแบ่ง  92001 กิจกรรมการขายสลากกินแบ่ง 68400000 68400000 กำลังดำเนินการ กำลังดำเนินการ อำเถอปักธงชัยจังหวัดนครราชศรีมา,อำเภอกันทรวิชัยจังหวัดมหาสารคาม อำเถอปักธงชัยจังหวัดนครราชศรีมา,อำเภอกันทรวิชัยจังหวัดมหาสารคาม 2025-11-03t17:00:00z 2025-11-03t17:00:00z ก่อสร้างอาคารสำนักงานพร้อมศูนย์บริการลูกค้าเสาธงรั้วประตูป้ายชื่อถนนลานรางระบายน้ำบ่อพักและรื้อถอนสิ่งก่อสร้างเดิม นครราชสีมา,ก่อสร้างอาคารสำนักงานพร้อมศูนย์บริการลูกค้าเสาธงรั้วประตูป้ายชื่อถนนลานรางระบายน้ำบ่อพักและรื้อถอนสิ่งก่อสร้างเดิม มหาสารคาม ก่อสร้างอาคารสำนักงานพร้อมศูนย์บริการลูกค้าเสาธงรั้วประตูป้ายชื่อถนนลานรางระบายน้ำบ่อพักและรื้อถอนสิ่งก่อสร้างเดิม นครราชสีมา,ก่อสร้างอาคารสำนักงานพร้อมศูนย์บริการลูกค้าเสาธงรั้วประตูป้ายชื่อถนนลานรางระบายน้ำบ่อพักและรื้อถอนสิ่งก่อสร้างเดิม มหาสารคาม 6840000 6840000 กำลังดำเนินการ กำลังดำเนินการ มหาสารคาม นครราชสีมา มหาสารคาม นครราชสีมา 2025-11-03t17:00:00z 2025-11-03t17:00:00z ห้างหุ้นส่วนจำกัด ห้างหุ้นส่วนจำกัด ประเภทธุรกิจ :ผู้รับเหมารายลูกค้าเก่าแก่ในจังหวัดอุบลราชธานีซึ่งปัจจุบันผู้รับเหมารายนี้ได้ขยับขยายในการับงานในวงกว้างเพิ่มมากขึ้นจากแต่ก่อนรับงานเฉพาะในจังหวัดอุบลราชธานีแต่ในปัจจุบันรับงานในทุกพื้นที่อิสานกลางใต้ตะวันออก มูลค่างานเพิ่มขึ้นเยอะจึงอยากขอวงเงินเครดิตกับทางดูโฮมเพื่อสั่งสินค้าเข้าแต่ละหน้างานให้เพียงพอในการสั่งซื้อสินค้า ประเภทธุรกิจ :ผู้รับเหมารายลูกค้าเก่าแก่ในจังหวัดอุบลราชธานีซึ่งปัจจุบันผู้รับเหมารายนี้ได้ขยับขยายในการับงานในวงกว้างเพิ่มมากขึ้นจากแต่ก่อนรับงานเฉพาะในจังหวัดอุบลราชธานีแต่ในปัจจุบันรับงานในทุกพื้นที่อิสานกลางใต้ตะวันออก มูลค่างานเพิ่มขึ้นเยอะจึงอยากขอวงเงินเครดิตกับทางดูโฮมเพื่อสั่งสินค้าเข้าแต่ละหน้างานให้เพียงพอในการสั่งซื้อสินค้า saysin.kae@dohome.co.th saysin.kae@dohome.co.th 0936039539 0936039539 0809693022 0809693022 0936039539 0936039539 gm-ub@dohome.co.th gm-ub@dohome.co.th 0903657075 0903657075 2026-12-19t10:05:25z 12/19/2026 10:05:08 ท๊อป สายสินธิ์ sg ub ท๊อป สายสินธิ์ sg ub ท๊อป สายสินธิ์ sg ub ท๊อป สายสินธิ์ sg ub 603 หมู่ที่ 15  603 หมู่ที่ 15  34000 34000 ท๊อป สายสินธิ์ sg ub ท๊อป สายสินธิ์ sg ub 1037557 1037557 https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/2103/01_สัญญางานระหว่างทำ-สัญญางาน ท.อิเตอร์ทีมคอนสตรัคชั่น.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/2103/01_สัญญางานระหว่างทำ-สัญญางาน ท.อิเตอร์ทีมคอนสตรัคชั่น.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/2103/02_ภาพถ่ายหน้างานปัจจุบัน-ภาพถ่ายหน้างาน.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/2103/02_ภาพถ่ายหน้างานปัจจุบัน-ภาพถ่ายหน้างาน.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/2103/03_ภพ0ปีก่อนหน้า-สเตทเม้นปี69.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/2103/03_ภพ0ปีก่อนหน้า-สเตทเม้นปี69.pdf d3-ub@dohome.co.th d3-ub@dohome.co.th https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/2103/04_ภาพเข้าพบลูกค้า-ภาพพบลูกค้า+หนังสือรับรองห้าง+ภพ.20.pdf https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/2103/04_ภาพเข้าพบลูกค้า-ภาพพบลูกค้า+หนังสือรับรองห้าง+ภพ.20.pdf saysin.kae@dohome.co.th saysin.kae@dohome.co.th ทีมขาย-d2-d3-สินเชื่อ ทีมขาย-d2-d3-สินเชื่อ english name: -\nfuture project status: กำลังดำเนินการ\nท๊อป สายสินธิ์ sg ub | 2026-12-19t10:05:08.693z\noperator: ท๊อป สายสินธิ์ sg ub / saysin.kae@dohome.co.th / employee 1037557\napproval route: ทีมขาย-d2-d3-สินเชื่อ / store operation / uboo english name: -\nfuture project status: กำลังดำเนินการ\nท๊อป สายสินธิ์ sg ub | 2026-12-19t10:05:08.693z\noperator: ท๊อป สายสินธิ์ sg ub / saysin.kae@dohome.co.th / employee 1037557\napproval route: ทีมขาย-d2-d3-สินเชื่อ / store operation / uboo https://dohomegroup.sharepoint.com/sites/ac-accounting/lists/demoapp/attachments/2103/05_ผลตรวจคดี-ตรวจคดีหจก.ท.อินเตอร์ทีมคอนสตรัคชั่น.pdf srisan.nok172523@gmail.com 41002 การก่อสร้างอาคารที่ไม่ใช่ที่พักอาศัย 92001 ประกอบกิจการ รับเหมาก่อสร้าง 2103 item item 2026-12-19t10:14:33z 2026-12-19t10:14:33z 2026-12-19t10:05:25z 2948 18 13.0 13.0 true true ห้างหุ้นส่วนจำกัด ห้างหุ้นส่วนจำกัด 0 0 0 0 40 40 2103"
   }
  ],
  "dictionary": [
@@ -204566,7 +204917,7 @@
    "type": "Text",
    "desc": "—",
    "sample": "\"11209d1c-4f9e-41b9-8f36-3205e1818bd2,13",
-   "unique": 1249,
+   "unique": 1251,
    "nullPct": 0.0
   },
   {
@@ -204590,7 +204941,7 @@
    "type": "Number",
    "desc": "รหัสลูกค้าในระบบหลัก (9 หลัก) — ใช้ตรวจคำขอซ้ำ",
    "sample": "100059672",
-   "unique": 660,
+   "unique": 662,
    "nullPct": 0.0
   },
   {
@@ -204598,7 +204949,7 @@
    "type": "Number",
    "desc": "—",
    "sample": "100059672",
-   "unique": 660,
+   "unique": 662,
    "nullPct": 0.0
   },
   {
@@ -204638,7 +204989,7 @@
    "type": "Text",
    "desc": "ชื่อลูกค้าที่ใช้เรียกทั่วไป",
    "sample": "หจก.ชวกร เอ็นจิเนียริ่ง",
-   "unique": 706,
+   "unique": 708,
    "nullPct": 1.0
   },
   {
@@ -204646,7 +204997,7 @@
    "type": "Text",
    "desc": "—",
    "sample": "หจก.ชวกร เอ็นจิเนียริ่ง",
-   "unique": 706,
+   "unique": 708,
    "nullPct": 1.0
   },
   {
@@ -204670,7 +205021,7 @@
    "type": "DateTime",
    "desc": "วันเวลาที่ยื่นคำขอ (UTC) — แกนเวลาหลักของทุกกราฟ",
    "sample": "2026-08-26T04:55:22Z",
-   "unique": 1244,
+   "unique": 1246,
    "nullPct": 0.4
   },
   {
@@ -204678,7 +205029,7 @@
    "type": "DateTime",
    "desc": "—",
    "sample": "2026-08-26T04:55:22Z",
-   "unique": 1244,
+   "unique": 1246,
    "nullPct": 0.4
   },
   {
@@ -204750,7 +205101,7 @@
    "type": "Text",
    "desc": "วันที่จดทะเบียนจัดตั้งกิจการ",
    "sample": "02/25/2015 17:00:00",
-   "unique": 887,
+   "unique": 889,
    "nullPct": 9.0
   },
   {
@@ -204758,7 +205109,7 @@
    "type": "Text",
    "desc": "—",
    "sample": "02/25/2015 17:00:00",
-   "unique": 887,
+   "unique": 889,
    "nullPct": 9.0
   },
   {
@@ -204766,7 +205117,7 @@
    "type": "Number",
    "desc": "เลขทะเบียนนิติบุคคล 13 หลัก",
    "sample": "0503556002081",
-   "unique": 652,
+   "unique": 654,
    "nullPct": 0.0
   },
   {
@@ -204774,7 +205125,7 @@
    "type": "Number",
    "desc": "—",
    "sample": "0503556002081",
-   "unique": 652,
+   "unique": 654,
    "nullPct": 0.0
   },
   {
@@ -204830,7 +205181,7 @@
    "type": "Number",
    "desc": "โทรศัพท์ของกิจการ",
    "sample": "0858634774",
-   "unique": 692,
+   "unique": 694,
    "nullPct": 0.0
   },
   {
@@ -204838,7 +205189,7 @@
    "type": "Number",
    "desc": "—",
    "sample": "0858634774",
-   "unique": 692,
+   "unique": 694,
    "nullPct": 0.0
   },
   {
@@ -204846,7 +205197,7 @@
    "type": "Text",
    "desc": "ชื่อนิติบุคคลตามหนังสือรับรอง",
    "sample": "หจก.ชวกร เอ็นจิเนียริ่ง",
-   "unique": 699,
+   "unique": 701,
    "nullPct": 0.7
   },
   {
@@ -204854,7 +205205,7 @@
    "type": "Text",
    "desc": "—",
    "sample": "หจก.ชวกร เอ็นจิเนียริ่ง",
-   "unique": 699,
+   "unique": 701,
    "nullPct": 0.7
   },
   {
@@ -204878,7 +205229,7 @@
    "type": "Text",
    "desc": "ชื่อผู้ติดต่อ",
    "sample": "นายวัชรพงษ์ อินต๊ะโตด",
-   "unique": 714,
+   "unique": 716,
    "nullPct": 0.0
   },
   {
@@ -204886,7 +205237,7 @@
    "type": "Text",
    "desc": "—",
    "sample": "นายวัชรพงษ์ อินต๊ะโตด",
-   "unique": 714,
+   "unique": 716,
    "nullPct": 0.0
   },
   {
@@ -204910,7 +205261,7 @@
    "type": "Number",
    "desc": "เบอร์โทรผู้ติดต่อ",
    "sample": "0858634774",
-   "unique": 690,
+   "unique": 692,
    "nullPct": 0.0
   },
   {
@@ -204918,7 +205269,7 @@
    "type": "Number",
    "desc": "—",
    "sample": "0858634774",
-   "unique": 690,
+   "unique": 692,
    "nullPct": 0.0
   },
   {
@@ -204959,7 +205310,7 @@
    "desc": "หลักประกันประเภทที่ดิน (สถานะภาระผูกพัน/ขนาด)",
    "sample": "ปลอดภาระ",
    "unique": 49,
-   "nullPct": 85.3
+   "nullPct": 85.4
   },
   {
    "name": "field_47",
@@ -204967,7 +205318,7 @@
    "desc": "—",
    "sample": "ปลอดภาระ",
    "unique": 49,
-   "nullPct": 85.3
+   "nullPct": 85.4
   },
   {
    "name": "Status_1",
@@ -205007,7 +205358,7 @@
    "desc": "—",
    "sample": "ประมูลได้แล้ว",
    "unique": 11,
-   "nullPct": 85.3
+   "nullPct": 85.4
   },
   {
    "name": "field_50",
@@ -205015,7 +205366,7 @@
    "desc": "—",
    "sample": "ประมูลได้แล้ว",
    "unique": 11,
-   "nullPct": 85.3
+   "nullPct": 85.4
   },
   {
    "name": "establishment_area",
@@ -205070,23 +205421,23 @@
    "type": "Text",
    "desc": "—",
    "sample": "บจก.ชอยส์มินิสโตร์",
-   "unique": 448,
-   "nullPct": 35.5
+   "unique": 449,
+   "nullPct": 35.4
   },
   {
    "name": "field_56",
    "type": "Text",
    "desc": "—",
    "sample": "บจก.ชอยส์มินิสโตร์",
-   "unique": 448,
-   "nullPct": 35.5
+   "unique": 449,
+   "nullPct": 35.4
   },
   {
    "name": "work_value1",
    "type": "Number",
    "desc": "—",
    "sample": "5,100,000",
-   "unique": 371,
+   "unique": 373,
    "nullPct": 35.5
   },
   {
@@ -205094,7 +205445,7 @@
    "type": "Number",
    "desc": "—",
    "sample": "5,100,000",
-   "unique": 371,
+   "unique": 373,
    "nullPct": 35.5
   },
   {
@@ -205118,7 +205469,7 @@
    "type": "Number",
    "desc": "—",
    "sample": "42,000,000",
-   "unique": 431,
+   "unique": 433,
    "nullPct": 35.5
   },
   {
@@ -205126,7 +205477,7 @@
    "type": "Number",
    "desc": "—",
    "sample": "42,000,000",
-   "unique": 431,
+   "unique": 433,
    "nullPct": 35.5
   },
   {
@@ -205134,48 +205485,48 @@
    "type": "Text",
    "desc": "—",
    "sample": "มหาวิทยาลัยราชภัฏเชียงใหม่ ศูนย์แม่ริม ต",
-   "unique": 489,
-   "nullPct": 35.5
+   "unique": 491,
+   "nullPct": 35.4
   },
   {
    "name": "field_64",
    "type": "Text",
    "desc": "—",
    "sample": "มหาวิทยาลัยราชภัฏเชียงใหม่ ศูนย์แม่ริม ต",
-   "unique": 489,
-   "nullPct": 35.5
+   "unique": 491,
+   "nullPct": 35.4
   },
   {
    "name": "future_project",
    "type": "Text",
    "desc": "—",
    "sample": "7-Eleven สาขา5287 บ้านโป่งแยง",
-   "unique": 129,
-   "nullPct": 84.0
+   "unique": 131,
+   "nullPct": 83.9
   },
   {
    "name": "field_66",
    "type": "Text",
    "desc": "—",
    "sample": "7-Eleven สาขา5287 บ้านโป่งแยง",
-   "unique": 129,
-   "nullPct": 84.0
+   "unique": 131,
+   "nullPct": 83.9
   },
   {
    "name": "work_value3",
    "type": "Text",
    "desc": "—",
    "sample": "6,000,000",
-   "unique": 110,
-   "nullPct": 84.8
+   "unique": 111,
+   "nullPct": 84.7
   },
   {
    "name": "field_67",
    "type": "Text",
    "desc": "—",
    "sample": "6,000,000",
-   "unique": 110,
-   "nullPct": 84.8
+   "unique": 111,
+   "nullPct": 84.7
   },
   {
    "name": "status3_3",
@@ -205183,7 +205534,7 @@
    "desc": "—",
    "sample": "ประมูลได้แล้ว",
    "unique": 10,
-   "nullPct": 84.1
+   "nullPct": 84.0
   },
   {
    "name": "field_68",
@@ -205191,23 +205542,23 @@
    "desc": "—",
    "sample": "ประมูลได้แล้ว",
    "unique": 10,
-   "nullPct": 84.1
+   "nullPct": 84.0
   },
   {
    "name": "project_location2",
    "type": "Text",
    "desc": "—",
    "sample": "ตำบลโป่งแยง อำเภอแม่ริม จังหวัดเชียงใหม่",
-   "unique": 121,
-   "nullPct": 84.8
+   "unique": 122,
+   "nullPct": 84.7
   },
   {
    "name": "field_69",
    "type": "Text",
    "desc": "—",
    "sample": "ตำบลโป่งแยง อำเภอแม่ริม จังหวัดเชียงใหม่",
-   "unique": 121,
-   "nullPct": 84.8
+   "unique": 122,
+   "nullPct": 84.7
   },
   {
    "name": "loan_history",
@@ -205246,7 +205597,7 @@
    "type": "Text",
    "desc": "—",
    "sample": "หจก.ชวกร เอ็นจิเนียริ่ง\nประกอบธุรกิจ : ร",
-   "unique": 769,
+   "unique": 771,
    "nullPct": 5.8
   },
   {
@@ -205254,7 +205605,7 @@
    "type": "Text",
    "desc": "—",
    "sample": "หจก.ชวกร เอ็นจิเนียริ่ง\nประกอบธุรกิจ : ร",
-   "unique": 769,
+   "unique": 771,
    "nullPct": 5.8
   },
   {
@@ -205295,7 +205646,7 @@
    "desc": "—",
    "sample": "GM-CM@dohome.co.th",
    "unique": 50,
-   "nullPct": 70.9
+   "nullPct": 71.0
   },
   {
    "name": "field_85",
@@ -205303,7 +205654,7 @@
    "desc": "—",
    "sample": "GM-CM@dohome.co.th",
    "unique": 50,
-   "nullPct": 70.9
+   "nullPct": 71.0
   },
   {
    "name": "phone_number2",
@@ -205343,7 +205694,7 @@
    "desc": "—",
    "sample": "0644782291",
    "unique": 71,
-   "nullPct": 72.8
+   "nullPct": 72.7
   },
   {
    "name": "field_88",
@@ -205351,7 +205702,7 @@
    "desc": "—",
    "sample": "0644782291",
    "unique": 71,
-   "nullPct": 72.8
+   "nullPct": 72.7
   },
   {
    "name": "timeStartcreate",
@@ -205390,7 +205741,7 @@
    "type": "DateTime",
    "desc": "—",
    "sample": "2026-08-26T04:55:27Z",
-   "unique": 1249,
+   "unique": 1251,
    "nullPct": 0.0
   },
   {
@@ -205398,7 +205749,7 @@
    "type": "Text",
    "desc": "—",
    "sample": "26/08/2026 11:55",
-   "unique": 1187,
+   "unique": 1189,
    "nullPct": 4.6
   },
   {
@@ -205438,7 +205789,7 @@
    "type": "Text",
    "desc": "—",
    "sample": "58/1 หมู่ที่ 2 เชียงใหม่ สารภี ท่าวังตาล",
-   "unique": 868,
+   "unique": 870,
    "nullPct": 0.0
   },
   {
@@ -205446,7 +205797,7 @@
    "type": "Text",
    "desc": "—",
    "sample": "58/1 หมู่ที่ 2 เชียงใหม่ สารภี ท่าวังตาล",
-   "unique": 868,
+   "unique": 870,
    "nullPct": 0.0
   },
   {
@@ -205487,7 +205838,7 @@
    "desc": "—",
    "sample": "ฝ้าย ณัฐญา CF HQ",
    "unique": 16,
-   "nullPct": 40.2
+   "nullPct": 40.3
   },
   {
    "name": "field_115",
@@ -205495,7 +205846,7 @@
    "desc": "—",
    "sample": "ฝ้าย ณัฐญา CF HQ",
    "unique": 16,
-   "nullPct": 40.2
+   "nullPct": 40.3
   },
   {
    "name": "NumberRespresentative",
@@ -205518,7 +205869,7 @@
    "type": "Text",
    "desc": "—",
    "sample": "https://dohomegroup.sharepoint.com/sites",
-   "unique": 1020,
+   "unique": 1022,
    "nullPct": 18.3
   },
   {
@@ -205526,7 +205877,7 @@
    "type": "Text",
    "desc": "—",
    "sample": "https://dohomegroup.sharepoint.com/sites",
-   "unique": 1020,
+   "unique": 1022,
    "nullPct": 18.3
   },
   {
@@ -205534,39 +205885,39 @@
    "type": "Text",
    "desc": "—",
    "sample": "https://dohomegroup.sharepoint.com/sites",
-   "unique": 997,
-   "nullPct": 20.2
+   "unique": 999,
+   "nullPct": 20.1
   },
   {
    "name": "field_155",
    "type": "Text",
    "desc": "—",
    "sample": "https://dohomegroup.sharepoint.com/sites",
-   "unique": 997,
-   "nullPct": 20.2
+   "unique": 999,
+   "nullPct": 20.1
   },
   {
    "name": "Picture2",
    "type": "Text",
    "desc": "—",
    "sample": "https://dohomegroup.sharepoint.com/sites",
-   "unique": 962,
-   "nullPct": 23.0
+   "unique": 964,
+   "nullPct": 22.9
   },
   {
    "name": "field_156",
    "type": "Text",
    "desc": "—",
    "sample": "https://dohomegroup.sharepoint.com/sites",
-   "unique": 962,
-   "nullPct": 23.0
+   "unique": 964,
+   "nullPct": 22.9
   },
   {
    "name": "int_id",
    "type": "Text",
    "desc": "—",
    "sample": "https://dohomegroup.sharepoint.com/sites",
-   "unique": 844,
+   "unique": 846,
    "nullPct": 32.4
   },
   {
@@ -205574,7 +205925,7 @@
    "type": "Text",
    "desc": "—",
    "sample": "https://dohomegroup.sharepoint.com/sites",
-   "unique": 844,
+   "unique": 846,
    "nullPct": 32.4
   },
   {
@@ -205599,7 +205950,7 @@
    "desc": "—",
    "sample": "<div class=\"ExternalClass9683424E19E1438",
    "unique": 939,
-   "nullPct": 24.8
+   "nullPct": 24.9
   },
   {
    "name": "field_167",
@@ -205607,7 +205958,7 @@
    "desc": "—",
    "sample": "<div class=\"ExternalClass9683424E19E1438",
    "unique": 939,
-   "nullPct": 24.8
+   "nullPct": 24.9
   },
   {
    "name": "Approve Up",
@@ -205631,7 +205982,7 @@
    "desc": "—",
    "sample": "เอกสารประกอบการพิจารณาแนบมาไม่ครบค่ะ",
    "unique": 606,
-   "nullPct": 35.3
+   "nullPct": 35.4
   },
   {
    "name": "field_169",
@@ -205639,7 +205990,7 @@
    "desc": "—",
    "sample": "เอกสารประกอบการพิจารณาแนบมาไม่ครบค่ะ",
    "unique": 606,
-   "nullPct": 35.3
+   "nullPct": 35.4
   },
   {
    "name": "Group",
@@ -205662,15 +206013,15 @@
    "type": "Text",
    "desc": "—",
    "sample": "https://dohomegroup.sharepoint.com/sites",
-   "unique": 568,
-   "nullPct": 54.5
+   "unique": 571,
+   "nullPct": 54.4
   },
   {
    "name": "id",
    "type": "Number",
    "desc": "—",
    "sample": "541",
-   "unique": 1249,
+   "unique": 1251,
    "nullPct": 0.0
   },
   {
@@ -205694,7 +206045,7 @@
    "type": "DateTime",
    "desc": "—",
    "sample": "2026-09-01T08:26:42Z",
-   "unique": 1242,
+   "unique": 1244,
    "nullPct": 0.0
   },
   {
@@ -205702,7 +206053,7 @@
    "type": "DateTime",
    "desc": "—",
    "sample": "2026-09-01T08:26:42Z",
-   "unique": 1242,
+   "unique": 1244,
    "nullPct": 0.0
   },
   {
@@ -205710,7 +206061,7 @@
    "type": "DateTime",
    "desc": "—",
    "sample": "2026-08-26T04:55:27Z",
-   "unique": 1249,
+   "unique": 1251,
    "nullPct": 0.0
   },
   {
@@ -205910,7 +206261,7 @@
    "type": "Number",
    "desc": "รหัสรายการภายในของ SharePoint (ใช้เปิด DispForm.aspx?ID=)",
    "sample": "541",
-   "unique": 1249,
+   "unique": 1251,
    "nullPct": 0.0
   },
   {
@@ -205919,7 +206270,7 @@
    "desc": "เขตขายของทีมค้าส่ง/โครงการ เช่น WS-NE 2, PS-BMA 1",
    "sample": "WS-NE 2",
    "unique": 24,
-   "nullPct": 53.9
+   "nullPct": 54.0
   },
   {
    "name": "field_4",
@@ -205927,7 +206278,7 @@
    "desc": "—",
    "sample": "WS-NE 2",
    "unique": 24,
-   "nullPct": 53.9
+   "nullPct": 54.0
   },
   {
    "name": "limit_other",
@@ -205951,7 +206302,7 @@
    "desc": "—",
    "sample": "thossarat.cha@dohome.co.th",
    "unique": 61,
-   "nullPct": 35.1
+   "nullPct": 35.0
   },
   {
    "name": "field_89",
@@ -205959,23 +206310,23 @@
    "desc": "—",
    "sample": "thossarat.cha@dohome.co.th",
    "unique": 61,
-   "nullPct": 35.1
+   "nullPct": 35.0
   },
   {
    "name": "site1",
    "type": "Text",
    "desc": "—",
    "sample": "ตึก/อาคาร",
-   "unique": 104,
-   "nullPct": 91.0
+   "unique": 106,
+   "nullPct": 90.8
   },
   {
    "name": "field_160",
    "type": "Text",
    "desc": "—",
    "sample": "ตึก/อาคาร",
-   "unique": 104,
-   "nullPct": 91.0
+   "unique": 106,
+   "nullPct": 90.8
   },
   {
    "name": "1CreditApprove",
@@ -205998,7 +206349,7 @@
    "type": "Text",
    "desc": "—",
    "sample": "4597",
-   "unique": 173,
+   "unique": 174,
    "nullPct": 70.5
   },
   {
@@ -206006,7 +206357,7 @@
    "type": "Text",
    "desc": "—",
    "sample": "4597",
-   "unique": 173,
+   "unique": 174,
    "nullPct": 70.5
   },
   {
@@ -206047,7 +206398,7 @@
    "desc": "—",
    "sample": "Patsachon.Put@dohome.co.th",
    "unique": 10,
-   "nullPct": 47.8
+   "nullPct": 47.9
   },
   {
    "name": "field_117",
@@ -206055,14 +206406,14 @@
    "desc": "—",
    "sample": "Patsachon.Put@dohome.co.th",
    "unique": 10,
-   "nullPct": 47.8
+   "nullPct": 47.9
   },
   {
    "name": "AdditionalNotes",
    "type": "Text",
    "desc": "—",
    "sample": "คืนเรื่อง เนื่องจากเป็นเคสที่คีย์ตอนทดลอ",
-   "unique": 925,
+   "unique": 927,
    "nullPct": 7.4
   },
   {
@@ -206070,7 +206421,7 @@
    "type": "Text",
    "desc": "—",
    "sample": "คืนเรื่อง เนื่องจากเป็นเคสที่คีย์ตอนทดลอ",
-   "unique": 925,
+   "unique": 927,
    "nullPct": 7.4
   },
   {
@@ -206110,32 +206461,32 @@
    "type": "Text",
    "desc": "—",
    "sample": "ปั๊ม PT คลอง7",
-   "unique": 455,
-   "nullPct": 41.2
+   "unique": 457,
+   "nullPct": 41.1
   },
   {
    "name": "field_55",
    "type": "Text",
    "desc": "—",
    "sample": "ปั๊ม PT คลอง7",
-   "unique": 455,
-   "nullPct": 41.2
+   "unique": 457,
+   "nullPct": 41.1
   },
   {
    "name": "start_of_construction1",
    "type": "DateTime",
    "desc": "—",
    "sample": "2026-06-30T17:00:00Z",
-   "unique": 240,
-   "nullPct": 45.5
+   "unique": 241,
+   "nullPct": 45.4
   },
   {
    "name": "field_65",
    "type": "DateTime",
    "desc": "—",
    "sample": "2026-06-30T17:00:00Z",
-   "unique": 240,
-   "nullPct": 45.5
+   "unique": 241,
+   "nullPct": 45.4
   },
   {
    "name": "1credittime",
@@ -206238,7 +206589,7 @@
    "type": "Text",
    "desc": "—",
    "sample": "01/07/2026",
-   "unique": 417,
+   "unique": 419,
    "nullPct": 50.8
   },
   {
@@ -206246,7 +206597,7 @@
    "type": "Text",
    "desc": "—",
    "sample": "01/07/2026",
-   "unique": 417,
+   "unique": 419,
    "nullPct": 50.8
   },
   {
@@ -206255,7 +206606,7 @@
    "desc": "—",
    "sample": "อยู่ระหว่างดำเนินการ",
    "unique": 12,
-   "nullPct": 42.0
+   "nullPct": 41.9
   },
   {
    "name": "field_63",
@@ -206263,7 +206614,7 @@
    "desc": "—",
    "sample": "อยู่ระหว่างดำเนินการ",
    "unique": 12,
-   "nullPct": 42.0
+   "nullPct": 41.9
   },
   {
    "name": "Other_limits",
@@ -206319,7 +206670,7 @@
    "desc": "—",
    "sample": "D3-TP@dohome.co.th",
    "unique": 48,
-   "nullPct": 37.4
+   "nullPct": 37.3
   },
   {
    "name": "field_158",
@@ -206327,15 +206678,15 @@
    "desc": "—",
    "sample": "D3-TP@dohome.co.th",
    "unique": 48,
-   "nullPct": 37.4
+   "nullPct": 37.3
   },
   {
    "name": "NotificationSent",
    "type": "Text",
    "desc": "—",
    "sample": "suchavalan@gmail.com",
-   "unique": 564,
-   "nullPct": 19.0
+   "unique": 566,
+   "nullPct": 18.9
   },
   {
    "name": "TISC_TYPE",
@@ -206343,30 +206694,30 @@
    "desc": "—",
    "sample": "ประกอบกิจการรับเหมาก่อสร้างสถานีบริการน้",
    "unique": 142,
-   "nullPct": 47.8
+   "nullPct": 47.7
   },
   {
    "name": "TSIC",
    "type": "Text",
    "desc": "—",
    "sample": "47300",
-   "unique": 77,
-   "nullPct": 50.7
+   "unique": 78,
+   "nullPct": 50.6
   },
   {
    "name": "TSIC_DBD",
    "type": "Text",
    "desc": "—",
    "sample": "ประกอบกิจการรับเหมาก่อสร้างสถานีบริการน้",
-   "unique": 267,
-   "nullPct": 45.3
+   "unique": 268,
+   "nullPct": 45.2
   },
   {
    "name": "start_of_construction2",
    "type": "DateTime",
    "desc": "—",
    "sample": "2569-01-09T17:00:00Z",
-   "unique": 67,
+   "unique": 68,
    "nullPct": 87.3
   },
   {
@@ -206374,7 +206725,7 @@
    "type": "DateTime",
    "desc": "—",
    "sample": "2569-01-09T17:00:00Z",
-   "unique": 67,
+   "unique": 68,
    "nullPct": 87.3
   },
   {
@@ -206479,7 +206830,7 @@
    "desc": "—",
    "sample": "Narasate.Tha@dohome.co.th",
    "unique": 29,
-   "nullPct": 78.2
+   "nullPct": 78.3
   },
   {
    "name": "field_159",
@@ -206487,14 +206838,14 @@
    "desc": "—",
    "sample": "Narasate.Tha@dohome.co.th",
    "unique": 29,
-   "nullPct": 78.2
+   "nullPct": 78.3
   },
   {
    "name": "post_office",
    "type": "Text",
    "desc": "รหัสไปรษณีย์",
    "sample": "KYC-000768",
-   "unique": 1013,
+   "unique": 1015,
    "nullPct": 18.9
   },
   {
@@ -206502,7 +206853,7 @@
    "type": "Text",
    "desc": "—",
    "sample": "KYC-000768",
-   "unique": 1013,
+   "unique": 1015,
    "nullPct": 18.9
   },
   {
@@ -206526,16 +206877,16 @@
    "type": "Number",
    "desc": "—",
    "sample": "4000000.0",
-   "unique": 26,
-   "nullPct": 85.3
+   "unique": 27,
+   "nullPct": 85.2
   },
   {
    "name": "field_140",
    "type": "Number",
    "desc": "—",
    "sample": "4000000.0",
-   "unique": 26,
-   "nullPct": 85.3
+   "unique": 27,
+   "nullPct": 85.2
   },
   {
    "name": "History_User",
@@ -206729,11 +207080,11 @@
   ],
   [
    "site1",
-   91.0
+   90.8
   ],
   [
    "field_160",
-   91.0
+   90.8
   ],
   [
    "D31",
@@ -206809,43 +207160,43 @@
   ],
   [
    "land",
-   85.3
+   85.4
   ],
   [
    "field_47",
-   85.3
+   85.4
   ],
   [
    "Status_2",
-   85.3
+   85.4
   ],
   [
    "field_50",
-   85.3
+   85.4
   ],
   [
    "1presentaddmonney",
-   85.3
+   85.2
   ],
   [
    "field_140",
-   85.3
+   85.2
   ],
   [
    "work_value3",
-   84.8
+   84.7
   ],
   [
    "field_67",
-   84.8
+   84.7
   ],
   [
    "project_location2",
-   84.8
+   84.7
   ],
   [
    "field_69",
-   84.8
+   84.7
   ],
   [
    "limit_other",
@@ -206865,19 +207216,19 @@
   ],
   [
    "status3_3",
-   84.1
+   84.0
   ],
   [
    "field_68",
-   84.1
+   84.0
   ],
   [
    "future_project",
-   84.0
+   83.9
   ],
   [
    "field_66",
-   84.0
+   83.9
   ],
   [
    "Status_1",
@@ -206897,11 +207248,11 @@
   ],
   [
    "gm",
-   78.2
+   78.3
   ],
   [
    "field_159",
-   78.2
+   78.3
   ],
   [
    "phone_number4",
@@ -206913,11 +207264,11 @@
   ],
   [
    "phone_number3",
-   72.8
+   72.7
   ],
   [
    "field_88",
-   72.8
+   72.7
   ],
   [
    "phone_number2",
@@ -206929,11 +207280,11 @@
   ],
   [
    "sale_branch1",
-   70.9
+   71.0
   ],
   [
    "field_85",
-   70.9
+   71.0
   ],
   [
    "project",
@@ -206961,15 +207312,15 @@
   ],
   [
    "URL",
-   54.5
+   54.4
   ],
   [
    "Typr_Distribution",
-   53.9
+   54.0
   ],
   [
    "field_4",
-   53.9
+   54.0
   ],
   [
    "delivery_deadline",
@@ -206981,55 +207332,55 @@
   ],
   [
    "TSIC",
-   50.7
+   50.6
   ],
   [
    "AppAssCredit",
-   47.8
+   47.9
   ],
   [
    "field_117",
-   47.8
+   47.9
   ],
   [
    "TISC_TYPE",
-   47.8
+   47.7
   ],
   [
    "start_of_construction1",
-   45.5
+   45.4
   ],
   [
    "field_65",
-   45.5
+   45.4
   ],
   [
    "TSIC_DBD",
-   45.3
+   45.2
   ],
   [
    "status2_2",
-   42.0
+   41.9
   ],
   [
    "field_63",
-   42.0
+   41.9
   ],
   [
    "past_project ",
-   41.2
+   41.1
   ],
   [
    "field_55",
-   41.2
+   41.1
   ],
   [
    "AppCredit",
-   40.2
+   40.3
   ],
   [
    "field_115",
-   40.2
+   40.3
   ],
   [
    "Credit Action Timestamp",
@@ -207041,19 +207392,11 @@
   ],
   [
    "d3",
-   37.4
+   37.3
   ],
   [
    "field_158",
-   37.4
-  ],
-  [
-   "employer",
-   35.5
-  ],
-  [
-   "field_56",
-   35.5
+   37.3
   ],
   [
    "work_value1",
@@ -207072,28 +207415,36 @@
    35.5
   ],
   [
+   "employer",
+   35.4
+  ],
+  [
+   "field_56",
+   35.4
+  ],
+  [
    "project_location1",
-   35.5
+   35.4
   ],
   [
    "field_64",
-   35.5
+   35.4
   ],
   [
    "Comment_Approve",
-   35.3
+   35.4
   ],
   [
    "field_169",
-   35.3
+   35.4
   ],
   [
    "branch_manager",
-   35.1
+   35.0
   ],
   [
    "field_89",
-   35.1
+   35.0
   ],
   [
    "phone_number1",
@@ -207121,31 +207472,31 @@
   ],
   [
    "Approve History",
-   24.8
+   24.9
   ],
   [
    "field_167",
-   24.8
+   24.9
   ],
   [
    "Picture2",
-   23.0
+   22.9
   ],
   [
    "field_156",
-   23.0
+   22.9
   ],
   [
    "LinkPictureCustomer",
-   20.2
+   20.1
   ],
   [
    "field_155",
-   20.2
+   20.1
   ],
   [
    "NotificationSent",
-   19.0
+   18.9
   ],
   [
    "post_office",
